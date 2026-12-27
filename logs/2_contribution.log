@@ -1,0 +1,193 @@
+[paths] found in the project: --kegg-names kegg_pathway_list.txt; --jaspar JASPAR2026_CORE_plants_non-redundant_pfms_jaspar.zip; --tf-motifs Osj_TF_binding_motifs.meme.gz; --tf-motif-info Osj_TF_binding_motifs_information.txt; --rap-proteins IRGSP-1.0_protein_2026-02-05.fasta.gz; --rap-annotation rap_rice.gz; --go-slim osa1_r7.all_models.GOSlim.txt
+rice_contribution 2026-11-16 with rice_pipeline 2026-11-13f
+[function] rice TF motifs: 269 TF genes with known binding motifs
+[function] OGR embeddings: 55,986 genes, 2048 numbers each, summarised by 32 main axes (91% of the variation)
+[function] ESM-2 embeddings: 55,983 genes, 1280 numbers each, summarised by 32 main axes (72% of the variation)
+[function] MSU GO slim: 93 terms on 25,409 genes; 25,409 genes with an Arabidopsis homolog
+[function] BLAST relatives: 37,618 genes with a relative (>= 30% identity)
+[contribution] 76 categories x 12 data types: co-expression, tissue co-expression, STRING links, protein domains, promoter motifs, known TF binding sites, OGR DNA embedding, protein embedding, GO slim + KEGG, gene/protein structure, chromosome region, BLAST relatives
+[contribution] the function step's 5-fold cross-validation, each data type scrambled 3 time(s): 456 models to fit
+[contribution]   5 / 456 models fitted (1%), 4.8 models fitted/min, about 1 h 34 min left (ETA 04:06); category 1/76: abiotic stress (any)
+[contribution] abiotic stress (any)         learning: protein domains (40%)   prediction (32 calls): tissue co-expression (94%)
+[contribution]   10 / 456 models fitted (2%), 4.6 models fitted/min, about 1 h 37 min left (ETA 04:11); category 2/76: drought
+[contribution] drought                      learning: co-expression (34%)   prediction (0 calls): - (0%)
+[contribution]   15 / 456 models fitted (3%), 4.5 models fitted/min, about 1 h 37 min left (ETA 04:12); category 3/76: salt
+[contribution] salt                         learning: protein domains (40%)   prediction (0 calls): - (0%)
+[contribution]   20 / 456 models fitted (4%), 4.5 models fitted/min, about 1 h 37 min left (ETA 04:13); category 4/76: cold
+[contribution] cold                         learning: co-expression (43%)   prediction (0 calls): - (0%)
+[contribution]   25 / 456 models fitted (5%), 4.5 models fitted/min, about 1 h 36 min left (ETA 04:13); category 5/76: heat
+[contribution]   30 / 456 models fitted (7%), 4.5 models fitted/min, about 1 h 35 min left (ETA 04:13); category 5/76: heat
+[contribution] heat                         learning: BLAST relatives (23%)   prediction (0 calls): - (0%)
+[contribution]   35 / 456 models fitted (8%), 4.5 models fitted/min, about 1 h 32 min left (ETA 04:12); category 6/76: submergence
+[contribution] submergence                  learning: co-expression (57%)   prediction (0 calls): - (0%)
+[contribution]   40 / 456 models fitted (9%), 4.5 models fitted/min, about 1 h 32 min left (ETA 04:12); category 7/76: oxidative stress
+[contribution] oxidative stress             learning: protein domains (42%)   prediction (0 calls): - (0%)
+[contribution]   45 / 456 models fitted (10%), 4.5 models fitted/min, about 1 h 31 min left (ETA 04:12); category 8/76: toxic metals
+[contribution] toxic metals                 learning: protein domains (52%)   prediction (0 calls): - (0%)
+[contribution]   50 / 456 models fitted (11%), 4.5 models fitted/min, about 1 h 30 min left (ETA 04:12); category 9/76: UV and high light
+[contribution] UV and high light            learning: protein embedding (29%)   prediction (0 calls): - (0%)
+[contribution]   55 / 456 models fitted (12%), 4.5 models fitted/min, about 1 h 28 min left (ETA 04:12); category 10/76: biotic stress (any)
+[contribution]   60 / 456 models fitted (13%), 4.5 models fitted/min, about 1 h 27 min left (ETA 04:12); category 10/76: biotic stress (any)
+[contribution] biotic stress (any)          learning: protein domains (34%)   prediction (0 calls): - (0%)
+[contribution]   65 / 456 models fitted (14%), 4.5 models fitted/min, about 1 h 26 min left (ETA 04:12); category 11/76: disease resistance
+[contribution] disease resistance           learning: protein domains (39%)   prediction (52 calls): tissue co-expression (39%)
+[contribution]   70 / 456 models fitted (15%), 4.5 models fitted/min, about 1 h 25 min left (ETA 04:12); category 12/76: fungal disease
+[contribution] fungal disease               learning: protein domains (35%)   prediction (205 calls): tissue co-expression (63%)
+[contribution]   75 / 456 models fitted (16%), 4.5 models fitted/min, about 1 h 24 min left (ETA 04:12); category 13/76: bacterial disease
+[contribution] bacterial disease            learning: protein domains (40%)   prediction (0 calls): - (0%)
+[contribution]   80 / 456 models fitted (18%), 4.5 models fitted/min, about 1 h 23 min left (ETA 04:12); category 14/76: virus disease
+[contribution] virus disease                learning: protein domains (32%)   prediction (0 calls): - (0%)
+[contribution]   85 / 456 models fitted (19%), 4.5 models fitted/min, about 1 h 21 min left (ETA 04:12); category 15/76: insect resistance
+[contribution]   90 / 456 models fitted (20%), 4.5 models fitted/min, about 1 h 20 min left (ETA 04:12); category 15/76: insect resistance
+[contribution] insect resistance            learning: BLAST relatives (35%)   prediction (0 calls): - (0%)
+[contribution]   96 / 456 models fitted (21%), 4.6 models fitted/min, about 1 h 19 min left (ETA 04:11); category 16/76: symbiosis and beneficial microbes
+[contribution] symbiosis and beneficial microbes learning: BLAST relatives (50%)   prediction (0 calls): - (0%)
+[contribution]   101 / 456 models fitted (22%), 4.6 models fitted/min, about 1 h 17 min left (ETA 04:11); category 17/76: growth and development (any)
+[contribution] growth and development (any) learning: protein domains (32%)   prediction (19689 calls): tissue co-expression (56%)
+[contribution]   104 / 456 models fitted (23%), 4.5 models fitted/min, about 1 h 18 min left (ETA 04:13); category 18/76: plant height
+[contribution] plant height                 learning: tissue co-expression (35%)   prediction (0 calls): - (0%)
+[contribution]   109 / 456 models fitted (24%), 4.5 models fitted/min, about 1 h 17 min left (ETA 04:13); category 19/76: tillering
+[contribution]   114 / 456 models fitted (25%), 4.5 models fitted/min, about 1 h 16 min left (ETA 04:13); category 19/76: tillering
+[contribution] tillering                    learning: protein domains (35%)   prediction (49 calls): protein domains (26%)
+[contribution]   119 / 456 models fitted (26%), 4.5 models fitted/min, about 1 h 14 min left (ETA 04:13); category 20/76: plant architecture
+[contribution] plant architecture           learning: co-expression (21%)   prediction (0 calls): - (0%)
+[contribution]   124 / 456 models fitted (27%), 4.5 models fitted/min, about 1 h 13 min left (ETA 04:13); category 21/76: leaf shape
+[contribution] leaf shape                   learning: co-expression (40%)   prediction (0 calls): - (0%)
+[contribution]   129 / 456 models fitted (28%), 4.5 models fitted/min, about 1 h 12 min left (ETA 04:13); category 22/76: senescence
+[contribution] senescence                   learning: protein domains (46%)   prediction (0 calls): - (0%)
+[contribution]   134 / 456 models fitted (29%), 4.5 models fitted/min, about 1 h 11 min left (ETA 04:13); category 23/76: root
+[contribution] root                         learning: co-expression (36%)   prediction (0 calls): - (0%)
+[contribution]   139 / 456 models fitted (30%), 4.5 models fitted/min, about 1 h 10 min left (ETA 04:13); category 24/76: root hair
+[contribution]   144 / 456 models fitted (32%), 4.5 models fitted/min, about 1 h 09 min left (ETA 04:13); category 24/76: root hair
+[contribution] root hair                    learning: co-expression (48%)   prediction (0 calls): - (0%)
+[contribution]   149 / 456 models fitted (33%), 4.5 models fitted/min, about 1 h 08 min left (ETA 04:13); category 25/76: meristem
+[contribution] meristem                     learning: co-expression (38%)   prediction (0 calls): - (0%)
+[contribution]   154 / 456 models fitted (34%), 4.5 models fitted/min, about 1 h 07 min left (ETA 04:13); category 26/76: cell division and cell cycle
+[contribution] cell division and cell cycle learning: co-expression (45%)   prediction (0 calls): - (0%)
+[contribution]   159 / 456 models fitted (35%), 4.5 models fitted/min, about 1 h 06 min left (ETA 04:13); category 27/76: cell elongation and expansion
+[contribution] cell elongation and expansion learning: co-expression (46%)   prediction (0 calls): - (0%)
+[contribution]   164 / 456 models fitted (36%), 4.5 models fitted/min, about 1 h 05 min left (ETA 04:13); category 28/76: vascular development
+[contribution] vascular development         learning: protein domains (31%)   prediction (0 calls): - (0%)
+[contribution]   169 / 456 models fitted (37%), 4.5 models fitted/min, about 1 h 04 min left (ETA 04:13); category 29/76: stomata
+[contribution] stomata: no data type's loss is clearly above 0 (95% intervals); learning shares left empty
+[contribution]   174 / 456 models fitted (38%), 4.5 models fitted/min, about 1 h 03 min left (ETA 04:13); category 29/76: stomata
+[contribution] stomata                      learning: - (0%)   prediction (0 calls): - (0%)
+[contribution]   180 / 456 models fitted (39%), 4.5 models fitted/min, about 1 h 01 min left (ETA 04:13); category 30/76: epidermis, cuticle and wax
+[contribution] epidermis, cuticle and wax   learning: co-expression (38%)   prediction (0 calls): - (0%)
+[contribution]   185 / 456 models fitted (41%), 4.5 models fitted/min, about 1 h 00 min left (ETA 04:13); category 31/76: programmed cell death
+[contribution] programmed cell death        learning: co-expression (70%)   prediction (0 calls): - (0%)
+[contribution]   190 / 456 models fitted (42%), 4.5 models fitted/min, about 59 min left (ETA 04:13); category 32/76: reproduction (any)
+[contribution] reproduction (any)           learning: co-expression (33%)   prediction (6 calls): tissue co-expression (86%)
+[contribution]   195 / 456 models fitted (43%), 4.5 models fitted/min, about 58 min left (ETA 04:13); category 33/76: heading date
+[contribution] heading date                 learning: protein domains (41%)   prediction (0 calls): - (0%)
+[contribution]   200 / 456 models fitted (44%), 4.5 models fitted/min, about 57 min left (ETA 04:13); category 34/76: flower and spikelet development
+[contribution] flower and spikelet development learning: co-expression (31%)   prediction (0 calls): - (0%)
+[contribution]   205 / 456 models fitted (45%), 4.5 models fitted/min, about 56 min left (ETA 04:13); category 35/76: fertility
+[contribution]   210 / 456 models fitted (46%), 4.5 models fitted/min, about 54 min left (ETA 04:13); category 35/76: fertility
+[contribution] fertility                    learning: co-expression (46%)   prediction (122 calls): co-expression (39%)
+[contribution]   216 / 456 models fitted (47%), 4.5 models fitted/min, about 53 min left (ETA 04:13); category 36/76: female organs and fertilization
+[contribution] female organs and fertilization learning: protein domains (37%)   prediction (0 calls): - (0%)
+[contribution]   221 / 456 models fitted (48%), 4.5 models fitted/min, about 52 min left (ETA 04:13); category 37/76: seed setting
+[contribution] seed setting                 learning: co-expression (39%)   prediction (0 calls): - (0%)
+[contribution]   226 / 456 models fitted (50%), 4.5 models fitted/min, about 51 min left (ETA 04:13); category 38/76: seed, grain and yield (any)
+[contribution] seed, grain and yield (any)  learning: co-expression (31%)   prediction (313 calls): tissue co-expression (87%)
+[contribution]   231 / 456 models fitted (51%), 4.5 models fitted/min, about 50 min left (ETA 04:13); category 39/76: yield
+[contribution] yield: no data type's loss is clearly above 0 (95% intervals); learning shares left empty
+[contribution] yield                        learning: - (0%)   prediction (0 calls): - (0%)
+[contribution]   236 / 456 models fitted (52%), 4.5 models fitted/min, about 49 min left (ETA 04:13); category 40/76: panicle and grain number
+[contribution] panicle and grain number     learning: co-expression (31%)   prediction (0 calls): - (0%)
+[contribution]   241 / 456 models fitted (53%), 4.5 models fitted/min, about 48 min left (ETA 04:13); category 41/76: grain size
+[contribution]   246 / 456 models fitted (54%), 4.5 models fitted/min, about 46 min left (ETA 04:13); category 41/76: grain size
+[contribution] grain size                   learning: co-expression (41%)   prediction (0 calls): - (0%)
+[contribution]   251 / 456 models fitted (55%), 4.5 models fitted/min, about 45 min left (ETA 04:13); category 42/76: grain quality
+[contribution] grain quality                learning: co-expression (38%)   prediction (0 calls): - (0%)
+[contribution]   256 / 456 models fitted (56%), 4.5 models fitted/min, about 44 min left (ETA 04:13); category 43/76: embryo and seed development
+[contribution] embryo and seed development  learning: co-expression (34%)   prediction (155 calls): tissue co-expression (35%)
+[contribution]   261 / 456 models fitted (57%), 4.5 models fitted/min, about 43 min left (ETA 04:13); category 44/76: germination and dormancy
+[contribution] germination and dormancy     learning: co-expression (30%)   prediction (0 calls): - (0%)
+[contribution]   266 / 456 models fitted (58%), 4.5 models fitted/min, about 42 min left (ETA 04:13); category 45/76: hormones (any)
+[contribution] hormones (any)               learning: protein domains (57%)   prediction (0 calls): - (0%)
+[contribution]   271 / 456 models fitted (59%), 4.5 models fitted/min, about 41 min left (ETA 04:13); category 46/76: signalling (any)
+[contribution]   276 / 456 models fitted (61%), 4.5 models fitted/min, about 40 min left (ETA 04:13); category 46/76: signalling (any)
+[contribution] signalling (any)             learning: protein domains (36%)   prediction (0 calls): - (0%)
+[contribution]   281 / 456 models fitted (62%), 4.5 models fitted/min, about 39 min left (ETA 04:13); category 47/76: auxin
+[contribution] auxin                        learning: protein domains (58%)   prediction (23 calls): protein domains (32%)
+[contribution]   286 / 456 models fitted (63%), 4.5 models fitted/min, about 37 min left (ETA 04:13); category 48/76: gibberellin
+[contribution] gibberellin                  learning: tissue co-expression (27%)   prediction (0 calls): - (0%)
+[contribution]   291 / 456 models fitted (64%), 4.5 models fitted/min, about 36 min left (ETA 04:13); category 49/76: brassinosteroid
+[contribution] brassinosteroid              learning: BLAST relatives (73%)   prediction (15 calls): BLAST relatives (43%)
+[contribution]   296 / 456 models fitted (65%), 4.5 models fitted/min, about 35 min left (ETA 04:13); category 50/76: abscisic acid
+[contribution] abscisic acid                learning: BLAST relatives (38%)   prediction (0 calls): - (0%)
+[contribution]   301 / 456 models fitted (66%), 4.5 models fitted/min, about 34 min left (ETA 04:13); category 51/76: jasmonate
+[contribution]   306 / 456 models fitted (67%), 4.5 models fitted/min, about 33 min left (ETA 04:13); category 51/76: jasmonate
+[contribution] jasmonate                    learning: co-expression (38%)   prediction (0 calls): - (0%)
+[contribution]   311 / 456 models fitted (68%), 4.5 models fitted/min, about 32 min left (ETA 04:13); category 52/76: salicylic acid
+[contribution] salicylic acid               learning: co-expression (39%)   prediction (0 calls): - (0%)
+[contribution]   316 / 456 models fitted (69%), 4.5 models fitted/min, about 31 min left (ETA 04:13); category 53/76: ethylene
+[contribution] ethylene                     learning: BLAST relatives (35%)   prediction (0 calls): - (0%)
+[contribution]   321 / 456 models fitted (70%), 4.5 models fitted/min, about 30 min left (ETA 04:13); category 54/76: cytokinin
+[contribution] cytokinin                    learning: protein domains (34%)   prediction (332 calls): tissue co-expression (46%)
+[contribution]   326 / 456 models fitted (71%), 4.5 models fitted/min, about 29 min left (ETA 04:13); category 55/76: strigolactone
+[contribution] strigolactone: no data type's loss is clearly above 0 (95% intervals); learning shares left empty
+[contribution] strigolactone                learning: - (0%)   prediction (0 calls): - (0%)
+[contribution]   331 / 456 models fitted (73%), 4.5 models fitted/min, about 27 min left (ETA 04:13); category 56/76: calcium signalling
+[contribution]   336 / 456 models fitted (74%), 4.5 models fitted/min, about 26 min left (ETA 04:13); category 56/76: calcium signalling
+[contribution] calcium signalling           learning: protein domains (65%)   prediction (0 calls): - (0%)
+[contribution]   341 / 456 models fitted (75%), 4.5 models fitted/min, about 25 min left (ETA 04:12); category 57/76: light signalling and circadian clock
+[contribution] light signalling and circadian clock learning: co-expression (29%)   prediction (0 calls): - (0%)
+[contribution]   346 / 456 models fitted (76%), 4.5 models fitted/min, about 24 min left (ETA 04:13); category 58/76: transport (any)
+[contribution] transport (any)              learning: GO slim + KEGG (32%)   prediction (82 calls): tissue co-expression (31%)
+[contribution]   351 / 456 models fitted (77%), 4.5 models fitted/min, about 23 min left (ETA 04:13); category 59/76: metabolism (any)
+[contribution] metabolism (any)             learning: protein domains (31%)   prediction (0 calls): - (0%)
+[contribution]   356 / 456 models fitted (78%), 4.5 models fitted/min, about 22 min left (ETA 04:13); category 60/76: chloroplast and photosynthesis
+[contribution] chloroplast and photosynthesis learning: co-expression (38%)   prediction (0 calls): - (0%)
+[contribution]   361 / 456 models fitted (79%), 4.5 models fitted/min, about 21 min left (ETA 04:13); category 61/76: mitochondria and respiration
+[contribution]   366 / 456 models fitted (80%), 4.5 models fitted/min, about 20 min left (ETA 04:13); category 61/76: mitochondria and respiration
+[contribution] mitochondria and respiration learning: protein domains (24%)   prediction (387 calls): tissue co-expression (38%)
+[contribution]   371 / 456 models fitted (81%), 4.5 models fitted/min, about 18 min left (ETA 04:13); category 62/76: sugar
+[contribution] sugar                        learning: protein domains (41%)   prediction (0 calls): - (0%)
+[contribution]   376 / 456 models fitted (82%), 4.5 models fitted/min, about 17 min left (ETA 04:13); category 63/76: cell wall
+[contribution] cell wall                    learning: protein domains (29%)   prediction (0 calls): - (0%)
+[contribution]   381 / 456 models fitted (84%), 4.5 models fitted/min, about 16 min left (ETA 04:13); category 64/76: lipids and fatty acids
+[contribution] lipids and fatty acids       learning: protein domains (52%)   prediction (0 calls): - (0%)
+[contribution]   386 / 456 models fitted (85%), 4.5 models fitted/min, about 15 min left (ETA 04:13); category 65/76: flavonoids and secondary metabolites
+[contribution] flavonoids and secondary metabolites learning: protein domains (26%)   prediction (0 calls): - (0%)
+[contribution]   391 / 456 models fitted (86%), 4.5 models fitted/min, about 14 min left (ETA 04:12); category 66/76: nutrient uptake (any)
+[contribution]   396 / 456 models fitted (87%), 4.5 models fitted/min, about 13 min left (ETA 04:12); category 66/76: nutrient uptake (any)
+[contribution] nutrient uptake (any)        learning: protein domains (42%)   prediction (0 calls): - (0%)
+[contribution]   401 / 456 models fitted (88%), 4.5 models fitted/min, about 12 min left (ETA 04:12); category 67/76: nitrogen
+[contribution] nitrogen                     learning: protein domains (43%)   prediction (0 calls): - (0%)
+[contribution]   406 / 456 models fitted (89%), 4.5 models fitted/min, about 11 min left (ETA 04:12); category 68/76: phosphate
+[contribution] phosphate                    learning: BLAST relatives (44%)   prediction (54 calls): BLAST relatives (38%)
+[contribution]   411 / 456 models fitted (90%), 4.5 models fitted/min, about 10 min left (ETA 04:12); category 69/76: micronutrients
+[contribution] micronutrients               learning: protein domains (52%)   prediction (0 calls): - (0%)
+[contribution]   416 / 456 models fitted (91%), 4.5 models fitted/min, about 8 min left (ETA 04:13); category 70/76: cell biology (any)
+[contribution] cell biology (any)           learning: STRING links (27%)   prediction (0 calls): - (0%)
+[contribution]   421 / 456 models fitted (92%), 4.5 models fitted/min, about 7 min left (ETA 04:13); category 71/76: autophagy and protein degradation
+[contribution]   426 / 456 models fitted (93%), 4.5 models fitted/min, about 6 min left (ETA 04:13); category 71/76: autophagy and protein degradation
+[contribution] autophagy and protein degradation learning: co-expression (28%)   prediction (0 calls): - (0%)
+[contribution]   431 / 456 models fitted (95%), 4.5 models fitted/min, about 5 min left (ETA 04:12); category 72/76: protein trafficking and ER stress
+[contribution] protein trafficking and ER stress learning: STRING links (49%)   prediction (0 calls): - (0%)
+[contribution]   436 / 456 models fitted (96%), 4.5 models fitted/min, about 4 min left (ETA 04:12); category 73/76: epigenetics and chromatin
+[contribution] epigenetics and chromatin    learning: protein domains (44%)   prediction (0 calls): - (0%)
+[contribution]   441 / 456 models fitted (97%), 4.5 models fitted/min, about 3 min left (ETA 04:13); category 74/76: small RNAs
+[contribution] small RNAs                   learning: protein domains (19%)   prediction (0 calls): - (0%)
+[contribution]   446 / 456 models fitted (98%), 4.5 models fitted/min, about 2 min left (ETA 04:13); category 75/76: RNA processing and editing
+[contribution] RNA processing and editing   learning: co-expression (35%)   prediction (0 calls): - (0%)
+[contribution]   451 / 456 models fitted (99%), 4.5 models fitted/min, about 1 min left (ETA 04:12); category 76/76: DNA repair and recombination
+[contribution]   456 / 456 models fitted (100%), 4.5 models fitted/min; category 76/76: DNA repair and recombination
+[contribution] DNA repair and recombination learning: protein domains (29%)   prediction (0 calls): - (0%)
+[contribution] median over categories  co-expression            learning  25.7%   prediction   8.3%
+[contribution] median over categories  tissue co-expression     learning   0.0%   prediction  38.1%
+[contribution] median over categories  STRING links             learning   1.0%   prediction   0.3%
+[contribution] median over categories  protein domains          learning  25.9%   prediction  10.2%
+[contribution] median over categories  promoter motifs          learning   0.8%   prediction   4.2%
+[contribution] median over categories  known TF binding sites   learning   0.0%   prediction   0.2%
+[contribution] median over categories  OGR DNA embedding        learning   0.5%   prediction   2.6%
+[contribution] median over categories  protein embedding        learning   6.7%   prediction   3.7%
+[contribution] median over categories  GO slim + KEGG           learning   2.1%   prediction   0.5%
+[contribution] median over categories  gene/protein structure   learning   1.5%   prediction   1.0%
+[contribution] median over categories  chromosome region        learning   0.0%   prediction   0.8%
+[contribution] median over categories  BLAST relatives          learning  13.7%   prediction   5.8%
+[contribution] -> output/function_contribution.csv and output/function_call_contributions.csv
+[contribution] draw the figures with:  Rscript rice_figures.R

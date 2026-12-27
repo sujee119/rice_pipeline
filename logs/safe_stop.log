@@ -1,0 +1,19 @@
+[2026-12-01 04:58:42] armed: watch from 12:00, hard stop at 12:30 (pid 295154)
+[2026-12-01 12:00:49] 12:00 window open: stopping right after the next category is saved, or at 12:30
+[2026-12-01 12:08:00] stopping (category saved: programmed_cell_death.pkl)
+stopped run 128653 (finished stages and the caches are kept). Go on with:
+  nohup bash rice_master.sh --from <stage> > master.log 2>&1 &      (bash rice_master.sh status shows the stages)
+[2026-12-01 12:08:10] stopped. Finished categories: 32 of 76 from this run. Safe to disconnect.
+rice_master 2026-11-30   pid 128653   started 2026-11-30 11:17   updated 12:08:00
+pipeline options: --llm-model qwen2.5:14b
+
+  #   stage         state     time              log
+  1   pipeline      done      15h 13m           logs/1_pipeline.log
+  2   contribution  done      1h 42m            logs/2_contribution.log
+  3   ensemble      stopped   7h 54m            logs/3_ensemble.log
+  4   layer2        waiting                     logs/4_layer2.log
+  5   final         waiting                     logs/5_final.log
+  6   omicscheck    waiting                     logs/6_omicscheck.log
+  7   figures       waiting                     logs/7_figures.log
+  8   examples      waiting                     logs/8_examples.log
+  9   sourcedata    waiting                     logs/9_sourcedata.log

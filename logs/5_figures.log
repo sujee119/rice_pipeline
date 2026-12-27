@@ -1,0 +1,103 @@
+reading output/ ...
+categories: 77 in 9 groups (data/function_categories.tsv)
+Figure D1: genome overview - known and predicted genes
+Fontconfig warning: using without calling FcInit()
+    wrote output/figures/FigD1_genome_overview.pdf  +  FigD1_genome_overview.tiff
+Figure D5: categories predicted together
+    wrote output/figures/FigD5_co_predicted_categories.pdf  +  FigD5_co_predicted_categories.tiff
+Figure D6: literature timeline of the studied genes
+    wrote output/figures/FigD6_literature_timeline.pdf  +  FigD6_literature_timeline.tiff
+Figure D7: predicted genes along the chromosomes
+    wrote output/figures/FigD7_calls_on_chromosomes.pdf  +  FigD7_calls_on_chromosomes.tiff
+Figure D8: example genes per category (learned and predicted)
+    example genes (full text) -> output/figures/figure_examples.csv
+    wrote output/figures/FigD8_examples_p1.pdf  +  FigD8_examples_p1.tiff
+    wrote output/figures/FigD8_examples_p2.pdf  +  FigD8_examples_p2.tiff
+    wrote output/figures/FigD8_examples_p3.pdf  +  FigD8_examples_p3.tiff
+    wrote output/figures/FigD8_examples_p4.pdf  +  FigD8_examples_p4.tiff
+    wrote output/figures/FigD8_examples_p5.pdf  +  FigD8_examples_p5.tiff
+    wrote output/figures/FigD8_examples_p6.pdf  +  FigD8_examples_p6.tiff
+    wrote output/figures/FigD8_examples_p7.pdf  +  FigD8_examples_p7.tiff
+Figure 4: strict tests (new genes, later papers)
+    wrote output/figures/Fig4_strict_tests.pdf  +  Fig4_strict_tests.tiff
+Figure S2: expression model (OGR vs k-mer baseline)
+    wrote output/figures/FigS2_expression_model.pdf  +  FigS2_expression_model.tiff
+Figure S3: KEGG pathways predicted from neighbours
+    wrote output/figures/FigS3_kegg_from_neighbours.pdf  +  FigS3_kegg_from_neighbours.tiff
+Figure S4: tissue co-expression modules
+    wrote output/figures/FigS4_tissue_modules.pdf  +  FigS4_tissue_modules.tiff
+Figure E5: single models, consensus rules and the ensemble on the known genes
+    wrote output/figures/FigE5_consensus_rules.pdf  +  FigE5_consensus_rules.tiff
+figures with one row per category: 2 pages of whole groups (44 + 33 categories)
+---- page 1 of 2: Abiotic stress, Biotic stress and microbes, Growth and development, Reproduction, Seed, grain and yield
+Figure D2: known vs predicted genes per category
+    wrote output/figures/FigD2_known_vs_predicted_p1.pdf  +  FigD2_known_vs_predicted_p1.tiff
+Figure D3: which categories are hard
+    wrote output/figures/FigD3_hard_categories_p1.pdf  +  FigD3_hard_categories_p1.tiff
+Figure D4: categories and the known-gene limit
+    wrote output/figures/FigD4_category_sizes_p1.pdf  +  FigD4_category_sizes_p1.tiff
+Figure 2: accuracy per function category
+    bootstrap 95% CIs, 1000 rounds per category ...
+    wrote output/figures/Fig2_accuracy_per_category_p1.pdf  +  Fig2_accuracy_per_category_p1.tiff
+Figure 3: data types - accuracy alone, contribution to learning and to prediction
+    wrote output/figures/Fig3_data_types_p1.pdf  +  Fig3_data_types_p1.tiff
+Figure 5: from scores to confident calls
+    wrote output/figures/Fig5_scores_to_calls_p1.pdf  +  Fig5_scores_to_calls_p1.tiff
+Figure S1: label quality (keyword rules vs language model)
+    wrote output/figures/FigS1_label_quality_p1.pdf  +  FigS1_label_quality_p1.tiff
+Figure S5: which data type drove each confident call
+    wrote output/figures/FigS5_calls_by_data_type_p1.pdf  +  FigS5_calls_by_data_type_p1.tiff
+Figure E1: upgraded model - every model and the ensemble
+    wrote output/figures/FigE1_upgraded_model_p1.pdf  +  FigE1_upgraded_model_p1.tiff
+Figure E2: the unified formula of each category
+    wrote output/figures/FigE2_unified_formula_p1.pdf  +  FigE2_unified_formula_p1.tiff
+Figure E3: ensemble calls, model agreement, network weights
+    wrote output/figures/FigE3_ensemble_calls_p1.pdf  +  FigE3_ensemble_calls_p1.tiff
+Figure E4: agreement between the models (each predicting alone)
+    wrote output/figures/FigE4_model_agreement_p1.pdf  +  FigE4_model_agreement_p1.tiff
+Figure E6: what the graph neural network relies on
+    wrote output/figures/FigE6_gnn_reliance_p1.pdf  +  FigE6_gnn_reliance_p1.tiff
+Figure L1: second layer - what your rules add to each target
+    wrote output/figures/FigL1_second_layer_gain_p1.pdf  +  FigL1_second_layer_gain_p1.tiff
+Figure L2: second layer - how much each target relies on your rules
+    wrote output/figures/FigL2_second_layer_weights_p1.pdf  +  FigL2_second_layer_weights_p1.tiff
+---- page 2 of 2: Hormones and signalling, Metabolism and transport, Nutrients, Cell biology and gene regulation
+Figure D2: known vs predicted genes per category
+    wrote output/figures/FigD2_known_vs_predicted_p2.pdf  +  FigD2_known_vs_predicted_p2.tiff
+Figure D3: which categories are hard
+    wrote output/figures/FigD3_hard_categories_p2.pdf  +  FigD3_hard_categories_p2.tiff
+Figure D4: categories and the known-gene limit
+    wrote output/figures/FigD4_category_sizes_p2.pdf  +  FigD4_category_sizes_p2.tiff
+Figure 2: accuracy per function category
+    bootstrap 95% CIs, 1000 rounds per category ...
+    wrote output/figures/Fig2_accuracy_per_category_p2.pdf  +  Fig2_accuracy_per_category_p2.tiff
+Figure 3: data types - accuracy alone, contribution to learning and to prediction
+    wrote output/figures/Fig3_data_types_p2.pdf  +  Fig3_data_types_p2.tiff
+Figure 5: from scores to confident calls
+    wrote output/figures/Fig5_scores_to_calls_p2.pdf  +  Fig5_scores_to_calls_p2.tiff
+Figure S1: label quality (keyword rules vs language model)
+    wrote output/figures/FigS1_label_quality_p2.pdf  +  FigS1_label_quality_p2.tiff
+Figure S5: which data type drove each confident call
+    wrote output/figures/FigS5_calls_by_data_type_p2.pdf  +  FigS5_calls_by_data_type_p2.tiff
+Figure E1: upgraded model - every model and the ensemble
+    wrote output/figures/FigE1_upgraded_model_p2.pdf  +  FigE1_upgraded_model_p2.tiff
+Figure E2: the unified formula of each category
+    wrote output/figures/FigE2_unified_formula_p2.pdf  +  FigE2_unified_formula_p2.tiff
+Figure E3: ensemble calls, model agreement, network weights
+    wrote output/figures/FigE3_ensemble_calls_p2.pdf  +  FigE3_ensemble_calls_p2.tiff
+Figure E4: agreement between the models (each predicting alone)
+    wrote output/figures/FigE4_model_agreement_p2.pdf  +  FigE4_model_agreement_p2.tiff
+Figure E6: what the graph neural network relies on
+    wrote output/figures/FigE6_gnn_reliance_p2.pdf  +  FigE6_gnn_reliance_p2.tiff
+Figure L1: second layer - what your rules add to each target
+    wrote output/figures/FigL1_second_layer_gain_p2.pdf  +  FigL1_second_layer_gain_p2.tiff
+Figure L2: second layer - how much each target relies on your rules
+    wrote output/figures/FigL2_second_layer_weights_p2.pdf  +  FigL2_second_layer_weights_p2.tiff
+Warning messages:
+1: Removed 1 row containing missing values or values outside the scale range
+(`geom_point()`). 
+2: Removed 1 row containing missing values or values outside the scale range
+(`geom_point()`). 
+numbers behind the figures -> output/figures/figure_stats.csv
+numbers plotted in every panel (93 tables) -> output/figures/source_data/   Excel:  python rice_source_data.py
+done. Figures in output/figures/

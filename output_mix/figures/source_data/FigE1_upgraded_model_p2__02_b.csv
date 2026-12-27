@@ -1,0 +1,33 @@
+"Category","AUPRC_trees","AUPRC_ensemble","Gain"
+"Abscisic Acid",0.0992,0.3196,0.2204
+"Autophagy and Protein Degradation",0.041,0.2052,0.1642
+"Auxin",0.2239,0.3652,0.1413
+"Brassinosteroid",0.1654,0.316,0.1506
+"Calcium Signalling",0.0927,0.2216,0.1289
+"Cell Biology (Any)",0.1621,0.335,0.1729
+"Cell Wall",0.1368,0.2864,0.1496
+"Chloroplast and Photosynthesis",0.1884,0.5573,0.3689
+"Cytokinin",0.0879,0.2052,0.1173
+"DNA Repair and Recombination",0.0988,0.2288,0.13
+"Epigenetics and Chromatin",0.0481,0.1219,0.0738
+"Ethylene",0.2177,0.3477,0.13
+"Flavonoids and Secondary Metabolites",0.1115,0.1885,0.077
+"Gibberellin",0.0688,0.2146,0.1458
+"Hormones (Any)",0.3874,0.629,0.2416
+"Jasmonate",0.1117,0.314,0.2023
+"Light Signalling and Circadian Clock",0.0491,0.0543,0.0052
+"Lipids and Fatty Acids",0.0812,0.1581,0.0769
+"Metabolism (Any)",0.3901,0.6136,0.2235
+"Micronutrients",0.3212,0.4446,0.1234
+"Mitochondria and Respiration",0.1789,0.2381,0.0592
+"Nitrogen",0.257,0.3352,0.0782
+"Nutrient Uptake (Any)",0.2554,0.4926,0.2372
+"Phosphate",0.2656,0.3976,0.132
+"Protein Trafficking and ER Stress",0.0266,0.0684,0.0418
+"RNA Processing and Editing",0.0336,0.0883,0.0547
+"Salicylic Acid",0.0686,0.1453,0.0767
+"Signalling (Any)",0.2727,0.4764,0.2037
+"Small RNAs",0.0275,0.1497,0.1222
+"Strigolactone",0.0073,0.1167,0.1094
+"Sugar",0.0441,0.1373,0.0932
+"Transport (Any)",0.3346,0.5145,0.1799

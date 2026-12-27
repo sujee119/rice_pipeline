@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='481.89pt' height='747.21pt' viewBox='0 0 481.89 747.21'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw0ODEuODl8MC4wMHw3NDcuMjE='>
+    <rect x='0.00' y='0.00' width='481.89' height='747.21' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw0ODEuODl8MC4wMHw3NDcuMjE=)'>
+<rect x='0.00' y='0.00' width='481.89' height='747.21' style='stroke-width: 0.73; stroke: #FFFFFF; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMy43NHw0NzguMTV8My43NHw3MTcuNjI='>
+    <rect x='3.74' y='3.74' width='474.42' height='713.88' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMy43NHw0NzguMTV8My43NHw3MTcuNjI=)'>
+</g>
+<g clip-path='url(#cpMC4wMHw0ODEuODl8MC4wMHw3NDcuMjE=)'>
+</g>
+<g clip-path='url(#cpMy43NHw0NzguMTV8My43NHw3MTcuNjI=)'>
+<rect x='3.74' y='3.74' width='474.42' height='713.88' style='stroke-width: 0.00; stroke: none;' />
+</g>
+<g clip-path='url(#cpMC4wMHw0ODEuODl8MC4wMHw3NDcuMjE=)'>
+</g>
+<g clip-path='url(#cpMy43NHw0NzguMTV8My43NHw3MTcuNjI=)'>
+<rect x='3.74' y='110.62' width='474.42' height='80.66' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #F0F0F0;' />
+<rect x='3.74' y='271.94' width='474.42' height='80.66' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #F0F0F0;' />
+<rect x='3.74' y='433.27' width='474.42' height='60.50' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #F0F0F0;' />
+<rect x='3.74' y='574.44' width='474.42' height='80.66' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #F0F0F0;' />
+<line x1='3.74' y1='28.94' x2='478.15' y2='28.94' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<text x='4.68' y='19.85' style='font-size: 5.60px; font-weight: bold; font-family: "Arial";' textLength='24.25px' lengthAdjust='spacingAndGlyphs'>Category</text>
+<text x='105.74' y='19.85' style='font-size: 5.60px; font-weight: bold; font-family: "Arial";' textLength='13.98px' lengthAdjust='spacingAndGlyphs'>Gene</text>
+<text x='205.36' y='19.85' style='font-size: 5.60px; font-weight: bold; font-family: "Arial";' textLength='12.44px' lengthAdjust='spacingAndGlyphs'>Kind</text>
+<text x='252.81' y='19.85' style='font-size: 5.60px; font-weight: bold; font-family: "Arial";' textLength='15.55px' lengthAdjust='spacingAndGlyphs'>Score</text>
+<text x='300.25' y='19.85' style='font-size: 5.60px; font-weight: bold; font-family: "Arial";' textLength='41.02px' lengthAdjust='spacingAndGlyphs'>Why (evidence)</text>
+<text x='4.68' y='41.89' style='font-size: 5.20px; font-weight: bold; font-family: "Arial";' textLength='49.62px' lengthAdjust='spacingAndGlyphs'>Abiotic Stress (Any)</text>
+<text x='4.68' y='122.56' style='font-size: 5.20px; font-weight: bold; font-family: "Arial";' textLength='20.19px' lengthAdjust='spacingAndGlyphs'>Drought</text>
+<text x='4.68' y='203.22' style='font-size: 5.20px; font-weight: bold; font-family: "Arial";' textLength='9.52px' lengthAdjust='spacingAndGlyphs'>Salt</text>
+<text x='4.68' y='283.89' style='font-size: 5.20px; font-weight: bold; font-family: "Arial";' textLength='11.53px' lengthAdjust='spacingAndGlyphs'>Cold</text>
+<text x='4.68' y='364.55' style='font-size: 5.20px; font-weight: bold; font-family: "Arial";' textLength='11.27px' lengthAdjust='spacingAndGlyphs'>Heat</text>
+<text x='4.68' y='445.21' style='font-size: 5.20px; font-weight: bold; font-family: "Arial";' textLength='34.33px' lengthAdjust='spacingAndGlyphs'>Submergence</text>
+<text x='4.68' y='505.71' style='font-size: 5.20px; font-weight: bold; font-family: "Arial";' textLength='40.69px' lengthAdjust='spacingAndGlyphs'>Oxidative Stress</text>
+<text x='4.68' y='586.38' style='font-size: 5.20px; font-weight: bold; font-family: "Arial";' textLength='30.78px' lengthAdjust='spacingAndGlyphs'>Toxic Metals</text>
+<text x='4.68' y='667.04' style='font-size: 5.20px; font-weight: bold; font-family: "Arial";' textLength='44.97px' lengthAdjust='spacingAndGlyphs'>UV and High Light</text>
+<text x='105.74' y='41.89' style='font-size: 5.20px; font-family: "Arial";' textLength='69.81px' lengthAdjust='spacingAndGlyphs'>LOC_Os03g58420 OsWRKY6</text>
+<text x='105.74' y='62.06' style='font-size: 5.20px; font-family: "Arial";' textLength='62.61px' lengthAdjust='spacingAndGlyphs'>LOC_Os02g44630 OsPIP1</text>
+<text x='105.74' y='82.22' style='font-size: 5.20px; font-family: "Arial";' textLength='43.31px' lengthAdjust='spacingAndGlyphs'>LOC_Os06g31270</text>
+<text x='105.74' y='102.39' style='font-size: 5.20px; font-family: "Arial";' textLength='43.31px' lengthAdjust='spacingAndGlyphs'>LOC_Os05g08420</text>
+<text x='105.74' y='122.56' style='font-size: 5.20px; font-family: "Arial";' textLength='58.31px' lengthAdjust='spacingAndGlyphs'>LOC_Os04g46470 HTD1</text>
+<text x='105.74' y='142.72' style='font-size: 5.20px; font-family: "Arial";' textLength='67.83px' lengthAdjust='spacingAndGlyphs'>LOC_Os03g17790 OsRCI2-5</text>
+<text x='105.74' y='162.89' style='font-size: 5.20px; font-family: "Arial";' textLength='43.31px' lengthAdjust='spacingAndGlyphs'>LOC_Os03g51350</text>
+<text x='105.74' y='183.06' style='font-size: 5.20px; font-family: "Arial";' textLength='43.31px' lengthAdjust='spacingAndGlyphs'>LOC_Os01g58850</text>
+<text x='105.74' y='203.22' style='font-size: 5.20px; font-family: "Arial";' textLength='70.12px' lengthAdjust='spacingAndGlyphs'>LOC_Os07g01340 OsGA2ox5</text>
+<text x='105.74' y='223.39' style='font-size: 5.20px; font-family: "Arial";' textLength='73.02px' lengthAdjust='spacingAndGlyphs'>LOC_Os03g12390 OsMKK10-2</text>
+<text x='105.74' y='243.55' style='font-size: 5.20px; font-family: "Arial";' textLength='43.31px' lengthAdjust='spacingAndGlyphs'>LOC_Os01g46600</text>
+<text x='105.74' y='263.72' style='font-size: 5.20px; font-family: "Arial";' textLength='43.31px' lengthAdjust='spacingAndGlyphs'>LOC_Os04g17100</text>
+<text x='105.74' y='283.89' style='font-size: 5.20px; font-family: "Arial";' textLength='67.81px' lengthAdjust='spacingAndGlyphs'>LOC_Os07g06740 OsCPK17</text>
+<text x='105.74' y='304.05' style='font-size: 5.20px; font-family: "Arial";' textLength='63.78px' lengthAdjust='spacingAndGlyphs'>LOC_Os05g03760 OsTZF5</text>
+<text x='105.74' y='324.22' style='font-size: 5.20px; font-family: "Arial";' textLength='69.25px' lengthAdjust='spacingAndGlyphs'>LOC_Os10g05990 OsPRP1.3</text>
+<text x='105.74' y='344.38' style='font-size: 5.20px; font-family: "Arial";' textLength='43.31px' lengthAdjust='spacingAndGlyphs'>LOC_Os03g51350</text>
+<text x='105.74' y='364.55' style='font-size: 5.20px; font-family: "Arial";' textLength='72.14px' lengthAdjust='spacingAndGlyphs'>LOC_Os03g38610 OsMADS87</text>
+<text x='105.74' y='384.72' style='font-size: 5.20px; font-family: "Arial";' textLength='65.50px' lengthAdjust='spacingAndGlyphs'>LOC_Os09g27750 OsACO2</text>
+<text x='105.74' y='404.88' style='font-size: 5.20px; font-family: "Arial";' textLength='59.17px' lengthAdjust='spacingAndGlyphs'>LOC_Os03g02260 ISC24</text>
+<text x='105.74' y='425.05' style='font-size: 5.20px; font-family: "Arial";' textLength='68.97px' lengthAdjust='spacingAndGlyphs'>LOC_Os03g15960 HSP17.9A</text>
+<text x='105.74' y='445.21' style='font-size: 5.20px; font-family: "Arial";' textLength='62.91px' lengthAdjust='spacingAndGlyphs'>LOC_Os10g22520 GH5BG</text>
+<text x='105.74' y='465.38' style='font-size: 5.20px; font-family: "Arial";' textLength='65.50px' lengthAdjust='spacingAndGlyphs'>LOC_Os08g06060 OsMPK2</text>
+<text x='105.74' y='485.55' style='font-size: 5.20px; font-family: "Arial";' textLength='1.73px' lengthAdjust='spacingAndGlyphs'>-</text>
+<text x='105.74' y='505.71' style='font-size: 5.20px; font-family: "Arial";' textLength='67.16px' lengthAdjust='spacingAndGlyphs'>LOC_Os02g51180 OsCUL3a</text>
+<text x='105.74' y='525.88' style='font-size: 5.20px; font-family: "Arial";' textLength='62.05px' lengthAdjust='spacingAndGlyphs'>LOC_Os01g01920 WFSL1</text>
+<text x='105.74' y='546.04' style='font-size: 5.20px; font-family: "Arial";' textLength='61.47px' lengthAdjust='spacingAndGlyphs'>LOC_Os01g27210 GSTF5</text>
+<text x='105.74' y='566.21' style='font-size: 5.20px; font-family: "Arial";' textLength='64.94px' lengthAdjust='spacingAndGlyphs'>LOC_Os01g49720 GSTU39</text>
+<text x='105.74' y='586.38' style='font-size: 5.20px; font-family: "Arial";' textLength='65.22px' lengthAdjust='spacingAndGlyphs'>LOC_Os04g17660 OsHAC1</text>
+<text x='105.74' y='606.54' style='font-size: 5.20px; font-family: "Arial";' textLength='58.59px' lengthAdjust='spacingAndGlyphs'>LOC_Os01g05650 MT2A</text>
+<text x='105.74' y='626.71' style='font-size: 5.20px; font-family: "Arial";' textLength='66.38px' lengthAdjust='spacingAndGlyphs'>LOC_Os12g39180 NRAMP7</text>
+<text x='105.74' y='646.87' style='font-size: 5.20px; font-family: "Arial";' textLength='71.17px' lengthAdjust='spacingAndGlyphs'>LOC_Os10g20390 OsMATE38</text>
+<text x='105.74' y='667.04' style='font-size: 5.20px; font-family: "Arial";' textLength='71.27px' lengthAdjust='spacingAndGlyphs'>LOC_Os10g17260 OsCYP84A</text>
+<text x='105.74' y='687.21' style='font-size: 5.20px; font-family: "Arial";' textLength='53.42px' lengthAdjust='spacingAndGlyphs'>LOC_Os03g60509 gh1</text>
+<text x='105.74' y='707.37' style='font-size: 5.20px; font-family: "Arial";' textLength='1.73px' lengthAdjust='spacingAndGlyphs'>-</text>
+<text x='205.36' y='41.89' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='62.06' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='82.22' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='102.39' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='122.56' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='142.72' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='162.89' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='183.06' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='203.22' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='223.39' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='243.55' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='263.72' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='283.89' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='304.05' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='324.22' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='344.38' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='364.55' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='384.72' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='404.88' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='425.05' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='445.21' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='465.38' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='485.55' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='505.71' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='525.88' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='546.04' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='566.21' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='586.38' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='606.54' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='626.71' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='646.87' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='205.36' y='667.04' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='687.21' style='font-size: 5.20px;fill: #9C4F0F; font-family: "Arial";' textLength='39.00px' lengthAdjust='spacingAndGlyphs'>Learned (known)</text>
+<text x='205.36' y='707.37' style='font-size: 5.20px;fill: #1F3B57; font-family: "Arial";' textLength='36.38px' lengthAdjust='spacingAndGlyphs'>Predicted (new)</text>
+<text x='252.81' y='41.89' style='font-size: 5.20px; font-family: "Arial";' textLength='38.98px' lengthAdjust='spacingAndGlyphs'>rank 2,380/4,397</text>
+<text x='252.81' y='62.06' style='font-size: 5.20px; font-family: "Arial";' textLength='31.77px' lengthAdjust='spacingAndGlyphs'>rank 17/4,397</text>
+<text x='252.81' y='82.22' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.58, 1/4</text>
+<text x='252.81' y='102.39' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.58, 2/4</text>
+<text x='252.81' y='122.56' style='font-size: 5.20px; font-family: "Arial";' textLength='38.98px' lengthAdjust='spacingAndGlyphs'>rank 1,169/4,397</text>
+<text x='252.81' y='142.72' style='font-size: 5.20px; font-family: "Arial";' textLength='34.66px' lengthAdjust='spacingAndGlyphs'>rank 154/4,397</text>
+<text x='252.81' y='162.89' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.68, 2/4</text>
+<text x='252.81' y='183.06' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.63, 2/4</text>
+<text x='252.81' y='203.22' style='font-size: 5.20px; font-family: "Arial";' textLength='38.98px' lengthAdjust='spacingAndGlyphs'>rank 4,196/4,397</text>
+<text x='252.81' y='223.39' style='font-size: 5.20px; font-family: "Arial";' textLength='34.66px' lengthAdjust='spacingAndGlyphs'>rank 585/4,397</text>
+<text x='252.81' y='243.55' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.56, 0/4</text>
+<text x='252.81' y='263.72' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.50, 0/4</text>
+<text x='252.81' y='283.89' style='font-size: 5.20px; font-family: "Arial";' textLength='34.66px' lengthAdjust='spacingAndGlyphs'>rank 718/4,397</text>
+<text x='252.81' y='304.05' style='font-size: 5.20px; font-family: "Arial";' textLength='34.66px' lengthAdjust='spacingAndGlyphs'>rank 499/4,397</text>
+<text x='252.81' y='324.22' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.54, 1/4</text>
+<text x='252.81' y='344.38' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.54, 1/4</text>
+<text x='252.81' y='364.55' style='font-size: 5.20px; font-family: "Arial";' textLength='34.66px' lengthAdjust='spacingAndGlyphs'>rank 893/4,397</text>
+<text x='252.81' y='384.72' style='font-size: 5.20px; font-family: "Arial";' textLength='38.98px' lengthAdjust='spacingAndGlyphs'>rank 3,582/4,397</text>
+<text x='252.81' y='404.88' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.75, 1/4</text>
+<text x='252.81' y='425.05' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.75, 3/4</text>
+<text x='252.81' y='445.21' style='font-size: 5.20px; font-family: "Arial";' textLength='34.66px' lengthAdjust='spacingAndGlyphs'>rank 225/4,397</text>
+<text x='252.81' y='465.38' style='font-size: 5.20px; font-family: "Arial";' textLength='38.98px' lengthAdjust='spacingAndGlyphs'>rank 1,454/4,397</text>
+<text x='252.81' y='505.71' style='font-size: 5.20px; font-family: "Arial";' textLength='38.98px' lengthAdjust='spacingAndGlyphs'>rank 2,009/4,397</text>
+<text x='252.81' y='525.88' style='font-size: 5.20px; font-family: "Arial";' textLength='38.98px' lengthAdjust='spacingAndGlyphs'>rank 1,368/4,397</text>
+<text x='252.81' y='546.04' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.50, 1/4</text>
+<text x='252.81' y='566.21' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.50, 1/4</text>
+<text x='252.81' y='586.38' style='font-size: 5.20px; font-family: "Arial";' textLength='31.77px' lengthAdjust='spacingAndGlyphs'>rank 54/4,397</text>
+<text x='252.81' y='606.54' style='font-size: 5.20px; font-family: "Arial";' textLength='31.77px' lengthAdjust='spacingAndGlyphs'>rank 44/4,397</text>
+<text x='252.81' y='626.71' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.57, 1/4</text>
+<text x='252.81' y='646.87' style='font-size: 5.20px; font-family: "Arial";' textLength='24.53px' lengthAdjust='spacingAndGlyphs'>p 0.57, 0/4</text>
+<text x='252.81' y='667.04' style='font-size: 5.20px; font-family: "Arial";' textLength='34.66px' lengthAdjust='spacingAndGlyphs'>rank 349/4,397</text>
+<text x='252.81' y='687.21' style='font-size: 5.20px; font-family: "Arial";' textLength='34.27px' lengthAdjust='spacingAndGlyphs'>rank 114/4,397</text>
+<text x='300.25' y='41.82' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='132.89px' lengthAdjust='spacingAndGlyphs'>Keyword patterns only: stress; biotic stress; stress response</text>
+<text x='300.25' y='61.99' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='60.05px' lengthAdjust='spacingAndGlyphs'>Keyword patterns only: salt</text>
+<text x='300.25' y='78.56' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='156.55px' lengthAdjust='spacingAndGlyphs'>BLAST relatives 66%; GO slim + KEGG 20%; protein embedding 13%;</text>
+<text x='300.25' y='85.76' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='52.84px' lengthAdjust='spacingAndGlyphs'>chromosome region 1%</text>
+<text x='300.25' y='98.72' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='168.12px' lengthAdjust='spacingAndGlyphs'>Co-expression 82%; gene/protein structure 11%; OGR DNA embedding 4%;</text>
+<text x='300.25' y='105.92' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='44.36px' lengthAdjust='spacingAndGlyphs'>BLAST relatives 3%</text>
+<text x='300.25' y='122.49' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='47.83px' lengthAdjust='spacingAndGlyphs'>Language model only</text>
+<text x='300.25' y='142.65' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='73.97px' lengthAdjust='spacingAndGlyphs'>Both: drought; drought resistance</text>
+<text x='300.25' y='159.22' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='178.75px' lengthAdjust='spacingAndGlyphs'>Co-expression 90%; protein embedding 5%; OGR DNA embedding 2%; STRING</text>
+<text x='300.25' y='166.42' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='78.70px' lengthAdjust='spacingAndGlyphs'>links 2%; gene/protein structure 1%</text>
+<text x='300.25' y='179.39' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='170.30px' lengthAdjust='spacingAndGlyphs'>Co-expression 79%; gene/protein structure 14%; GO slim + KEGG 3%; OGR</text>
+<text x='300.25' y='186.59' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='86.70px' lengthAdjust='spacingAndGlyphs'>DNA embedding 2%; STRING links 2%</text>
+<text x='300.25' y='203.15' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='97.00px' lengthAdjust='spacingAndGlyphs'>Both: salinity; salt stress; salt; salinity stress</text>
+<text x='300.25' y='223.32' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='47.83px' lengthAdjust='spacingAndGlyphs'>Language model only</text>
+<text x='300.25' y='239.88' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='162.41px' lengthAdjust='spacingAndGlyphs'>Co-expression 48%; protein embedding 28%; promoter motifs 12%; OGR</text>
+<text x='300.25' y='247.08' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='86.70px' lengthAdjust='spacingAndGlyphs'>DNA embedding 3%; STRING links 3%</text>
+<text x='300.25' y='260.05' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='163.53px' lengthAdjust='spacingAndGlyphs'>Co-expression 37%; protein embedding 25%; gene/protein structure 16%;</text>
+<text x='300.25' y='267.25' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='112.05px' lengthAdjust='spacingAndGlyphs'>GO slim + KEGG 12%; known TF binding sites 3%</text>
+<text x='300.25' y='283.82' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='70.89px' lengthAdjust='spacingAndGlyphs'>Both: cold tolerance; cold stress</text>
+<text x='300.25' y='303.98' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='48.92px' lengthAdjust='spacingAndGlyphs'>Both: cold stress; cold</text>
+<text x='300.25' y='320.55' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='162.97px' lengthAdjust='spacingAndGlyphs'>Protein embedding 31%; co-expression 28%; gene/protein structure 20%;</text>
+<text x='300.25' y='327.75' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='97.30px' lengthAdjust='spacingAndGlyphs'>chromosome region 12%; STRING links 4%</text>
+<text x='300.25' y='340.72' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='158.70px' lengthAdjust='spacingAndGlyphs'>Co-expression 59%; chromosome region 14%; protein embedding 11%;</text>
+<text x='300.25' y='347.92' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='98.97px' lengthAdjust='spacingAndGlyphs'>STRING links 6%; gene/protein structure 5%</text>
+<text x='300.25' y='364.48' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='47.83px' lengthAdjust='spacingAndGlyphs'>Language model only</text>
+<text x='300.25' y='384.65' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='47.83px' lengthAdjust='spacingAndGlyphs'>Language model only</text>
+<text x='300.25' y='401.21' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='163.53px' lengthAdjust='spacingAndGlyphs'>Co-expression 31%; gene/protein structure 21%; protein embedding 16%;</text>
+<text x='300.25' y='408.41' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='91.45px' lengthAdjust='spacingAndGlyphs'>protein domains 15%; STRING links 14%</text>
+<text x='300.25' y='421.38' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='172.77px' lengthAdjust='spacingAndGlyphs'>Protein embedding 24%; co-expression 23%; GO slim + KEGG 18%; STRING</text>
+<text x='300.25' y='428.58' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='70.81px' lengthAdjust='spacingAndGlyphs'>links 11%; protein domains 10%</text>
+<text x='300.25' y='445.15' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='82.58px' lengthAdjust='spacingAndGlyphs'>Keyword patterns only: submergence</text>
+<text x='300.25' y='465.31' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='47.83px' lengthAdjust='spacingAndGlyphs'>Language model only</text>
+<text x='300.25' y='485.48' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='33.36px' lengthAdjust='spacingAndGlyphs'>No gene called</text>
+<text x='300.25' y='505.64' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='66.44px' lengthAdjust='spacingAndGlyphs'>Both: reactive oxygen species</text>
+<text x='300.25' y='525.81' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='31.69px' lengthAdjust='spacingAndGlyphs'>Both: catalase</text>
+<text x='300.25' y='542.38' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='168.64px' lengthAdjust='spacingAndGlyphs'>GO slim + KEGG 31%; protein embedding 23%; co-expression 16%; protein</text>
+<text x='300.25' y='549.58' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='71.98px' lengthAdjust='spacingAndGlyphs'>domains 10%; STRING links 9%</text>
+<text x='300.25' y='562.54' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='168.64px' lengthAdjust='spacingAndGlyphs'>GO slim + KEGG 32%; protein embedding 29%; co-expression 15%; protein</text>
+<text x='300.25' y='569.74' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='71.61px' lengthAdjust='spacingAndGlyphs'>domains 11%; STRING links 7%</text>
+<text x='300.25' y='586.31' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='80.62px' lengthAdjust='spacingAndGlyphs'>Both: arsenite; arsenic accumulation</text>
+<text x='300.25' y='606.47' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='47.83px' lengthAdjust='spacingAndGlyphs'>Language model only</text>
+<text x='300.25' y='623.04' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='163.34px' lengthAdjust='spacingAndGlyphs'>Protein domains 45%; GO slim + KEGG 25%; co-expression 12%; protein</text>
+<text x='300.25' y='630.24' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='93.45px' lengthAdjust='spacingAndGlyphs'>embedding 8%; gene/protein structure 5%</text>
+<text x='300.25' y='643.21' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='164.19px' lengthAdjust='spacingAndGlyphs'>Protein domains 34%; GO slim + KEGG 18%; gene/protein structure 16%;</text>
+<text x='300.25' y='650.41' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='97.80px' lengthAdjust='spacingAndGlyphs'>protein embedding 12%; co-expression 11%</text>
+<text x='300.25' y='666.97' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='47.83px' lengthAdjust='spacingAndGlyphs'>Language model only</text>
+<text x='300.25' y='687.14' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='47.83px' lengthAdjust='spacingAndGlyphs'>Language model only</text>
+<text x='300.25' y='707.30' style='font-size: 5.00px;fill: #404040; font-family: "Arial";' textLength='33.36px' lengthAdjust='spacingAndGlyphs'>No gene called</text>
+</g>
+<g clip-path='url(#cpMC4wMHw0ODEuODl8MC4wMHw3NDcuMjE=)'>
+<text x='3.74' y='725.65' style='font-size: 6.00px;fill: #404040; font-family: "Arial";' textLength='298.28px' lengthAdjust='spacingAndGlyphs'>Example genes per category. Two learned (known) and two predicted genes for each category, with their scores,</text>
+<text x='3.74' y='733.93' style='font-size: 6.00px;fill: #404040; font-family: "Arial";' textLength='291.86px' lengthAdjust='spacingAndGlyphs'>as a table running over seven pages (files FigD8_examples_p1 to _p7). The written explanation of each gene,</text>
+<text x='3.74' y='742.21' style='font-size: 6.00px;fill: #404040; font-family: "Arial";' textLength='115.84px' lengthAdjust='spacingAndGlyphs'>with its evidence, is in example_genes.xlsx.</text>
+</g>
+</g>
+</svg>

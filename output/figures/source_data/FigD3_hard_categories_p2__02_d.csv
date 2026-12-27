@@ -1,0 +1,129 @@
+"Category","Data","Pct"
+"Hormones (Any)","Expression",100
+"Hormones (Any)","Pfam domain",95.0387596899225
+"Hormones (Any)","GO terms",91.7054263565891
+"Hormones (Any)","KEGG pathway",34.1085271317829
+"Signalling (Any)","Expression",100
+"Signalling (Any)","Pfam domain",94.3447037701975
+"Signalling (Any)","GO terms",90.8438061041293
+"Signalling (Any)","KEGG pathway",31.508078994614
+"Auxin","Expression",100
+"Auxin","Pfam domain",95.4356846473029
+"Auxin","GO terms",90.4564315352697
+"Auxin","KEGG pathway",30.2904564315353
+"Gibberellin","Expression",100
+"Gibberellin","Pfam domain",92.156862745098
+"Gibberellin","GO terms",94.6078431372549
+"Gibberellin","KEGG pathway",31.8627450980392
+"Brassinosteroid","Expression",100
+"Brassinosteroid","Pfam domain",94.9275362318841
+"Brassinosteroid","GO terms",88.4057971014493
+"Brassinosteroid","KEGG pathway",36.231884057971
+"Abscisic Acid","Expression",100
+"Abscisic Acid","Pfam domain",96.5417867435158
+"Abscisic Acid","GO terms",92.2190201729107
+"Abscisic Acid","KEGG pathway",34.8703170028818
+"Jasmonate","Expression",100
+"Jasmonate","Pfam domain",94.9324324324324
+"Jasmonate","GO terms",93.2432432432432
+"Jasmonate","KEGG pathway",38.1756756756757
+"Salicylic Acid","Expression",100
+"Salicylic Acid","Pfam domain",97.1264367816092
+"Salicylic Acid","GO terms",92.5287356321839
+"Salicylic Acid","KEGG pathway",28.735632183908
+"Ethylene","Expression",100
+"Ethylene","Pfam domain",98.125
+"Ethylene","GO terms",95
+"Ethylene","KEGG pathway",40
+"Cytokinin","Expression",100
+"Cytokinin","Pfam domain",96.3855421686747
+"Cytokinin","GO terms",91.566265060241
+"Cytokinin","KEGG pathway",36.144578313253
+"Strigolactone","Expression",100
+"Strigolactone","Pfam domain",92.3076923076923
+"Strigolactone","GO terms",84.6153846153846
+"Strigolactone","KEGG pathway",42.3076923076923
+"Calcium Signalling","Expression",100
+"Calcium Signalling","Pfam domain",98.2142857142857
+"Calcium Signalling","GO terms",94.6428571428571
+"Calcium Signalling","KEGG pathway",39.2857142857143
+"Light Signalling and Circadian Clock","Expression",100
+"Light Signalling and Circadian Clock","Pfam domain",93.75
+"Light Signalling and Circadian Clock","GO terms",92.1875
+"Light Signalling and Circadian Clock","KEGG pathway",35.9375
+"Transport (Any)","Expression",100
+"Transport (Any)","Pfam domain",96.9981238273921
+"Transport (Any)","GO terms",93.9962476547842
+"Transport (Any)","KEGG pathway",24.577861163227
+"Metabolism (Any)","Expression",100
+"Metabolism (Any)","Pfam domain",95.8217270194986
+"Metabolism (Any)","GO terms",92.3862581244197
+"Metabolism (Any)","KEGG pathway",38.2544103992572
+"Chloroplast and Photosynthesis","Expression",100
+"Chloroplast and Photosynthesis","Pfam domain",96.0843373493976
+"Chloroplast and Photosynthesis","GO terms",93.8253012048193
+"Chloroplast and Photosynthesis","KEGG pathway",40.9638554216867
+"Mitochondria and Respiration","Expression",100
+"Mitochondria and Respiration","Pfam domain",96.078431372549
+"Mitochondria and Respiration","GO terms",85.2941176470588
+"Mitochondria and Respiration","KEGG pathway",44.1176470588235
+"Sugar","Expression",100
+"Sugar","Pfam domain",99.0654205607477
+"Sugar","GO terms",95.3271028037383
+"Sugar","KEGG pathway",35.5140186915888
+"Cell Wall","Expression",100
+"Cell Wall","Pfam domain",94.0909090909091
+"Cell Wall","GO terms",89.5454545454545
+"Cell Wall","KEGG pathway",30
+"Lipids and Fatty Acids","Expression",100
+"Lipids and Fatty Acids","Pfam domain",93.0232558139535
+"Lipids and Fatty Acids","GO terms",90.6976744186046
+"Lipids and Fatty Acids","KEGG pathway",41.8604651162791
+"Flavonoids and Secondary Metabolites","Expression",100
+"Flavonoids and Secondary Metabolites","Pfam domain",100
+"Flavonoids and Secondary Metabolites","GO terms",100
+"Flavonoids and Secondary Metabolites","KEGG pathway",58.1395348837209
+"Nutrient Uptake (Any)","Expression",100
+"Nutrient Uptake (Any)","Pfam domain",95.9715639810426
+"Nutrient Uptake (Any)","GO terms",94.5497630331754
+"Nutrient Uptake (Any)","KEGG pathway",28.9099526066351
+"Nitrogen","Expression",100
+"Nitrogen","Pfam domain",96.5753424657534
+"Nitrogen","GO terms",96.5753424657534
+"Nitrogen","KEGG pathway",39.041095890411
+"Phosphate","Expression",100
+"Phosphate","Pfam domain",98
+"Phosphate","GO terms",95.3333333333333
+"Phosphate","KEGG pathway",33.3333333333333
+"Micronutrients","Expression",100
+"Micronutrients","Pfam domain",95.1871657754011
+"Micronutrients","GO terms",95.1871657754011
+"Micronutrients","KEGG pathway",18.716577540107
+"Cell Biology (Any)","Expression",100
+"Cell Biology (Any)","Pfam domain",95.1013513513514
+"Cell Biology (Any)","GO terms",90.5405405405405
+"Cell Biology (Any)","KEGG pathway",30.5743243243243
+"Autophagy and Protein Degradation","Expression",100
+"Autophagy and Protein Degradation","Pfam domain",96.2025316455696
+"Autophagy and Protein Degradation","GO terms",91.1392405063291
+"Autophagy and Protein Degradation","KEGG pathway",36.7088607594937
+"Protein Trafficking and ER Stress","Expression",100
+"Protein Trafficking and ER Stress","Pfam domain",93.2584269662921
+"Protein Trafficking and ER Stress","GO terms",92.1348314606742
+"Protein Trafficking and ER Stress","KEGG pathway",39.3258426966292
+"Epigenetics and Chromatin","Expression",100
+"Epigenetics and Chromatin","Pfam domain",94.2528735632184
+"Epigenetics and Chromatin","GO terms",93.1034482758621
+"Epigenetics and Chromatin","KEGG pathway",33.3333333333333
+"Small RNAs","Expression",100
+"Small RNAs","Pfam domain",93.3333333333333
+"Small RNAs","GO terms",93.3333333333333
+"Small RNAs","KEGG pathway",20
+"RNA Processing and Editing","Expression",100
+"RNA Processing and Editing","Pfam domain",95.1612903225807
+"RNA Processing and Editing","GO terms",88.7096774193548
+"RNA Processing and Editing","KEGG pathway",22.5806451612903
+"DNA Repair and Recombination","Expression",100
+"DNA Repair and Recombination","Pfam domain",93.2203389830508
+"DNA Repair and Recombination","GO terms",94.9152542372881
+"DNA Repair and Recombination","KEGG pathway",35.5932203389831

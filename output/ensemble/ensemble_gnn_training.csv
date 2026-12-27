@@ -1,0 +1,181 @@
+﻿Scheme,Part,Seed,Epochs_run,Best_epoch,Validation_loss
+outer fold 1,inner fold 1,1,41,11,0.70628
+outer fold 1,inner fold 1,2,41,11,0.72413
+outer fold 1,inner fold 1,3,38,8,0.7038
+outer fold 1,inner fold 1,4,41,11,0.72194
+outer fold 1,inner fold 1,5,44,14,0.68275
+outer fold 1,inner fold 2,1,40,10,0.7566
+outer fold 1,inner fold 2,2,41,11,0.71009
+outer fold 1,inner fold 2,3,44,14,0.68182
+outer fold 1,inner fold 2,4,39,9,0.70748
+outer fold 1,inner fold 2,5,43,13,0.71196
+outer fold 1,inner fold 3,1,41,11,0.69987
+outer fold 1,inner fold 3,2,41,11,0.68711
+outer fold 1,inner fold 3,3,41,11,0.69879
+outer fold 1,inner fold 3,4,38,8,0.71857
+outer fold 1,inner fold 3,5,41,11,0.71743
+outer fold 1,inner fold 4,1,40,10,0.69229
+outer fold 1,inner fold 4,2,43,13,0.70733
+outer fold 1,inner fold 4,3,38,8,0.72539
+outer fold 1,inner fold 4,4,38,8,0.74074
+outer fold 1,inner fold 4,5,39,9,0.70316
+outer fold 1,inner fold 5,1,40,10,0.7251
+outer fold 1,inner fold 5,2,38,8,0.71074
+outer fold 1,inner fold 5,3,39,9,0.7033
+outer fold 1,inner fold 5,4,40,10,0.71543
+outer fold 1,inner fold 5,5,36,6,0.76963
+outer fold 1,all training genes,1,45,15,0.71755
+outer fold 1,all training genes,2,45,15,0.67741
+outer fold 1,all training genes,3,41,11,0.71273
+outer fold 1,all training genes,4,42,12,0.70548
+outer fold 1,all training genes,5,44,14,0.69022
+outer fold 2,inner fold 1,1,40,10,0.69798
+outer fold 2,inner fold 1,2,39,9,0.72435
+outer fold 2,inner fold 1,3,41,11,0.70707
+outer fold 2,inner fold 1,4,39,9,0.70954
+outer fold 2,inner fold 1,5,37,7,0.70757
+outer fold 2,inner fold 2,1,42,12,0.70162
+outer fold 2,inner fold 2,2,40,10,0.71672
+outer fold 2,inner fold 2,3,38,8,0.73664
+outer fold 2,inner fold 2,4,42,12,0.70141
+outer fold 2,inner fold 2,5,39,9,0.72658
+outer fold 2,inner fold 3,1,40,10,0.70474
+outer fold 2,inner fold 3,2,42,12,0.69807
+outer fold 2,inner fold 3,3,42,12,0.69879
+outer fold 2,inner fold 3,4,43,13,0.70215
+outer fold 2,inner fold 3,5,41,11,0.68698
+outer fold 2,inner fold 4,1,40,10,0.70726
+outer fold 2,inner fold 4,2,39,9,0.69757
+outer fold 2,inner fold 4,3,41,11,0.70917
+outer fold 2,inner fold 4,4,40,10,0.72214
+outer fold 2,inner fold 4,5,43,13,0.69523
+outer fold 2,inner fold 5,1,42,12,0.71825
+outer fold 2,inner fold 5,2,39,9,0.70598
+outer fold 2,inner fold 5,3,44,14,0.68224
+outer fold 2,inner fold 5,4,39,9,0.70581
+outer fold 2,inner fold 5,5,40,10,0.69336
+outer fold 2,all training genes,1,43,13,0.67969
+outer fold 2,all training genes,2,44,14,0.70585
+outer fold 2,all training genes,3,44,14,0.66478
+outer fold 2,all training genes,4,43,13,0.69524
+outer fold 2,all training genes,5,40,10,0.70155
+outer fold 3,inner fold 1,1,42,12,0.68557
+outer fold 3,inner fold 1,2,41,11,0.6916
+outer fold 3,inner fold 1,3,44,14,0.6868
+outer fold 3,inner fold 1,4,41,11,0.70755
+outer fold 3,inner fold 1,5,39,9,0.7263
+outer fold 3,inner fold 2,1,40,10,0.69112
+outer fold 3,inner fold 2,2,44,14,0.71189
+outer fold 3,inner fold 2,3,38,8,0.71669
+outer fold 3,inner fold 2,4,43,13,0.679
+outer fold 3,inner fold 2,5,38,8,0.72095
+outer fold 3,inner fold 3,1,41,11,0.70737
+outer fold 3,inner fold 3,2,41,11,0.69464
+outer fold 3,inner fold 3,3,40,10,0.72684
+outer fold 3,inner fold 3,4,44,14,0.7144
+outer fold 3,inner fold 3,5,43,13,0.68223
+outer fold 3,inner fold 4,1,43,13,0.70113
+outer fold 3,inner fold 4,2,42,12,0.71793
+outer fold 3,inner fold 4,3,41,11,0.72806
+outer fold 3,inner fold 4,4,37,7,0.70486
+outer fold 3,inner fold 4,5,40,10,0.73314
+outer fold 3,inner fold 5,1,41,11,0.70528
+outer fold 3,inner fold 5,2,43,13,0.69618
+outer fold 3,inner fold 5,3,42,12,0.65901
+outer fold 3,inner fold 5,4,42,12,0.69577
+outer fold 3,inner fold 5,5,39,9,0.72602
+outer fold 3,all training genes,1,41,11,0.69958
+outer fold 3,all training genes,2,42,12,0.69768
+outer fold 3,all training genes,3,42,12,0.68124
+outer fold 3,all training genes,4,44,14,0.66746
+outer fold 3,all training genes,5,43,13,0.71008
+outer fold 4,inner fold 1,1,39,9,0.70702
+outer fold 4,inner fold 1,2,38,8,0.73289
+outer fold 4,inner fold 1,3,40,10,0.69123
+outer fold 4,inner fold 1,4,38,8,0.74336
+outer fold 4,inner fold 1,5,40,10,0.69091
+outer fold 4,inner fold 2,1,38,8,0.71049
+outer fold 4,inner fold 2,2,41,11,0.72843
+outer fold 4,inner fold 2,3,39,9,0.73312
+outer fold 4,inner fold 2,4,41,11,0.73509
+outer fold 4,inner fold 2,5,39,9,0.70552
+outer fold 4,inner fold 3,1,40,10,0.69573
+outer fold 4,inner fold 3,2,39,9,0.72181
+outer fold 4,inner fold 3,3,39,9,0.71931
+outer fold 4,inner fold 3,4,42,12,0.68075
+outer fold 4,inner fold 3,5,39,9,0.72845
+outer fold 4,inner fold 4,1,40,10,0.69928
+outer fold 4,inner fold 4,2,42,12,0.70684
+outer fold 4,inner fold 4,3,43,13,0.70024
+outer fold 4,inner fold 4,4,40,10,0.70199
+outer fold 4,inner fold 4,5,38,8,0.73283
+outer fold 4,inner fold 5,1,40,10,0.72082
+outer fold 4,inner fold 5,2,41,11,0.71004
+outer fold 4,inner fold 5,3,41,11,0.71955
+outer fold 4,inner fold 5,4,43,13,0.68641
+outer fold 4,inner fold 5,5,41,11,0.67911
+outer fold 4,all training genes,1,42,12,0.6853
+outer fold 4,all training genes,2,42,12,0.73381
+outer fold 4,all training genes,3,42,12,0.69306
+outer fold 4,all training genes,4,39,9,0.71148
+outer fold 4,all training genes,5,42,12,0.66236
+outer fold 5,inner fold 1,1,40,10,0.68901
+outer fold 5,inner fold 1,2,40,10,0.72172
+outer fold 5,inner fold 1,3,42,12,0.7499
+outer fold 5,inner fold 1,4,41,11,0.72774
+outer fold 5,inner fold 1,5,38,8,0.75379
+outer fold 5,inner fold 2,1,43,13,0.701
+outer fold 5,inner fold 2,2,41,11,0.68931
+outer fold 5,inner fold 2,3,42,12,0.70769
+outer fold 5,inner fold 2,4,41,11,0.72928
+outer fold 5,inner fold 2,5,42,12,0.68356
+outer fold 5,inner fold 3,1,39,9,0.70109
+outer fold 5,inner fold 3,2,40,10,0.73356
+outer fold 5,inner fold 3,3,40,10,0.70605
+outer fold 5,inner fold 3,4,43,13,0.67273
+outer fold 5,inner fold 3,5,40,10,0.70968
+outer fold 5,inner fold 4,1,42,12,0.68977
+outer fold 5,inner fold 4,2,42,12,0.68034
+outer fold 5,inner fold 4,3,41,11,0.7289
+outer fold 5,inner fold 4,4,40,10,0.72139
+outer fold 5,inner fold 4,5,43,13,0.69471
+outer fold 5,inner fold 5,1,40,10,0.70951
+outer fold 5,inner fold 5,2,41,11,0.67511
+outer fold 5,inner fold 5,3,37,7,0.72341
+outer fold 5,inner fold 5,4,39,9,0.70735
+outer fold 5,inner fold 5,5,41,11,0.72449
+outer fold 5,all training genes,1,42,12,0.68009
+outer fold 5,all training genes,2,41,11,0.69829
+outer fold 5,all training genes,3,40,10,0.67628
+outer fold 5,all training genes,4,44,14,0.6859
+outer fold 5,all training genes,5,41,11,0.70561
+time split,inner fold 1,1,38,8,0.71256
+time split,inner fold 1,2,40,10,0.72031
+time split,inner fold 1,3,37,7,0.75318
+time split,inner fold 1,4,37,7,0.72804
+time split,inner fold 1,5,39,9,0.71321
+time split,inner fold 2,1,38,8,0.69279
+time split,inner fold 2,2,39,9,0.72642
+time split,inner fold 2,3,39,9,0.73138
+time split,inner fold 2,4,37,7,0.75915
+time split,inner fold 2,5,38,8,0.74755
+time split,inner fold 3,1,38,8,0.7232
+time split,inner fold 3,2,40,10,0.72263
+time split,inner fold 3,3,36,6,0.73754
+time split,inner fold 3,4,38,8,0.70621
+time split,inner fold 3,5,39,9,0.70457
+time split,inner fold 4,1,37,7,0.74352
+time split,inner fold 4,2,38,8,0.72353
+time split,inner fold 4,3,38,8,0.72974
+time split,inner fold 4,4,40,10,0.71071
+time split,inner fold 4,5,38,8,0.68772
+time split,inner fold 5,1,39,9,0.69584
+time split,inner fold 5,2,38,8,0.70131
+time split,inner fold 5,3,37,7,0.72911
+time split,inner fold 5,4,38,8,0.75278
+time split,inner fold 5,5,41,11,0.71045
+time split,all training genes,1,41,11,0.69119
+time split,all training genes,2,39,9,0.7037
+time split,all training genes,3,44,14,0.70552
+time split,all training genes,4,42,12,0.73476
+time split,all training genes,5,43,13,0.71009

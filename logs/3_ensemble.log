@@ -1,0 +1,887 @@
+[paths] found in the project: --kegg-names kegg_pathway_list.txt; --jaspar JASPAR2026_CORE_plants_non-redundant_pfms_jaspar.zip; --tf-motifs Osj_TF_binding_motifs.meme.gz; --tf-motif-info Osj_TF_binding_motifs_information.txt; --rap-proteins IRGSP-1.0_protein_2026-02-05.fasta.gz; --rap-annotation rap_rice.gz; --go-slim osa1_r7.all_models.GOSlim.txt
+rice_ensemble 2026-11-20 with rice_pipeline 2026-11-13f
+[ensemble] label hierarchy: 1,656 labels added to 12 general categories from the categories under them (nutrient uptake (any) +56, growth and development (any) +341, signalling (any) +48, metabolism (any) +222, abiotic stress (any) +289, reproduction (any) +66, cell biology (any) +164, biotic stress (any) +149, root +16, disease resistance +22, seed, grain and yield (any) +94, hormones (any) +189)
+[function] rice TF motifs: 269 TF genes with known binding motifs
+[function] OGR embeddings: 55,986 genes, 2048 numbers each, summarised by 32 main axes (91% of the variation)
+[function] ESM-2 embeddings: 55,983 genes, 1280 numbers each, summarised by 32 main axes (72% of the variation)
+[function] MSU GO slim: 93 terms on 25,409 genes; 25,409 genes with an Arabidopsis homolog
+[function] BLAST relatives: 37,618 genes with a relative (>= 30% identity)
+[ensemble] building the gene-gene networks ...
+[ensemble] network: motif similarity (37381 s)
+[ensemble] network: OGR similarity (53 s)
+[ensemble] network: ESM-2 similarity (52 s)
+[ensemble] network: GO/KEGG similarity (16 s)
+[ensemble] network: structure similarity (51 s)
+[ensemble] network co-expression                (co-expression): 3,737,460 links
+[ensemble] network co-expression in Root        (tissue co-expression): 3,115,036 links
+[ensemble] network co-expression in Leaf        (tissue co-expression): 2,808,104 links
+[ensemble] network co-expression in Shoot       (tissue co-expression): 2,664,236 links
+[ensemble] network co-expression in Anther      (tissue co-expression): 2,948,380 links
+[ensemble] network co-expression in Seed        (tissue co-expression): 2,452,220 links
+[ensemble] network co-expression in Panicle     (tissue co-expression): 2,490,424 links
+[ensemble] network STRING                       (STRING links): 2,184,808 links
+[ensemble] network shared domains               (protein domains): 51,992 links
+[ensemble] network TF-target links              (known TF binding sites): 4,854,600 links
+[ensemble] network chromosome neighbours        (chromosome region): 1,606,666 links
+[ensemble] network BLAST relatives              (BLAST relatives): 321,808 links
+[ensemble] network motif similarity             (promoter motifs): 2,942,890 links
+[ensemble] network OGR similarity               (OGR DNA embedding): 2,334,566 links
+[ensemble] network ESM-2 similarity             (protein embedding): 2,448,682 links
+[ensemble] network GO/KEGG similarity           (GO slim + KEGG): 1,153,932 links
+[ensemble] network structure similarity         (gene/protein structure): 2,319,890 links
+[ensemble] GNN: one network per fold and seed for all 76 categories at once (6 schemes x 6 x 5 seeds)
+[ensemble] GNN: trained networks' scores reused from the cache
+[ensemble] 76 categories (31 already done, from the cache), 12 data types, 17 networks, models: trees, formula, network, gnn, ensemble; nested cross-validation 5 x 5 folds, time split at 2018: 21,060 tree models to fit
+[ensemble]   27 / 21,060 tree models fitted (0%), 24.7 tree models fitted/min, about 14 h 12 min left (ETA 12:59); category 1/45: reproduction (any)
+[ensemble]   58 / 21,060 tree models fitted (0%), 27.0 tree models fitted/min, about 12 h 57 min left (ETA 11:45); category 1/45: reproduction (any)
+[ensemble]   79 / 21,060 tree models fitted (0%), 24.7 tree models fitted/min, about 14 h 09 min left (ETA 12:58); category 1/45: reproduction (any)
+[ensemble]   110 / 21,060 tree models fitted (1%), 25.9 tree models fitted/min, about 13 h 27 min left (ETA 12:17); category 1/45: reproduction (any)
+[ensemble]   144 / 21,060 tree models fitted (1%), 25.7 tree models fitted/min, about 13 h 34 min left (ETA 12:25); category 1/45: reproduction (any)
+[ensemble]   174 / 21,060 tree models fitted (1%), 26.3 tree models fitted/min, about 13 h 15 min left (ETA 12:07); category 1/45: reproduction (any)
+[ensemble]   205 / 21,060 tree models fitted (1%), 26.8 tree models fitted/min, about 12 h 56 min left (ETA 11:50); category 1/45: reproduction (any)
+[ensemble]   226 / 21,060 tree models fitted (1%), 26.2 tree models fitted/min, about 13 h 16 min left (ETA 12:10); category 1/45: reproduction (any)
+[ensemble]   252 / 21,060 tree models fitted (1%), 26.1 tree models fitted/min, about 13 h 16 min left (ETA 12:11); category 1/45: reproduction (any)
+[ensemble]   267 / 21,060 tree models fitted (1%), 25.1 tree models fitted/min, about 13 h 49 min left (ETA 12:45); category 1/45: reproduction (any)
+[ensemble]   285 / 21,060 tree models fitted (1%), 24.4 tree models fitted/min, about 14 h 11 min left (ETA 13:08); category 1/45: reproduction (any)
+[ensemble]   300 / 21,060 tree models fitted (1%), 23.2 tree models fitted/min, about 14 h 53 min left (ETA 13:52); category 1/45: reproduction (any)
+[ensemble]   322 / 21,060 tree models fitted (2%), 23.1 tree models fitted/min, about 14 h 57 min left (ETA 13:57); category 1/45: reproduction (any)
+[ensemble]   344 / 21,060 tree models fitted (2%), 22.8 tree models fitted/min, about 15 h 07 min left (ETA 14:08); category 1/45: reproduction (any)
+[ensemble]   369 / 21,060 tree models fitted (2%), 23.0 tree models fitted/min, about 15 h 01 min left (ETA 14:03); category 1/45: reproduction (any)
+[ensemble]   383 / 21,060 tree models fitted (2%), 22.3 tree models fitted/min, about 15 h 26 min left (ETA 14:29); category 1/45: reproduction (any)
+[ensemble]   409 / 21,060 tree models fitted (2%), 22.5 tree models fitted/min, about 15 h 17 min left (ETA 14:21); category 1/45: reproduction (any)
+[ensemble]   443 / 21,060 tree models fitted (2%), 22.9 tree models fitted/min, about 14 h 58 min left (ETA 14:03); category 1/45: reproduction (any)
+[ensemble] reproduction (any)           AUPRC/random  trees  1.36  formula  1.93  network  1.98  gnn  1.53  ensemble  1.99   3279 new genes called   mix used in 5/5 folds   (20 min)
+[ensemble]   469 / 21,060 tree models fitted (2%), 22.9 tree models fitted/min, about 14 h 58 min left (ETA 14:05); category 2/45: heading date
+[ensemble]   500 / 21,060 tree models fitted (2%), 23.2 tree models fitted/min, about 14 h 46 min left (ETA 13:54); category 2/45: heading date
+[ensemble]   534 / 21,060 tree models fitted (3%), 23.2 tree models fitted/min, about 14 h 44 min left (ETA 13:53); category 2/45: heading date
+[ensemble]   560 / 21,060 tree models fitted (3%), 23.3 tree models fitted/min, about 14 h 39 min left (ETA 13:49); category 2/45: heading date
+[ensemble]   591 / 21,060 tree models fitted (3%), 23.5 tree models fitted/min, about 14 h 30 min left (ETA 13:41); category 2/45: heading date
+[ensemble]   613 / 21,060 tree models fitted (3%), 23.4 tree models fitted/min, about 14 h 32 min left (ETA 13:44); category 2/45: heading date
+[ensemble]   638 / 21,060 tree models fitted (3%), 23.4 tree models fitted/min, about 14 h 31 min left (ETA 13:44); category 2/45: heading date
+[ensemble]   668 / 21,060 tree models fitted (3%), 23.6 tree models fitted/min, about 14 h 22 min left (ETA 13:36); category 2/45: heading date
+[ensemble]   690 / 21,060 tree models fitted (3%), 23.5 tree models fitted/min, about 14 h 27 min left (ETA 13:42); category 2/45: heading date
+[ensemble]   716 / 21,060 tree models fitted (3%), 23.5 tree models fitted/min, about 14 h 24 min left (ETA 13:40); category 2/45: heading date
+[ensemble]   747 / 21,060 tree models fitted (4%), 23.7 tree models fitted/min, about 14 h 16 min left (ETA 13:33); category 2/45: heading date
+[ensemble]   769 / 21,060 tree models fitted (4%), 23.6 tree models fitted/min, about 14 h 17 min left (ETA 13:36); category 2/45: heading date
+[ensemble]   797 / 21,060 tree models fitted (4%), 23.8 tree models fitted/min, about 14 h 12 min left (ETA 13:31); category 2/45: heading date
+[ensemble]   825 / 21,060 tree models fitted (4%), 23.9 tree models fitted/min, about 14 h 07 min left (ETA 13:28); category 2/45: heading date
+[ensemble]   848 / 21,060 tree models fitted (4%), 23.8 tree models fitted/min, about 14 h 08 min left (ETA 13:29); category 2/45: heading date
+[ensemble]   876 / 21,060 tree models fitted (4%), 23.9 tree models fitted/min, about 14 h 03 min left (ETA 13:25); category 2/45: heading date
+[ensemble]   902 / 21,060 tree models fitted (4%), 24.0 tree models fitted/min, about 14 h 00 min left (ETA 13:23); category 2/45: heading date
+[ensemble]   924 / 21,060 tree models fitted (4%), 23.9 tree models fitted/min, about 14 h 02 min left (ETA 13:27); category 2/45: heading date
+[ensemble] heading date                 AUPRC/random  trees  2.66  formula  5.82  network  6.73  gnn  2.54  ensemble  6.72   24 new genes called   mix used in 5/5 folds   (19 min)
+[ensemble]   950 / 21,060 tree models fitted (5%), 23.9 tree models fitted/min, about 14 h 02 min left (ETA 13:28); category 3/45: flower and spikelet development
+[ensemble]   979 / 21,060 tree models fitted (5%), 24.0 tree models fitted/min, about 13 h 57 min left (ETA 13:23); category 3/45: flower and spikelet development
+[ensemble]   1,002 / 21,060 tree models fitted (5%), 23.9 tree models fitted/min, about 14 h 00 min left (ETA 13:28); category 3/45: flower and spikelet development
+[ensemble]   1,028 / 21,060 tree models fitted (5%), 23.9 tree models fitted/min, about 13 h 58 min left (ETA 13:27); category 3/45: flower and spikelet development
+[ensemble]   1,058 / 21,060 tree models fitted (5%), 24.0 tree models fitted/min, about 13 h 52 min left (ETA 13:22); category 3/45: flower and spikelet development
+[ensemble]   1,080 / 21,060 tree models fitted (5%), 23.9 tree models fitted/min, about 13 h 56 min left (ETA 13:27); category 3/45: flower and spikelet development
+[ensemble]   1,106 / 21,060 tree models fitted (5%), 23.9 tree models fitted/min, about 13 h 54 min left (ETA 13:26); category 3/45: flower and spikelet development
+[ensemble]   1,137 / 21,060 tree models fitted (5%), 24.0 tree models fitted/min, about 13 h 49 min left (ETA 13:22); category 3/45: flower and spikelet development
+[ensemble]   1,158 / 21,060 tree models fitted (5%), 23.9 tree models fitted/min, about 13 h 51 min left (ETA 13:25); category 3/45: flower and spikelet development
+[ensemble]   1,184 / 21,060 tree models fitted (6%), 23.9 tree models fitted/min, about 13 h 49 min left (ETA 13:25); category 3/45: flower and spikelet development
+[ensemble]   1,215 / 21,060 tree models fitted (6%), 24.0 tree models fitted/min, about 13 h 45 min left (ETA 13:22); category 3/45: flower and spikelet development
+[ensemble]   1,238 / 21,060 tree models fitted (6%), 24.0 tree models fitted/min, about 13 h 45 min left (ETA 13:22); category 3/45: flower and spikelet development
+[ensemble]   1,262 / 21,060 tree models fitted (6%), 24.0 tree models fitted/min, about 13 h 44 min left (ETA 13:23); category 3/45: flower and spikelet development
+[ensemble]   1,292 / 21,060 tree models fitted (6%), 24.1 tree models fitted/min, about 13 h 40 min left (ETA 13:19); category 3/45: flower and spikelet development
+[ensemble]   1,314 / 21,060 tree models fitted (6%), 24.0 tree models fitted/min, about 13 h 42 min left (ETA 13:22); category 3/45: flower and spikelet development
+[ensemble]   1,340 / 21,060 tree models fitted (6%), 24.0 tree models fitted/min, about 13 h 40 min left (ETA 13:21); category 3/45: flower and spikelet development
+[ensemble]   1,367 / 21,060 tree models fitted (6%), 24.1 tree models fitted/min, about 13 h 37 min left (ETA 13:20); category 3/45: flower and spikelet development
+[ensemble]   1,392 / 21,060 tree models fitted (7%), 24.1 tree models fitted/min, about 13 h 37 min left (ETA 13:21); category 3/45: flower and spikelet development
+[ensemble] flower and spikelet development AUPRC/random  trees  3.48  formula  4.95  network  5.48  gnn  4.30  ensemble  5.68   1 new genes called   mix used in 5/5 folds   (19 min)
+[ensemble]   1,422 / 21,060 tree models fitted (7%), 24.1 tree models fitted/min, about 13 h 33 min left (ETA 13:17); category 4/45: fertility
+[ensemble]   1,444 / 21,060 tree models fitted (7%), 24.1 tree models fitted/min, about 13 h 34 min left (ETA 13:20); category 4/45: fertility
+[ensemble]   1,445 / 21,060 tree models fitted (7%), 2.1 tree models fitted/min, about 6 d 10 h left (ETA 12-08 20:56); category 4/45: fertility
+[ensemble]   1,448 / 21,060 tree models fitted (7%), 2.1 tree models fitted/min, about 6 d 10 h left (ETA 12-08 20:51); category 4/45: fertility
+[ensemble]   1,457 / 21,060 tree models fitted (7%), 2.1 tree models fitted/min, about 6 d 9 h left (ETA 12-08 20:10); category 4/45: fertility
+[ensemble]   1,470 / 21,060 tree models fitted (7%), 2.1 tree models fitted/min, about 6 d 8 h left (ETA 12-08 18:57); category 4/45: fertility
+[ensemble]   1,496 / 21,060 tree models fitted (7%), 2.2 tree models fitted/min, about 6 d 6 h left (ETA 12-08 16:22); category 4/45: fertility
+[ensemble]   1,527 / 21,060 tree models fitted (7%), 2.2 tree models fitted/min, about 6 d 3 h left (ETA 12-08 13:20); category 4/45: fertility
+[ensemble]   1,561 / 21,060 tree models fitted (7%), 2.3 tree models fitted/min, about 5 d 23 h left (ETA 12-08 10:09); category 4/45: fertility
+[ensemble]   1,600 / 21,060 tree models fitted (8%), 2.3 tree models fitted/min, about 5 d 20 h left (ETA 12-08 06:36); category 4/45: fertility
+[ensemble]   1,631 / 21,060 tree models fitted (8%), 2.4 tree models fitted/min, about 5 d 17 h left (ETA 12-08 03:57); category 4/45: fertility
+[ensemble]   1,666 / 21,060 tree models fitted (8%), 2.4 tree models fitted/min, about 5 d 14 h left (ETA 12-08 01:02); category 4/45: fertility
+[ensemble]   1,704 / 21,060 tree models fitted (8%), 2.4 tree models fitted/min, about 5 d 11 h left (ETA 12-07 22:01); category 4/45: fertility
+[ensemble]   1,739 / 21,060 tree models fitted (8%), 2.5 tree models fitted/min, about 5 d 8 h left (ETA 12-07 19:21); category 4/45: fertility
+[ensemble]   1,774 / 21,060 tree models fitted (8%), 2.5 tree models fitted/min, about 5 d 6 h left (ETA 12-07 16:47); category 4/45: fertility
+[ensemble]   1,800 / 21,060 tree models fitted (9%), 2.6 tree models fitted/min, about 5 d 4 h left (ETA 12-07 14:59); category 4/45: fertility
+[ensemble]   1,827 / 21,060 tree models fitted (9%), 2.6 tree models fitted/min, about 5 d 2 h left (ETA 12-07 13:10); category 4/45: fertility
+[ensemble]   1,847 / 21,060 tree models fitted (9%), 2.6 tree models fitted/min, about 5 d 1 h left (ETA 12-07 11:57); category 4/45: fertility
+[ensemble] fertility                    AUPRC/random  trees  2.50  formula  4.18  network  4.02  gnn  2.98  ensemble  4.23   1203 new genes called   mix used in 5/5 folds   (644 min)
+[ensemble]   1,874 / 21,060 tree models fitted (9%), 2.7 tree models fitted/min, about 4 d 23 h left (ETA 12-07 10:13); category 5/45: female organs and fertilization
+[ensemble]   1,912 / 21,060 tree models fitted (9%), 2.7 tree models fitted/min, about 4 d 21 h left (ETA 12-07 07:49); category 5/45: female organs and fertilization
+[ensemble]   1,938 / 21,060 tree models fitted (9%), 2.8 tree models fitted/min, about 4 d 19 h left (ETA 12-07 06:18); category 5/45: female organs and fertilization
+[ensemble]   1,969 / 21,060 tree models fitted (9%), 2.8 tree models fitted/min, about 4 d 17 h left (ETA 12-07 04:30); category 5/45: female organs and fertilization
+[ensemble]   2,008 / 21,060 tree models fitted (10%), 2.8 tree models fitted/min, about 4 d 15 h left (ETA 12-07 02:14); category 5/45: female organs and fertilization
+[ensemble]   2,042 / 21,060 tree models fitted (10%), 2.9 tree models fitted/min, about 4 d 13 h left (ETA 12-07 00:22); category 5/45: female organs and fertilization
+[ensemble]   2,081 / 21,060 tree models fitted (10%), 2.9 tree models fitted/min, about 4 d 11 h left (ETA 12-06 22:15); category 5/45: female organs and fertilization
+[ensemble]   2,112 / 21,060 tree models fitted (10%), 3.0 tree models fitted/min, about 4 d 10 h left (ETA 12-06 20:41); category 5/45: female organs and fertilization
+[ensemble]   2,151 / 21,060 tree models fitted (10%), 3.0 tree models fitted/min, about 4 d 8 h left (ETA 12-06 18:42); category 5/45: female organs and fertilization
+[ensemble]   2,185 / 21,060 tree models fitted (10%), 3.1 tree models fitted/min, about 4 d 6 h left (ETA 12-06 17:05); category 5/45: female organs and fertilization
+[ensemble]   2,224 / 21,060 tree models fitted (11%), 3.1 tree models fitted/min, about 4 d 4 h left (ETA 12-06 15:14); category 5/45: female organs and fertilization
+[ensemble]   2,255 / 21,060 tree models fitted (11%), 3.2 tree models fitted/min, about 4 d 3 h left (ETA 12-06 13:51); category 5/45: female organs and fertilization
+[ensemble]   2,294 / 21,060 tree models fitted (11%), 3.2 tree models fitted/min, about 4 d 1 h left (ETA 12-06 12:07); category 5/45: female organs and fertilization
+[ensemble]   2,329 / 21,060 tree models fitted (11%), 3.3 tree models fitted/min, about 3 d 23 h left (ETA 12-06 10:37); category 5/45: female organs and fertilization
+[ensemble] female organs and fertilization AUPRC/random  trees 18.60  formula 23.26  network 18.95  gnn 11.33  ensemble 19.69   0 new genes called   mix used in 4/5 folds   (14 min)
+[ensemble]   2,362 / 21,060 tree models fitted (11%), 3.3 tree models fitted/min, about 3 d 22 h left (ETA 12-06 09:16); category 6/45: seed setting
+[ensemble]   2,395 / 21,060 tree models fitted (11%), 3.3 tree models fitted/min, about 3 d 21 h left (ETA 12-06 07:57); category 6/45: seed setting
+[ensemble]   2,424 / 21,060 tree models fitted (12%), 3.4 tree models fitted/min, about 3 d 20 h left (ETA 12-06 06:51); category 6/45: seed setting
+[ensemble]   2,459 / 21,060 tree models fitted (12%), 3.4 tree models fitted/min, about 3 d 18 h left (ETA 12-06 05:30); category 6/45: seed setting
+[ensemble]   2,489 / 21,060 tree models fitted (12%), 3.5 tree models fitted/min, about 3 d 17 h left (ETA 12-06 04:25); category 6/45: seed setting
+[ensemble]   2,523 / 21,060 tree models fitted (12%), 3.5 tree models fitted/min, about 3 d 16 h left (ETA 12-06 03:12); category 6/45: seed setting
+[ensemble]   2,562 / 21,060 tree models fitted (12%), 3.5 tree models fitted/min, about 3 d 15 h left (ETA 12-06 01:51); category 6/45: seed setting
+[ensemble]   2,593 / 21,060 tree models fitted (12%), 3.6 tree models fitted/min, about 3 d 13 h left (ETA 12-06 00:48); category 6/45: seed setting
+[ensemble]   2,631 / 21,060 tree models fitted (12%), 3.6 tree models fitted/min, about 3 d 12 h left (ETA 12-05 23:31); category 6/45: seed setting
+[ensemble]   2,658 / 21,060 tree models fitted (13%), 3.7 tree models fitted/min, about 3 d 11 h left (ETA 12-05 22:41); category 6/45: seed setting
+[ensemble]   2,696 / 21,060 tree models fitted (13%), 3.7 tree models fitted/min, about 3 d 10 h left (ETA 12-05 21:27); category 6/45: seed setting
+[ensemble]   2,723 / 21,060 tree models fitted (13%), 3.7 tree models fitted/min, about 3 d 9 h left (ETA 12-05 20:39); category 6/45: seed setting
+[ensemble]   2,762 / 21,060 tree models fitted (13%), 3.8 tree models fitted/min, about 3 d 8 h left (ETA 12-05 19:28); category 6/45: seed setting
+[ensemble]   2,796 / 21,060 tree models fitted (13%), 3.8 tree models fitted/min, about 3 d 7 h left (ETA 12-05 18:28); category 6/45: seed setting
+[ensemble] seed setting                 AUPRC/random  trees  1.24  formula  1.21  network  1.26  gnn  1.39  ensemble  1.30   0 new genes called   mix used in 5/5 folds   (15 min)
+[ensemble]   2,835 / 21,060 tree models fitted (13%), 3.9 tree models fitted/min, about 3 d 6 h left (ETA 12-05 17:21); category 7/45: seed, grain and yield (any)
+[ensemble]   2,874 / 21,060 tree models fitted (14%), 3.9 tree models fitted/min, about 3 d 5 h left (ETA 12-05 16:16); category 7/45: seed, grain and yield (any)
+[ensemble]   2,907 / 21,060 tree models fitted (14%), 4.0 tree models fitted/min, about 3 d 4 h left (ETA 12-05 15:23); category 7/45: seed, grain and yield (any)
+[ensemble]   2,942 / 21,060 tree models fitted (14%), 4.0 tree models fitted/min, about 3 d 3 h left (ETA 12-05 14:27); category 7/45: seed, grain and yield (any)
+[ensemble]   2,970 / 21,060 tree models fitted (14%), 4.0 tree models fitted/min, about 3 d 2 h left (ETA 12-05 13:45); category 7/45: seed, grain and yield (any)
+[ensemble]   3,009 / 21,060 tree models fitted (14%), 4.1 tree models fitted/min, about 3 d 1 h left (ETA 12-05 12:45); category 7/45: seed, grain and yield (any)
+[ensemble]   3,043 / 21,060 tree models fitted (14%), 4.1 tree models fitted/min, about 3 d 0 h left (ETA 12-05 11:56); category 7/45: seed, grain and yield (any)
+[ensemble]   3,082 / 21,060 tree models fitted (15%), 4.2 tree models fitted/min, about 2 d 23 h left (ETA 12-05 10:59); category 7/45: seed, grain and yield (any)
+[ensemble]   3,108 / 21,060 tree models fitted (15%), 4.2 tree models fitted/min, about 2 d 23 h left (ETA 12-05 10:24); category 7/45: seed, grain and yield (any)
+[ensemble]   3,135 / 21,060 tree models fitted (15%), 4.2 tree models fitted/min, about 2 d 22 h left (ETA 12-05 09:48); category 7/45: seed, grain and yield (any)
+[ensemble]   3,165 / 21,060 tree models fitted (15%), 4.3 tree models fitted/min, about 2 d 21 h left (ETA 12-05 09:08); category 7/45: seed, grain and yield (any)
+[ensemble]   3,188 / 21,060 tree models fitted (15%), 4.3 tree models fitted/min, about 2 d 21 h left (ETA 12-05 08:39); category 7/45: seed, grain and yield (any)
+[ensemble]   3,216 / 21,060 tree models fitted (15%), 4.3 tree models fitted/min, about 2 d 20 h left (ETA 12-05 08:03); category 7/45: seed, grain and yield (any)
+[ensemble]   3,243 / 21,060 tree models fitted (15%), 4.3 tree models fitted/min, about 2 d 20 h left (ETA 12-05 07:29); category 7/45: seed, grain and yield (any)
+[ensemble]   3,268 / 21,060 tree models fitted (16%), 4.4 tree models fitted/min, about 2 d 19 h left (ETA 12-05 06:58); category 7/45: seed, grain and yield (any)
+[ensemble] seed, grain and yield (any)  AUPRC/random  trees  1.10  formula  1.66  network  1.67  gnn  1.28  ensemble  1.72   1461 new genes called   mix used in 5/5 folds   (16 min)
+[ensemble]   3,295 / 21,060 tree models fitted (16%), 4.4 tree models fitted/min, about 2 d 19 h left (ETA 12-05 06:25); category 8/45: yield
+[ensemble]   3,329 / 21,060 tree models fitted (16%), 4.4 tree models fitted/min, about 2 d 18 h left (ETA 12-05 05:44); category 8/45: yield
+[ensemble]   3,353 / 21,060 tree models fitted (16%), 4.5 tree models fitted/min, about 2 d 18 h left (ETA 12-05 05:16); category 8/45: yield
+[ensemble]   3,381 / 21,060 tree models fitted (16%), 4.5 tree models fitted/min, about 2 d 17 h left (ETA 12-05 04:45); category 8/45: yield
+[ensemble]   3,412 / 21,060 tree models fitted (16%), 4.5 tree models fitted/min, about 2 d 16 h left (ETA 12-05 04:09); category 8/45: yield
+[ensemble]   3,433 / 21,060 tree models fitted (16%), 4.6 tree models fitted/min, about 2 d 16 h left (ETA 12-05 03:47); category 8/45: yield
+[ensemble]   3,464 / 21,060 tree models fitted (16%), 4.6 tree models fitted/min, about 2 d 15 h left (ETA 12-05 03:12); category 8/45: yield
+[ensemble]   3,498 / 21,060 tree models fitted (17%), 4.6 tree models fitted/min, about 2 d 15 h left (ETA 12-05 02:36); category 8/45: yield
+[ensemble]   3,524 / 21,060 tree models fitted (17%), 4.7 tree models fitted/min, about 2 d 14 h left (ETA 12-05 02:08); category 8/45: yield
+[ensemble]   3,555 / 21,060 tree models fitted (17%), 4.7 tree models fitted/min, about 2 d 14 h left (ETA 12-05 01:35); category 8/45: yield
+[ensemble]   3,580 / 21,060 tree models fitted (17%), 4.7 tree models fitted/min, about 2 d 13 h left (ETA 12-05 01:10); category 8/45: yield
+[ensemble]   3,607 / 21,060 tree models fitted (17%), 4.7 tree models fitted/min, about 2 d 13 h left (ETA 12-05 00:43); category 8/45: yield
+[ensemble]   3,641 / 21,060 tree models fitted (17%), 4.8 tree models fitted/min, about 2 d 12 h left (ETA 12-05 00:08); category 8/45: yield
+[ensemble]   3,664 / 21,060 tree models fitted (17%), 4.8 tree models fitted/min, about 2 d 12 h left (ETA 12-04 23:46); category 8/45: yield
+[ensemble]   3,693 / 21,060 tree models fitted (18%), 4.8 tree models fitted/min, about 2 d 11 h left (ETA 12-04 23:18); category 8/45: yield
+[ensemble]   3,724 / 21,060 tree models fitted (18%), 4.9 tree models fitted/min, about 2 d 11 h left (ETA 12-04 22:48); category 8/45: yield
+[ensemble] yield                        AUPRC/random  trees  1.16  formula  1.52  network  1.55  gnn  1.49  ensemble  1.58   0 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   3,749 / 21,060 tree models fitted (18%), 4.9 tree models fitted/min, about 2 d 10 h left (ETA 12-04 22:25); category 9/45: panicle and grain number
+[ensemble]   3,776 / 21,060 tree models fitted (18%), 4.9 tree models fitted/min, about 2 d 10 h left (ETA 12-04 21:59); category 9/45: panicle and grain number
+[ensemble]   3,810 / 21,060 tree models fitted (18%), 5.0 tree models fitted/min, about 2 d 9 h left (ETA 12-04 21:29); category 9/45: panicle and grain number
+[ensemble]   3,836 / 21,060 tree models fitted (18%), 5.0 tree models fitted/min, about 2 d 9 h left (ETA 12-04 21:06); category 9/45: panicle and grain number
+[ensemble]   3,867 / 21,060 tree models fitted (18%), 5.0 tree models fitted/min, about 2 d 9 h left (ETA 12-04 20:38); category 9/45: panicle and grain number
+[ensemble]   3,891 / 21,060 tree models fitted (18%), 5.0 tree models fitted/min, about 2 d 8 h left (ETA 12-04 20:17); category 9/45: panicle and grain number
+[ensemble]   3,918 / 21,060 tree models fitted (19%), 5.1 tree models fitted/min, about 2 d 8 h left (ETA 12-04 19:54); category 9/45: panicle and grain number
+[ensemble]   3,945 / 21,060 tree models fitted (19%), 5.1 tree models fitted/min, about 2 d 7 h left (ETA 12-04 19:31); category 9/45: panicle and grain number
+[ensemble]   3,968 / 21,060 tree models fitted (19%), 5.1 tree models fitted/min, about 2 d 7 h left (ETA 12-04 19:12); category 9/45: panicle and grain number
+[ensemble]   3,996 / 21,060 tree models fitted (19%), 5.2 tree models fitted/min, about 2 d 7 h left (ETA 12-04 18:49); category 9/45: panicle and grain number
+[ensemble]   4,023 / 21,060 tree models fitted (19%), 5.2 tree models fitted/min, about 2 d 6 h left (ETA 12-04 18:27); category 9/45: panicle and grain number
+[ensemble]   4,047 / 21,060 tree models fitted (19%), 5.2 tree models fitted/min, about 2 d 6 h left (ETA 12-04 18:08); category 9/45: panicle and grain number
+[ensemble]   4,074 / 21,060 tree models fitted (19%), 5.2 tree models fitted/min, about 2 d 6 h left (ETA 12-04 17:47); category 9/45: panicle and grain number
+[ensemble]   4,101 / 21,060 tree models fitted (19%), 5.3 tree models fitted/min, about 2 d 5 h left (ETA 12-04 17:25); category 9/45: panicle and grain number
+[ensemble]   4,124 / 21,060 tree models fitted (20%), 5.3 tree models fitted/min, about 2 d 5 h left (ETA 12-04 17:08); category 9/45: panicle and grain number
+[ensemble]   4,152 / 21,060 tree models fitted (20%), 5.3 tree models fitted/min, about 2 d 5 h left (ETA 12-04 16:46); category 9/45: panicle and grain number
+[ensemble]   4,179 / 21,060 tree models fitted (20%), 5.3 tree models fitted/min, about 2 d 4 h left (ETA 12-04 16:26); category 9/45: panicle and grain number
+[ensemble]   4,205 / 21,060 tree models fitted (20%), 5.4 tree models fitted/min, about 2 d 4 h left (ETA 12-04 16:07); category 9/45: panicle and grain number
+[ensemble] panicle and grain number     AUPRC/random  trees  1.37  formula  2.19  network  2.83  gnn  1.90  ensemble  2.87   10 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   4,239 / 21,060 tree models fitted (20%), 5.4 tree models fitted/min, about 2 d 3 h left (ETA 12-04 15:42); category 10/45: grain size
+[ensemble]   4,270 / 21,060 tree models fitted (20%), 5.4 tree models fitted/min, about 2 d 3 h left (ETA 12-04 15:19); category 10/45: grain size
+[ensemble]   4,291 / 21,060 tree models fitted (20%), 5.5 tree models fitted/min, about 2 d 3 h left (ETA 12-04 15:05); category 10/45: grain size
+[ensemble]   4,322 / 21,060 tree models fitted (21%), 5.5 tree models fitted/min, about 2 d 2 h left (ETA 12-04 14:42); category 10/45: grain size
+[ensemble]   4,356 / 21,060 tree models fitted (21%), 5.5 tree models fitted/min, about 2 d 2 h left (ETA 12-04 14:19); category 10/45: grain size
+[ensemble]   4,382 / 21,060 tree models fitted (21%), 5.5 tree models fitted/min, about 2 d 2 h left (ETA 12-04 14:01); category 10/45: grain size
+[ensemble]   4,413 / 21,060 tree models fitted (21%), 5.6 tree models fitted/min, about 2 d 1 h left (ETA 12-04 13:40); category 10/45: grain size
+[ensemble]   4,438 / 21,060 tree models fitted (21%), 5.6 tree models fitted/min, about 2 d 1 h left (ETA 12-04 13:24); category 10/45: grain size
+[ensemble]   4,465 / 21,060 tree models fitted (21%), 5.6 tree models fitted/min, about 2 d 1 h left (ETA 12-04 13:06); category 10/45: grain size
+[ensemble]   4,499 / 21,060 tree models fitted (21%), 5.7 tree models fitted/min, about 2 d 0 h left (ETA 12-04 12:43); category 10/45: grain size
+[ensemble]   4,521 / 21,060 tree models fitted (21%), 5.7 tree models fitted/min, about 2 d 0 h left (ETA 12-04 12:30); category 10/45: grain size
+[ensemble]   4,551 / 21,060 tree models fitted (22%), 5.7 tree models fitted/min, about 2 d 0 h left (ETA 12-04 12:11); category 10/45: grain size
+[ensemble]   4,582 / 21,060 tree models fitted (22%), 5.7 tree models fitted/min, about 1 d 23 h left (ETA 12-04 11:51); category 10/45: grain size
+[ensemble]   4,603 / 21,060 tree models fitted (22%), 5.8 tree models fitted/min, about 1 d 23 h left (ETA 12-04 11:39); category 10/45: grain size
+[ensemble]   4,634 / 21,060 tree models fitted (22%), 5.8 tree models fitted/min, about 1 d 23 h left (ETA 12-04 11:19); category 10/45: grain size
+[ensemble]   4,668 / 21,060 tree models fitted (22%), 5.8 tree models fitted/min, about 1 d 22 h left (ETA 12-04 10:59); category 10/45: grain size
+[ensemble] grain size                   AUPRC/random  trees  1.20  formula  2.47  network  3.45  gnn  1.84  ensemble  3.47   2 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   4,699 / 21,060 tree models fitted (22%), 5.9 tree models fitted/min, about 1 d 22 h left (ETA 12-04 10:40); category 11/45: grain quality
+[ensemble]   4,733 / 21,060 tree models fitted (22%), 5.9 tree models fitted/min, about 1 d 22 h left (ETA 12-04 10:19); category 11/45: grain quality
+[ensemble]   4,756 / 21,060 tree models fitted (23%), 5.9 tree models fitted/min, about 1 d 21 h left (ETA 12-04 10:07); category 11/45: grain quality
+[ensemble]   4,785 / 21,060 tree models fitted (23%), 5.9 tree models fitted/min, about 1 d 21 h left (ETA 12-04 09:50); category 11/45: grain quality
+[ensemble]   4,816 / 21,060 tree models fitted (23%), 6.0 tree models fitted/min, about 1 d 21 h left (ETA 12-04 09:32); category 11/45: grain quality
+[ensemble]   4,837 / 21,060 tree models fitted (23%), 6.0 tree models fitted/min, about 1 d 21 h left (ETA 12-04 09:21); category 11/45: grain quality
+[ensemble]   4,868 / 21,060 tree models fitted (23%), 6.0 tree models fitted/min, about 1 d 20 h left (ETA 12-04 09:03); category 11/45: grain quality
+[ensemble]   4,902 / 21,060 tree models fitted (23%), 6.1 tree models fitted/min, about 1 d 20 h left (ETA 12-04 08:45); category 11/45: grain quality
+[ensemble]   4,928 / 21,060 tree models fitted (23%), 6.1 tree models fitted/min, about 1 d 20 h left (ETA 12-04 08:31); category 11/45: grain quality
+[ensemble]   4,959 / 21,060 tree models fitted (24%), 6.1 tree models fitted/min, about 1 d 19 h left (ETA 12-04 08:14); category 11/45: grain quality
+[ensemble]   4,983 / 21,060 tree models fitted (24%), 6.1 tree models fitted/min, about 1 d 19 h left (ETA 12-04 08:01); category 11/45: grain quality
+[ensemble]   5,009 / 21,060 tree models fitted (24%), 6.2 tree models fitted/min, about 1 d 19 h left (ETA 12-04 07:48); category 11/45: grain quality
+[ensemble]   5,037 / 21,060 tree models fitted (24%), 6.2 tree models fitted/min, about 1 d 19 h left (ETA 12-04 07:33); category 11/45: grain quality
+[ensemble]   5,060 / 21,060 tree models fitted (24%), 6.2 tree models fitted/min, about 1 d 19 h left (ETA 12-04 07:22); category 11/45: grain quality
+[ensemble]   5,088 / 21,060 tree models fitted (24%), 6.2 tree models fitted/min, about 1 d 18 h left (ETA 12-04 07:07); category 11/45: grain quality
+[ensemble]   5,115 / 21,060 tree models fitted (24%), 6.3 tree models fitted/min, about 1 d 18 h left (ETA 12-04 06:54); category 11/45: grain quality
+[ensemble]   5,141 / 21,060 tree models fitted (24%), 6.3 tree models fitted/min, about 1 d 18 h left (ETA 12-04 06:41); category 11/45: grain quality
+[ensemble] grain quality                AUPRC/random  trees  1.53  formula  3.04  network  3.46  gnn  1.97  ensemble  3.53   59 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   5,175 / 21,060 tree models fitted (25%), 6.3 tree models fitted/min, about 1 d 17 h left (ETA 12-04 06:24); category 12/45: embryo and seed development
+[ensemble]   5,206 / 21,060 tree models fitted (25%), 6.3 tree models fitted/min, about 1 d 17 h left (ETA 12-04 06:08); category 12/45: embryo and seed development
+[ensemble]   5,227 / 21,060 tree models fitted (25%), 6.4 tree models fitted/min, about 1 d 17 h left (ETA 12-04 05:59); category 12/45: embryo and seed development
+[ensemble]   5,258 / 21,060 tree models fitted (25%), 6.4 tree models fitted/min, about 1 d 17 h left (ETA 12-04 05:44); category 12/45: embryo and seed development
+[ensemble]   5,292 / 21,060 tree models fitted (25%), 6.4 tree models fitted/min, about 1 d 16 h left (ETA 12-04 05:29); category 12/45: embryo and seed development
+[ensemble]   5,318 / 21,060 tree models fitted (25%), 6.4 tree models fitted/min, about 1 d 16 h left (ETA 12-04 05:16); category 12/45: embryo and seed development
+[ensemble]   5,349 / 21,060 tree models fitted (25%), 6.5 tree models fitted/min, about 1 d 16 h left (ETA 12-04 05:02); category 12/45: embryo and seed development
+[ensemble]   5,372 / 21,060 tree models fitted (26%), 6.5 tree models fitted/min, about 1 d 16 h left (ETA 12-04 04:52); category 12/45: embryo and seed development
+[ensemble]   5,398 / 21,060 tree models fitted (26%), 6.5 tree models fitted/min, about 1 d 16 h left (ETA 12-04 04:40); category 12/45: embryo and seed development
+[ensemble]   5,427 / 21,060 tree models fitted (26%), 6.5 tree models fitted/min, about 1 d 15 h left (ETA 12-04 04:27); category 12/45: embryo and seed development
+[ensemble]   5,452 / 21,060 tree models fitted (26%), 6.6 tree models fitted/min, about 1 d 15 h left (ETA 12-04 04:16); category 12/45: embryo and seed development
+[ensemble]   5,479 / 21,060 tree models fitted (26%), 6.6 tree models fitted/min, about 1 d 15 h left (ETA 12-04 04:05); category 12/45: embryo and seed development
+[ensemble]   5,513 / 21,060 tree models fitted (26%), 6.6 tree models fitted/min, about 1 d 15 h left (ETA 12-04 03:49); category 12/45: embryo and seed development
+[ensemble]   5,531 / 21,060 tree models fitted (26%), 6.6 tree models fitted/min, about 1 d 15 h left (ETA 12-04 03:43); category 12/45: embryo and seed development
+[ensemble]   5,534 / 21,060 tree models fitted (26%), 6.5 tree models fitted/min, about 1 d 15 h left (ETA 12-04 04:49); category 12/45: embryo and seed development
+[ensemble]   5,539 / 21,060 tree models fitted (26%), 6.0 tree models fitted/min, about 1 d 19 h left (ETA 12-04 09:06); category 12/45: embryo and seed development
+[ensemble]   5,583 / 21,060 tree models fitted (27%), 6.1 tree models fitted/min, about 1 d 18 h left (ETA 12-04 08:43); category 12/45: embryo and seed development
+[ensemble] embryo and seed development  AUPRC/random  trees  2.12  formula  3.57  network  7.10  gnn  2.15  ensemble  6.84   2 new genes called   mix used in 5/5 folds   (104 min)
+[ensemble]   5,617 / 21,060 tree models fitted (27%), 6.1 tree models fitted/min, about 1 d 18 h left (ETA 12-04 08:26); category 13/45: germination and dormancy
+[ensemble]   5,661 / 21,060 tree models fitted (27%), 6.1 tree models fitted/min, about 1 d 17 h left (ETA 12-04 08:03); category 13/45: germination and dormancy
+[ensemble]   5,687 / 21,060 tree models fitted (27%), 6.1 tree models fitted/min, about 1 d 17 h left (ETA 12-04 07:51); category 13/45: germination and dormancy
+[ensemble]   5,721 / 21,060 tree models fitted (27%), 6.2 tree models fitted/min, about 1 d 17 h left (ETA 12-04 07:35); category 13/45: germination and dormancy
+[ensemble]   5,760 / 21,060 tree models fitted (27%), 6.2 tree models fitted/min, about 1 d 17 h left (ETA 12-04 07:16); category 13/45: germination and dormancy
+[ensemble]   5,786 / 21,060 tree models fitted (27%), 6.2 tree models fitted/min, about 1 d 16 h left (ETA 12-04 07:04); category 13/45: germination and dormancy
+[ensemble]   5,817 / 21,060 tree models fitted (28%), 6.3 tree models fitted/min, about 1 d 16 h left (ETA 12-04 06:50); category 13/45: germination and dormancy
+[ensemble]   5,843 / 21,060 tree models fitted (28%), 6.3 tree models fitted/min, about 1 d 16 h left (ETA 12-04 06:39); category 13/45: germination and dormancy
+[ensemble]   5,874 / 21,060 tree models fitted (28%), 6.3 tree models fitted/min, about 1 d 16 h left (ETA 12-04 06:25); category 13/45: germination and dormancy
+[ensemble]   5,895 / 21,060 tree models fitted (28%), 6.3 tree models fitted/min, about 1 d 15 h left (ETA 12-04 06:17); category 13/45: germination and dormancy
+[ensemble]   5,916 / 21,060 tree models fitted (28%), 6.3 tree models fitted/min, about 1 d 15 h left (ETA 12-04 06:08); category 13/45: germination and dormancy
+[ensemble]   5,942 / 21,060 tree models fitted (28%), 6.4 tree models fitted/min, about 1 d 15 h left (ETA 12-04 05:58); category 13/45: germination and dormancy
+[ensemble]   5,975 / 21,060 tree models fitted (28%), 6.4 tree models fitted/min, about 1 d 15 h left (ETA 12-04 05:43); category 13/45: germination and dormancy
+[ensemble]   5,994 / 21,060 tree models fitted (28%), 6.4 tree models fitted/min, about 1 d 15 h left (ETA 12-04 05:37); category 13/45: germination and dormancy
+[ensemble]   6,025 / 21,060 tree models fitted (29%), 6.4 tree models fitted/min, about 1 d 15 h left (ETA 12-04 05:23); category 13/45: germination and dormancy
+[ensemble]   6,055 / 21,060 tree models fitted (29%), 6.4 tree models fitted/min, about 1 d 14 h left (ETA 12-04 05:11); category 13/45: germination and dormancy
+[ensemble]   6,072 / 21,060 tree models fitted (29%), 6.5 tree models fitted/min, about 1 d 14 h left (ETA 12-04 05:06); category 13/45: germination and dormancy
+[ensemble] germination and dormancy     AUPRC/random  trees  1.39  formula  2.14  network  2.41  gnn  1.83  ensemble  2.55   0 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   6,098 / 21,060 tree models fitted (29%), 6.5 tree models fitted/min, about 1 d 14 h left (ETA 12-04 04:56); category 14/45: hormones (any)
+[ensemble]   6,133 / 21,060 tree models fitted (29%), 6.5 tree models fitted/min, about 1 d 14 h left (ETA 12-04 04:41); category 14/45: hormones (any)
+[ensemble]   6,155 / 21,060 tree models fitted (29%), 6.5 tree models fitted/min, about 1 d 14 h left (ETA 12-04 04:33); category 14/45: hormones (any)
+[ensemble]   6,189 / 21,060 tree models fitted (29%), 6.6 tree models fitted/min, about 1 d 13 h left (ETA 12-04 04:19); category 14/45: hormones (any)
+[ensemble]   6,228 / 21,060 tree models fitted (30%), 6.6 tree models fitted/min, about 1 d 13 h left (ETA 12-04 04:03); category 14/45: hormones (any)
+[ensemble]   6,259 / 21,060 tree models fitted (30%), 6.6 tree models fitted/min, about 1 d 13 h left (ETA 12-04 03:51); category 14/45: hormones (any)
+[ensemble]   6,293 / 21,060 tree models fitted (30%), 6.6 tree models fitted/min, about 1 d 13 h left (ETA 12-04 03:38); category 14/45: hormones (any)
+[ensemble]   6,319 / 21,060 tree models fitted (30%), 6.7 tree models fitted/min, about 1 d 12 h left (ETA 12-04 03:28); category 14/45: hormones (any)
+[ensemble]   6,354 / 21,060 tree models fitted (30%), 6.7 tree models fitted/min, about 1 d 12 h left (ETA 12-04 03:14); category 14/45: hormones (any)
+[ensemble]   6,384 / 21,060 tree models fitted (30%), 6.7 tree models fitted/min, about 1 d 12 h left (ETA 12-04 03:03); category 14/45: hormones (any)
+[ensemble]   6,415 / 21,060 tree models fitted (30%), 6.7 tree models fitted/min, about 1 d 12 h left (ETA 12-04 02:52); category 14/45: hormones (any)
+[ensemble]   6,449 / 21,060 tree models fitted (31%), 6.8 tree models fitted/min, about 1 d 11 h left (ETA 12-04 02:38); category 14/45: hormones (any)
+[ensemble]   6,479 / 21,060 tree models fitted (31%), 6.8 tree models fitted/min, about 1 d 11 h left (ETA 12-04 02:27); category 14/45: hormones (any)
+[ensemble]   6,514 / 21,060 tree models fitted (31%), 6.8 tree models fitted/min, about 1 d 11 h left (ETA 12-04 02:14); category 14/45: hormones (any)
+[ensemble]   6,545 / 21,060 tree models fitted (31%), 6.8 tree models fitted/min, about 1 d 11 h left (ETA 12-04 02:03); category 14/45: hormones (any)
+[ensemble] hormones (any)               AUPRC/random  trees  1.15  formula  1.83  network  1.85  gnn  1.53  ensemble  1.87   1174 new genes called   mix used in 5/5 folds   (16 min)
+[ensemble]   6,579 / 21,060 tree models fitted (31%), 6.9 tree models fitted/min, about 1 d 11 h left (ETA 12-04 01:50); category 15/45: signalling (any)
+[ensemble]   6,610 / 21,060 tree models fitted (31%), 6.9 tree models fitted/min, about 1 d 10 h left (ETA 12-04 01:39); category 15/45: signalling (any)
+[ensemble]   6,631 / 21,060 tree models fitted (31%), 6.9 tree models fitted/min, about 1 d 10 h left (ETA 12-04 01:33); category 15/45: signalling (any)
+[ensemble]   6,657 / 21,060 tree models fitted (32%), 6.9 tree models fitted/min, about 1 d 10 h left (ETA 12-04 01:25); category 15/45: signalling (any)
+[ensemble]   6,688 / 21,060 tree models fitted (32%), 7.0 tree models fitted/min, about 1 d 10 h left (ETA 12-04 01:14); category 15/45: signalling (any)
+[ensemble]   6,709 / 21,060 tree models fitted (32%), 7.0 tree models fitted/min, about 1 d 10 h left (ETA 12-04 01:08); category 15/45: signalling (any)
+[ensemble]   6,740 / 21,060 tree models fitted (32%), 7.0 tree models fitted/min, about 1 d 10 h left (ETA 12-04 00:58); category 15/45: signalling (any)
+[ensemble]   6,774 / 21,060 tree models fitted (32%), 7.0 tree models fitted/min, about 1 d 9 h left (ETA 12-04 00:46); category 15/45: signalling (any)
+[ensemble]   6,801 / 21,060 tree models fitted (32%), 7.0 tree models fitted/min, about 1 d 9 h left (ETA 12-04 00:38); category 15/45: signalling (any)
+[ensemble]   6,826 / 21,060 tree models fitted (32%), 7.1 tree models fitted/min, about 1 d 9 h left (ETA 12-04 00:30); category 15/45: signalling (any)
+[ensemble]   6,852 / 21,060 tree models fitted (33%), 7.1 tree models fitted/min, about 1 d 9 h left (ETA 12-04 00:22); category 15/45: signalling (any)
+[ensemble]   6,880 / 21,060 tree models fitted (33%), 7.1 tree models fitted/min, about 1 d 9 h left (ETA 12-04 00:13); category 15/45: signalling (any)
+[ensemble]   6,904 / 21,060 tree models fitted (33%), 7.1 tree models fitted/min, about 1 d 9 h left (ETA 12-04 00:07); category 15/45: signalling (any)
+[ensemble]   6,930 / 21,060 tree models fitted (33%), 7.1 tree models fitted/min, about 1 d 9 h left (ETA 12-03 23:59); category 15/45: signalling (any)
+[ensemble]   6,961 / 21,060 tree models fitted (33%), 7.2 tree models fitted/min, about 1 d 8 h left (ETA 12-03 23:49); category 15/45: signalling (any)
+[ensemble]   6,995 / 21,060 tree models fitted (33%), 7.2 tree models fitted/min, about 1 d 8 h left (ETA 12-03 23:38); category 15/45: signalling (any)
+[ensemble] signalling (any)             AUPRC/random  trees  1.03  formula  1.71  network  1.77  gnn  1.65  ensemble  1.80   485 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   7,021 / 21,060 tree models fitted (33%), 7.2 tree models fitted/min, about 1 d 8 h left (ETA 12-03 23:30); category 16/45: auxin
+[ensemble]   7,054 / 21,060 tree models fitted (33%), 7.2 tree models fitted/min, about 1 d 8 h left (ETA 12-03 23:19); category 16/45: auxin
+[ensemble]   7,086 / 21,060 tree models fitted (34%), 7.3 tree models fitted/min, about 1 d 8 h left (ETA 12-03 23:10); category 16/45: auxin
+[ensemble]   7,117 / 21,060 tree models fitted (34%), 7.3 tree models fitted/min, about 1 d 7 h left (ETA 12-03 23:00); category 16/45: auxin
+[ensemble]   7,151 / 21,060 tree models fitted (34%), 7.3 tree models fitted/min, about 1 d 7 h left (ETA 12-03 22:50); category 16/45: auxin
+[ensemble]   7,177 / 21,060 tree models fitted (34%), 7.3 tree models fitted/min, about 1 d 7 h left (ETA 12-03 22:42); category 16/45: auxin
+[ensemble]   7,208 / 21,060 tree models fitted (34%), 7.3 tree models fitted/min, about 1 d 7 h left (ETA 12-03 22:33); category 16/45: auxin
+[ensemble]   7,242 / 21,060 tree models fitted (34%), 7.4 tree models fitted/min, about 1 d 7 h left (ETA 12-03 22:23); category 16/45: auxin
+[ensemble]   7,272 / 21,060 tree models fitted (35%), 7.4 tree models fitted/min, about 1 d 7 h left (ETA 12-03 22:14); category 16/45: auxin
+[ensemble]   7,307 / 21,060 tree models fitted (35%), 7.4 tree models fitted/min, about 1 d 6 h left (ETA 12-03 22:04); category 16/45: auxin
+[ensemble]   7,333 / 21,060 tree models fitted (35%), 7.4 tree models fitted/min, about 1 d 6 h left (ETA 12-03 21:57); category 16/45: auxin
+[ensemble]   7,370 / 21,060 tree models fitted (35%), 7.5 tree models fitted/min, about 1 d 6 h left (ETA 12-03 21:46); category 16/45: auxin
+[ensemble]   7,398 / 21,060 tree models fitted (35%), 7.5 tree models fitted/min, about 1 d 6 h left (ETA 12-03 21:39); category 16/45: auxin
+[ensemble]   7,429 / 21,060 tree models fitted (35%), 7.5 tree models fitted/min, about 1 d 6 h left (ETA 12-03 21:30); category 16/45: auxin
+[ensemble]   7,463 / 21,060 tree models fitted (35%), 7.5 tree models fitted/min, about 1 d 6 h left (ETA 12-03 21:20); category 16/45: auxin
+[ensemble] auxin                        AUPRC/random  trees  4.09  formula  6.20  network  6.69  gnn  3.07  ensemble  6.66   41 new genes called   mix used in 5/5 folds   (16 min)
+[ensemble]   7,494 / 21,060 tree models fitted (36%), 7.6 tree models fitted/min, about 1 d 5 h left (ETA 12-03 21:12); category 17/45: gibberellin
+[ensemble]   7,524 / 21,060 tree models fitted (36%), 7.6 tree models fitted/min, about 1 d 5 h left (ETA 12-03 21:03); category 17/45: gibberellin
+[ensemble]   7,554 / 21,060 tree models fitted (36%), 7.6 tree models fitted/min, about 1 d 5 h left (ETA 12-03 20:56); category 17/45: gibberellin
+[ensemble]   7,585 / 21,060 tree models fitted (36%), 7.6 tree models fitted/min, about 1 d 5 h left (ETA 12-03 20:47); category 17/45: gibberellin
+[ensemble]   7,614 / 21,060 tree models fitted (36%), 7.6 tree models fitted/min, about 1 d 5 h left (ETA 12-03 20:39); category 17/45: gibberellin
+[ensemble]   7,637 / 21,060 tree models fitted (36%), 7.7 tree models fitted/min, about 1 d 5 h left (ETA 12-03 20:34); category 17/45: gibberellin
+[ensemble]   7,671 / 21,060 tree models fitted (36%), 7.7 tree models fitted/min, about 1 d 5 h left (ETA 12-03 20:25); category 17/45: gibberellin
+[ensemble]   7,708 / 21,060 tree models fitted (37%), 7.7 tree models fitted/min, about 1 d 4 h left (ETA 12-03 20:14); category 17/45: gibberellin
+[ensemble]   7,723 / 21,060 tree models fitted (37%), 7.7 tree models fitted/min, about 1 d 4 h left (ETA 12-03 20:12); category 17/45: gibberellin
+[ensemble]   7,753 / 21,060 tree models fitted (37%), 7.7 tree models fitted/min, about 1 d 4 h left (ETA 12-03 20:04); category 17/45: gibberellin
+[ensemble]   7,780 / 21,060 tree models fitted (37%), 7.8 tree models fitted/min, about 1 d 4 h left (ETA 12-03 19:57); category 17/45: gibberellin
+[ensemble]   7,801 / 21,060 tree models fitted (37%), 7.8 tree models fitted/min, about 1 d 4 h left (ETA 12-03 19:53); category 17/45: gibberellin
+[ensemble]   7,832 / 21,060 tree models fitted (37%), 7.8 tree models fitted/min, about 1 d 4 h left (ETA 12-03 19:45); category 17/45: gibberellin
+[ensemble]   7,866 / 21,060 tree models fitted (37%), 7.8 tree models fitted/min, about 1 d 4 h left (ETA 12-03 19:37); category 17/45: gibberellin
+[ensemble]   7,892 / 21,060 tree models fitted (37%), 7.8 tree models fitted/min, about 1 d 3 h left (ETA 12-03 19:31); category 17/45: gibberellin
+[ensemble]   7,923 / 21,060 tree models fitted (38%), 7.9 tree models fitted/min, about 1 d 3 h left (ETA 12-03 19:23); category 17/45: gibberellin
+[ensemble]   7,948 / 21,060 tree models fitted (38%), 7.9 tree models fitted/min, about 1 d 3 h left (ETA 12-03 19:18); category 17/45: gibberellin
+[ensemble] gibberellin                  AUPRC/random  trees  1.48  formula  3.67  network  4.58  gnn  2.42  ensemble  4.63   31 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   7,975 / 21,060 tree models fitted (38%), 7.9 tree models fitted/min, about 1 d 3 h left (ETA 12-03 19:12); category 18/45: brassinosteroid
+[ensemble]   8,001 / 21,060 tree models fitted (38%), 7.9 tree models fitted/min, about 1 d 3 h left (ETA 12-03 19:06); category 18/45: brassinosteroid
+[ensemble]   8,022 / 21,060 tree models fitted (38%), 7.9 tree models fitted/min, about 1 d 3 h left (ETA 12-03 19:01); category 18/45: brassinosteroid
+[ensemble]   8,048 / 21,060 tree models fitted (38%), 7.9 tree models fitted/min, about 1 d 3 h left (ETA 12-03 18:56); category 18/45: brassinosteroid
+[ensemble]   8,079 / 21,060 tree models fitted (38%), 8.0 tree models fitted/min, about 1 d 3 h left (ETA 12-03 18:48); category 18/45: brassinosteroid
+[ensemble]   8,100 / 21,060 tree models fitted (38%), 8.0 tree models fitted/min, about 1 d 3 h left (ETA 12-03 18:44); category 18/45: brassinosteroid
+[ensemble]   8,126 / 21,060 tree models fitted (39%), 8.0 tree models fitted/min, about 1 d 2 h left (ETA 12-03 18:38); category 18/45: brassinosteroid
+[ensemble]   8,157 / 21,060 tree models fitted (39%), 8.0 tree models fitted/min, about 1 d 2 h left (ETA 12-03 18:31); category 18/45: brassinosteroid
+[ensemble]   8,178 / 21,060 tree models fitted (39%), 8.0 tree models fitted/min, about 1 d 2 h left (ETA 12-03 18:28); category 18/45: brassinosteroid
+[ensemble]   8,204 / 21,060 tree models fitted (39%), 8.0 tree models fitted/min, about 1 d 2 h left (ETA 12-03 18:22); category 18/45: brassinosteroid
+[ensemble]   8,230 / 21,060 tree models fitted (39%), 8.1 tree models fitted/min, about 1 d 2 h left (ETA 12-03 18:16); category 18/45: brassinosteroid
+[ensemble]   8,256 / 21,060 tree models fitted (39%), 8.1 tree models fitted/min, about 1 d 2 h left (ETA 12-03 18:11); category 18/45: brassinosteroid
+[ensemble]   8,282 / 21,060 tree models fitted (39%), 8.1 tree models fitted/min, about 1 d 2 h left (ETA 12-03 18:06); category 18/45: brassinosteroid
+[ensemble]   8,308 / 21,060 tree models fitted (39%), 8.1 tree models fitted/min, about 1 d 2 h left (ETA 12-03 18:00); category 18/45: brassinosteroid
+[ensemble]   8,334 / 21,060 tree models fitted (40%), 8.1 tree models fitted/min, about 1 d 2 h left (ETA 12-03 17:55); category 18/45: brassinosteroid
+[ensemble]   8,360 / 21,060 tree models fitted (40%), 8.1 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:50); category 18/45: brassinosteroid
+[ensemble]   8,387 / 21,060 tree models fitted (40%), 8.2 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:44); category 18/45: brassinosteroid
+[ensemble]   8,412 / 21,060 tree models fitted (40%), 8.2 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:40); category 18/45: brassinosteroid
+[ensemble] brassinosteroid              AUPRC/random  trees  5.27  formula  8.53  network 10.50  gnn  4.36  ensemble 10.07   24 new genes called   mix used in 5/5 folds   (20 min)
+[ensemble]   8,438 / 21,060 tree models fitted (40%), 8.2 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:34); category 19/45: abscisic acid
+[ensemble]   8,468 / 21,060 tree models fitted (40%), 8.2 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:28); category 19/45: abscisic acid
+[ensemble]   8,490 / 21,060 tree models fitted (40%), 8.2 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:24); category 19/45: abscisic acid
+[ensemble]   8,516 / 21,060 tree models fitted (40%), 8.2 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:19); category 19/45: abscisic acid
+[ensemble]   8,542 / 21,060 tree models fitted (41%), 8.3 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:14); category 19/45: abscisic acid
+[ensemble]   8,568 / 21,060 tree models fitted (41%), 8.3 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:10); category 19/45: abscisic acid
+[ensemble]   8,590 / 21,060 tree models fitted (41%), 8.3 tree models fitted/min, about 1 d 1 h left (ETA 12-03 17:06); category 19/45: abscisic acid
+[ensemble]   8,618 / 21,060 tree models fitted (41%), 8.3 tree models fitted/min, about 1 d 0 h left (ETA 12-03 17:00); category 19/45: abscisic acid
+[ensemble]   8,641 / 21,060 tree models fitted (41%), 8.3 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:56); category 19/45: abscisic acid
+[ensemble]   8,659 / 21,060 tree models fitted (41%), 8.3 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:53); category 19/45: abscisic acid
+[ensemble]   8,685 / 21,060 tree models fitted (41%), 8.3 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:48); category 19/45: abscisic acid
+[ensemble]   8,711 / 21,060 tree models fitted (41%), 8.4 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:43); category 19/45: abscisic acid
+[ensemble]   8,729 / 21,060 tree models fitted (41%), 8.4 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:40); category 19/45: abscisic acid
+[ensemble]   8,756 / 21,060 tree models fitted (42%), 8.4 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:35); category 19/45: abscisic acid
+[ensemble]   8,789 / 21,060 tree models fitted (42%), 8.4 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:28); category 19/45: abscisic acid
+[ensemble]   8,809 / 21,060 tree models fitted (42%), 8.4 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:25); category 19/45: abscisic acid
+[ensemble]   8,831 / 21,060 tree models fitted (42%), 8.4 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:21); category 19/45: abscisic acid
+[ensemble]   8,855 / 21,060 tree models fitted (42%), 8.5 tree models fitted/min, about 1 d 0 h left (ETA 12-03 16:17); category 19/45: abscisic acid
+[ensemble]   8,880 / 21,060 tree models fitted (42%), 8.5 tree models fitted/min, about 23 h 58 min left (ETA 12-03 16:12); category 19/45: abscisic acid
+[ensemble] abscisic acid                AUPRC/random  trees  1.26  formula  3.49  network  3.88  gnn  3.28  ensemble  4.05   57 new genes called   mix used in 5/5 folds   (20 min)
+[ensemble]   8,906 / 21,060 tree models fitted (42%), 8.5 tree models fitted/min, about 23 h 52 min left (ETA 12-03 16:08); category 20/45: jasmonate
+[ensemble]   8,932 / 21,060 tree models fitted (42%), 8.5 tree models fitted/min, about 23 h 46 min left (ETA 12-03 16:03); category 20/45: jasmonate
+[ensemble]   8,958 / 21,060 tree models fitted (43%), 8.5 tree models fitted/min, about 23 h 41 min left (ETA 12-03 15:59); category 20/45: jasmonate
+[ensemble]   8,984 / 21,060 tree models fitted (43%), 8.5 tree models fitted/min, about 23 h 35 min left (ETA 12-03 15:54); category 20/45: jasmonate
+[ensemble]   9,010 / 21,060 tree models fitted (43%), 8.5 tree models fitted/min, about 23 h 30 min left (ETA 12-03 15:50); category 20/45: jasmonate
+[ensemble]   9,036 / 21,060 tree models fitted (43%), 8.6 tree models fitted/min, about 23 h 25 min left (ETA 12-03 15:46); category 20/45: jasmonate
+[ensemble]   9,062 / 21,060 tree models fitted (43%), 8.6 tree models fitted/min, about 23 h 19 min left (ETA 12-03 15:42); category 20/45: jasmonate
+[ensemble]   9,092 / 21,060 tree models fitted (43%), 8.6 tree models fitted/min, about 23 h 12 min left (ETA 12-03 15:36); category 20/45: jasmonate
+[ensemble]   9,114 / 21,060 tree models fitted (43%), 8.6 tree models fitted/min, about 23 h 08 min left (ETA 12-03 15:33); category 20/45: jasmonate
+[ensemble]   9,140 / 21,060 tree models fitted (43%), 8.6 tree models fitted/min, about 23 h 02 min left (ETA 12-03 15:28); category 20/45: jasmonate
+[ensemble]   9,169 / 21,060 tree models fitted (44%), 8.6 tree models fitted/min, about 22 h 56 min left (ETA 12-03 15:23); category 20/45: jasmonate
+[ensemble]   9,192 / 21,060 tree models fitted (44%), 8.7 tree models fitted/min, about 22 h 51 min left (ETA 12-03 15:19); category 20/45: jasmonate
+[ensemble]   9,218 / 21,060 tree models fitted (44%), 8.7 tree models fitted/min, about 22 h 46 min left (ETA 12-03 15:15); category 20/45: jasmonate
+[ensemble]   9,245 / 21,060 tree models fitted (44%), 8.7 tree models fitted/min, about 22 h 40 min left (ETA 12-03 15:10); category 20/45: jasmonate
+[ensemble]   9,270 / 21,060 tree models fitted (44%), 8.7 tree models fitted/min, about 22 h 35 min left (ETA 12-03 15:06); category 20/45: jasmonate
+[ensemble]   9,296 / 21,060 tree models fitted (44%), 8.7 tree models fitted/min, about 22 h 29 min left (ETA 12-03 15:02); category 20/45: jasmonate
+[ensemble]   9,327 / 21,060 tree models fitted (44%), 8.7 tree models fitted/min, about 22 h 23 min left (ETA 12-03 14:56); category 20/45: jasmonate
+[ensemble]   9,353 / 21,060 tree models fitted (44%), 8.7 tree models fitted/min, about 22 h 17 min left (ETA 12-03 14:52); category 20/45: jasmonate
+[ensemble] jasmonate                    AUPRC/random  trees  1.66  formula  3.95  network  4.60  gnn  3.24  ensemble  4.66   23 new genes called   mix used in 5/5 folds   (20 min)
+[ensemble]   9,383 / 21,060 tree models fitted (45%), 8.8 tree models fitted/min, about 22 h 11 min left (ETA 12-03 14:47); category 21/45: salicylic acid
+[ensemble]   9,413 / 21,060 tree models fitted (45%), 8.8 tree models fitted/min, about 22 h 05 min left (ETA 12-03 14:42); category 21/45: salicylic acid
+[ensemble]   9,435 / 21,060 tree models fitted (45%), 8.8 tree models fitted/min, about 22 h 01 min left (ETA 12-03 14:38); category 21/45: salicylic acid
+[ensemble]   9,465 / 21,060 tree models fitted (45%), 8.8 tree models fitted/min, about 21 h 54 min left (ETA 12-03 14:33); category 21/45: salicylic acid
+[ensemble]   9,495 / 21,060 tree models fitted (45%), 8.8 tree models fitted/min, about 21 h 48 min left (ETA 12-03 14:28); category 21/45: salicylic acid
+[ensemble]   9,517 / 21,060 tree models fitted (45%), 8.7 tree models fitted/min, about 22 h 13 min left (ETA 12-03 15:18); category 21/45: salicylic acid
+[ensemble]   9,556 / 21,060 tree models fitted (45%), 8.7 tree models fitted/min, about 22 h 04 min left (ETA 12-03 15:10); category 21/45: salicylic acid
+[ensemble]   9,587 / 21,060 tree models fitted (46%), 8.7 tree models fitted/min, about 21 h 58 min left (ETA 12-03 15:05); category 21/45: salicylic acid
+[ensemble]   9,608 / 21,060 tree models fitted (46%), 8.7 tree models fitted/min, about 21 h 54 min left (ETA 12-03 15:02); category 21/45: salicylic acid
+[ensemble]   9,639 / 21,060 tree models fitted (46%), 8.7 tree models fitted/min, about 21 h 47 min left (ETA 12-03 14:56); category 21/45: salicylic acid
+[ensemble]   9,660 / 21,060 tree models fitted (46%), 8.7 tree models fitted/min, about 21 h 43 min left (ETA 12-03 14:54); category 21/45: salicylic acid
+[ensemble]   9,686 / 21,060 tree models fitted (46%), 8.8 tree models fitted/min, about 21 h 38 min left (ETA 12-03 14:50); category 21/45: salicylic acid
+[ensemble]   9,714 / 21,060 tree models fitted (46%), 8.8 tree models fitted/min, about 21 h 33 min left (ETA 12-03 14:45); category 21/45: salicylic acid
+[ensemble]   9,738 / 21,060 tree models fitted (46%), 8.8 tree models fitted/min, about 21 h 28 min left (ETA 12-03 14:42); category 21/45: salicylic acid
+[ensemble]   9,764 / 21,060 tree models fitted (46%), 8.8 tree models fitted/min, about 21 h 23 min left (ETA 12-03 14:38); category 21/45: salicylic acid
+[ensemble]   9,795 / 21,060 tree models fitted (47%), 8.8 tree models fitted/min, about 21 h 17 min left (ETA 12-03 14:33); category 21/45: salicylic acid
+[ensemble] salicylic acid               AUPRC/random  trees  1.73  formula  3.62  network  3.70  gnn  2.44  ensemble  3.67   2 new genes called   mix used in 5/5 folds   (43 min)
+[ensemble]   9,829 / 21,060 tree models fitted (47%), 8.8 tree models fitted/min, about 21 h 10 min left (ETA 12-03 14:27); category 22/45: ethylene
+[ensemble]   9,868 / 21,060 tree models fitted (47%), 8.9 tree models fitted/min, about 21 h 02 min left (ETA 12-03 14:20); category 22/45: ethylene
+[ensemble]   9,896 / 21,060 tree models fitted (47%), 8.9 tree models fitted/min, about 20 h 56 min left (ETA 12-03 14:16); category 22/45: ethylene
+[ensemble]   9,920 / 21,060 tree models fitted (47%), 8.9 tree models fitted/min, about 20 h 52 min left (ETA 12-03 14:12); category 22/45: ethylene
+[ensemble]   9,954 / 21,060 tree models fitted (47%), 8.9 tree models fitted/min, about 20 h 45 min left (ETA 12-03 14:06); category 22/45: ethylene
+[ensemble]   9,972 / 21,060 tree models fitted (47%), 8.9 tree models fitted/min, about 20 h 42 min left (ETA 12-03 14:05); category 22/45: ethylene
+[ensemble]   9,998 / 21,060 tree models fitted (47%), 8.9 tree models fitted/min, about 20 h 37 min left (ETA 12-03 14:01); category 22/45: ethylene
+[ensemble]   10,024 / 21,060 tree models fitted (48%), 9.0 tree models fitted/min, about 20 h 32 min left (ETA 12-03 13:57); category 22/45: ethylene
+[ensemble]   10,050 / 21,060 tree models fitted (48%), 9.0 tree models fitted/min, about 20 h 27 min left (ETA 12-03 13:53); category 22/45: ethylene
+[ensemble]   10,080 / 21,060 tree models fitted (48%), 9.0 tree models fitted/min, about 20 h 21 min left (ETA 12-03 13:48); category 22/45: ethylene
+[ensemble]   10,107 / 21,060 tree models fitted (48%), 9.0 tree models fitted/min, about 20 h 16 min left (ETA 12-03 13:44); category 22/45: ethylene
+[ensemble]   10,133 / 21,060 tree models fitted (48%), 9.0 tree models fitted/min, about 20 h 11 min left (ETA 12-03 13:41); category 22/45: ethylene
+[ensemble]   10,167 / 21,060 tree models fitted (48%), 9.0 tree models fitted/min, about 20 h 05 min left (ETA 12-03 13:35); category 22/45: ethylene
+[ensemble]   10,204 / 21,060 tree models fitted (48%), 9.1 tree models fitted/min, about 19 h 57 min left (ETA 13:29); category 22/45: ethylene
+[ensemble]   10,219 / 21,060 tree models fitted (49%), 9.1 tree models fitted/min, about 19 h 55 min left (ETA 13:27); category 22/45: ethylene
+[ensemble]   10,249 / 21,060 tree models fitted (49%), 9.1 tree models fitted/min, about 19 h 49 min left (ETA 13:23); category 22/45: ethylene
+[ensemble]   10,276 / 21,060 tree models fitted (49%), 9.1 tree models fitted/min, about 19 h 44 min left (ETA 13:19); category 22/45: ethylene
+[ensemble] ethylene                     AUPRC/random  trees  5.98  formula  8.31  network  8.64  gnn  3.81  ensemble  9.56   22 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   10,300 / 21,060 tree models fitted (49%), 9.1 tree models fitted/min, about 19 h 40 min left (ETA 13:15); category 23/45: cytokinin
+[ensemble]   10,327 / 21,060 tree models fitted (49%), 9.1 tree models fitted/min, about 19 h 35 min left (ETA 13:11); category 23/45: cytokinin
+[ensemble]   10,349 / 21,060 tree models fitted (49%), 9.1 tree models fitted/min, about 19 h 31 min left (ETA 13:09); category 23/45: cytokinin
+[ensemble]   10,371 / 21,060 tree models fitted (49%), 9.2 tree models fitted/min, about 19 h 27 min left (ETA 13:06); category 23/45: cytokinin
+[ensemble]   10,393 / 21,060 tree models fitted (49%), 9.2 tree models fitted/min, about 19 h 24 min left (ETA 13:04); category 23/45: cytokinin
+[ensemble]   10,427 / 21,060 tree models fitted (50%), 9.2 tree models fitted/min, about 19 h 17 min left (ETA 12:58); category 23/45: cytokinin
+[ensemble]   10,453 / 21,060 tree models fitted (50%), 9.2 tree models fitted/min, about 19 h 13 min left (ETA 12:55); category 23/45: cytokinin
+[ensemble]   10,484 / 21,060 tree models fitted (50%), 9.2 tree models fitted/min, about 19 h 07 min left (ETA 12:50); category 23/45: cytokinin
+[ensemble]   10,518 / 21,060 tree models fitted (50%), 9.2 tree models fitted/min, about 19 h 01 min left (ETA 12:46); category 23/45: cytokinin
+[ensemble]   10,537 / 21,060 tree models fitted (50%), 9.2 tree models fitted/min, about 18 h 58 min left (ETA 12:44); category 23/45: cytokinin
+[ensemble]   10,561 / 21,060 tree models fitted (50%), 9.3 tree models fitted/min, about 18 h 54 min left (ETA 12:40); category 23/45: cytokinin
+[ensemble]   10,588 / 21,060 tree models fitted (50%), 9.3 tree models fitted/min, about 18 h 49 min left (ETA 12:37); category 23/45: cytokinin
+[ensemble]   10,614 / 21,060 tree models fitted (50%), 9.3 tree models fitted/min, about 18 h 45 min left (ETA 12:33); category 23/45: cytokinin
+[ensemble]   10,648 / 21,060 tree models fitted (51%), 9.3 tree models fitted/min, about 18 h 38 min left (ETA 12:29); category 23/45: cytokinin
+[ensemble]   10,674 / 21,060 tree models fitted (51%), 9.3 tree models fitted/min, about 18 h 34 min left (ETA 12:25); category 23/45: cytokinin
+[ensemble]   10,700 / 21,060 tree models fitted (51%), 9.3 tree models fitted/min, about 18 h 30 min left (ETA 12:22); category 23/45: cytokinin
+[ensemble]   10,730 / 21,060 tree models fitted (51%), 9.3 tree models fitted/min, about 18 h 24 min left (ETA 12:18); category 23/45: cytokinin
+[ensemble]   10,752 / 21,060 tree models fitted (51%), 9.4 tree models fitted/min, about 18 h 21 min left (ETA 12:15); category 23/45: cytokinin
+[ensemble] cytokinin                    AUPRC/random  trees  4.65  formula  5.61  network 10.19  gnn  3.26  ensemble 10.87   3 new genes called   mix used in 5/5 folds   (19 min)
+[ensemble]   10,782 / 21,060 tree models fitted (51%), 9.4 tree models fitted/min, about 18 h 15 min left (ETA 12:11); category 24/45: strigolactone
+[ensemble]   10,813 / 21,060 tree models fitted (51%), 9.4 tree models fitted/min, about 18 h 10 min left (ETA 12:06); category 24/45: strigolactone
+[ensemble]   10,841 / 21,060 tree models fitted (51%), 9.4 tree models fitted/min, about 18 h 05 min left (ETA 12:03); category 24/45: strigolactone
+[ensemble]   10,869 / 21,060 tree models fitted (52%), 9.4 tree models fitted/min, about 18 h 00 min left (ETA 11:59); category 24/45: strigolactone
+[ensemble]   10,900 / 21,060 tree models fitted (52%), 9.4 tree models fitted/min, about 17 h 55 min left (ETA 11:54); category 24/45: strigolactone
+[ensemble]   10,922 / 21,060 tree models fitted (52%), 9.5 tree models fitted/min, about 17 h 51 min left (ETA 11:52); category 24/45: strigolactone
+[ensemble]   10,939 / 21,060 tree models fitted (52%), 9.5 tree models fitted/min, about 17 h 49 min left (ETA 11:51); category 24/45: strigolactone
+[ensemble]   10,969 / 21,060 tree models fitted (52%), 9.5 tree models fitted/min, about 17 h 44 min left (ETA 11:47); category 24/45: strigolactone
+[ensemble]   10,986 / 21,060 tree models fitted (52%), 9.5 tree models fitted/min, about 17 h 41 min left (ETA 11:45); category 24/45: strigolactone
+[ensemble]   11,012 / 21,060 tree models fitted (52%), 9.5 tree models fitted/min, about 17 h 37 min left (ETA 11:42); category 24/45: strigolactone
+[ensemble]   11,043 / 21,060 tree models fitted (52%), 9.5 tree models fitted/min, about 17 h 32 min left (ETA 11:38); category 24/45: strigolactone
+[ensemble]   11,067 / 21,060 tree models fitted (53%), 9.5 tree models fitted/min, about 17 h 28 min left (ETA 11:35); category 24/45: strigolactone
+[ensemble]   11,091 / 21,060 tree models fitted (53%), 9.5 tree models fitted/min, about 17 h 24 min left (ETA 11:32); category 24/45: strigolactone
+[ensemble]   11,120 / 21,060 tree models fitted (53%), 9.6 tree models fitted/min, about 17 h 19 min left (ETA 11:28); category 24/45: strigolactone
+[ensemble]   11,142 / 21,060 tree models fitted (53%), 9.6 tree models fitted/min, about 17 h 16 min left (ETA 11:26); category 24/45: strigolactone
+[ensemble]   11,173 / 21,060 tree models fitted (53%), 9.6 tree models fitted/min, about 17 h 11 min left (ETA 11:22); category 24/45: strigolactone
+[ensemble]   11,208 / 21,060 tree models fitted (53%), 9.6 tree models fitted/min, about 17 h 05 min left (ETA 11:17); category 24/45: strigolactone
+[ensemble] strigolactone                AUPRC/random  trees  1.24  formula  1.66  network 26.45  gnn  2.29  ensemble 19.74   0 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   11,233 / 21,060 tree models fitted (53%), 9.6 tree models fitted/min, about 17 h 01 min left (ETA 11:14); category 25/45: calcium signalling
+[ensemble]   11,263 / 21,060 tree models fitted (53%), 9.6 tree models fitted/min, about 16 h 56 min left (ETA 11:10); category 25/45: calcium signalling
+[ensemble]   11,290 / 21,060 tree models fitted (54%), 9.7 tree models fitted/min, about 16 h 52 min left (ETA 11:07); category 25/45: calcium signalling
+[ensemble]   11,311 / 21,060 tree models fitted (54%), 9.7 tree models fitted/min, about 16 h 49 min left (ETA 11:05); category 25/45: calcium signalling
+[ensemble]   11,342 / 21,060 tree models fitted (54%), 9.7 tree models fitted/min, about 16 h 44 min left (ETA 11:01); category 25/45: calcium signalling
+[ensemble]   11,376 / 21,060 tree models fitted (54%), 9.7 tree models fitted/min, about 16 h 38 min left (ETA 10:58); category 25/45: calcium signalling
+[ensemble]   11,403 / 21,060 tree models fitted (54%), 9.7 tree models fitted/min, about 16 h 34 min left (ETA 10:54); category 25/45: calcium signalling
+[ensemble]   11,433 / 21,060 tree models fitted (54%), 9.7 tree models fitted/min, about 16 h 29 min left (ETA 10:51); category 25/45: calcium signalling
+[ensemble]   11,455 / 21,060 tree models fitted (54%), 9.7 tree models fitted/min, about 16 h 26 min left (ETA 10:48); category 25/45: calcium signalling
+[ensemble]   11,480 / 21,060 tree models fitted (55%), 9.7 tree models fitted/min, about 16 h 22 min left (ETA 10:46); category 25/45: calcium signalling
+[ensemble]   11,509 / 21,060 tree models fitted (55%), 9.8 tree models fitted/min, about 16 h 18 min left (ETA 10:42); category 25/45: calcium signalling
+[ensemble]   11,532 / 21,060 tree models fitted (55%), 9.8 tree models fitted/min, about 16 h 14 min left (ETA 10:40); category 25/45: calcium signalling
+[ensemble]   11,558 / 21,060 tree models fitted (55%), 9.8 tree models fitted/min, about 16 h 10 min left (ETA 10:37); category 25/45: calcium signalling
+[ensemble]   11,585 / 21,060 tree models fitted (55%), 9.8 tree models fitted/min, about 16 h 06 min left (ETA 10:34); category 25/45: calcium signalling
+[ensemble]   11,610 / 21,060 tree models fitted (55%), 9.8 tree models fitted/min, about 16 h 02 min left (ETA 10:31); category 25/45: calcium signalling
+[ensemble]   11,638 / 21,060 tree models fitted (55%), 9.8 tree models fitted/min, about 15 h 58 min left (ETA 10:28); category 25/45: calcium signalling
+[ensemble]   11,667 / 21,060 tree models fitted (55%), 9.8 tree models fitted/min, about 15 h 54 min left (ETA 10:24); category 25/45: calcium signalling
+[ensemble]   11,692 / 21,060 tree models fitted (56%), 9.9 tree models fitted/min, about 15 h 50 min left (ETA 10:22); category 25/45: calcium signalling
+[ensemble] calcium signalling           AUPRC/random  trees  7.28  formula 15.37  network 16.88  gnn  7.39  ensemble 17.40   0 new genes called   mix used in 5/5 folds   (19 min)
+[ensemble]   11,714 / 21,060 tree models fitted (56%), 9.9 tree models fitted/min, about 15 h 47 min left (ETA 10:20); category 26/45: light signalling and circadian clock
+[ensemble]   11,740 / 21,060 tree models fitted (56%), 9.9 tree models fitted/min, about 15 h 43 min left (ETA 10:17); category 26/45: light signalling and circadian clock
+[ensemble]   11,766 / 21,060 tree models fitted (56%), 9.9 tree models fitted/min, about 15 h 39 min left (ETA 10:14); category 26/45: light signalling and circadian clock
+[ensemble]   11,792 / 21,060 tree models fitted (56%), 9.9 tree models fitted/min, about 15 h 35 min left (ETA 10:11); category 26/45: light signalling and circadian clock
+[ensemble]   11,821 / 21,060 tree models fitted (56%), 9.9 tree models fitted/min, about 15 h 31 min left (ETA 10:08); category 26/45: light signalling and circadian clock
+[ensemble]   11,844 / 21,060 tree models fitted (56%), 9.9 tree models fitted/min, about 15 h 28 min left (ETA 10:06); category 26/45: light signalling and circadian clock
+[ensemble]   11,870 / 21,060 tree models fitted (56%), 9.9 tree models fitted/min, about 15 h 24 min left (ETA 10:03); category 26/45: light signalling and circadian clock
+[ensemble]   11,897 / 21,060 tree models fitted (56%), 10.0 tree models fitted/min, about 15 h 20 min left (ETA 10:00); category 26/45: light signalling and circadian clock
+[ensemble]   11,922 / 21,060 tree models fitted (57%), 10.0 tree models fitted/min, about 15 h 16 min left (ETA 09:58); category 26/45: light signalling and circadian clock
+[ensemble]   11,948 / 21,060 tree models fitted (57%), 10.0 tree models fitted/min, about 15 h 12 min left (ETA 09:55); category 26/45: light signalling and circadian clock
+[ensemble]   11,975 / 21,060 tree models fitted (57%), 10.0 tree models fitted/min, about 15 h 08 min left (ETA 09:52); category 26/45: light signalling and circadian clock
+[ensemble]   12,000 / 21,060 tree models fitted (57%), 10.0 tree models fitted/min, about 15 h 05 min left (ETA 09:50); category 26/45: light signalling and circadian clock
+[ensemble]   12,026 / 21,060 tree models fitted (57%), 10.0 tree models fitted/min, about 15 h 01 min left (ETA 09:47); category 26/45: light signalling and circadian clock
+[ensemble]   12,056 / 21,060 tree models fitted (57%), 10.0 tree models fitted/min, about 14 h 57 min left (ETA 09:44); category 26/45: light signalling and circadian clock
+[ensemble]   12,078 / 21,060 tree models fitted (57%), 10.0 tree models fitted/min, about 14 h 54 min left (ETA 09:42); category 26/45: light signalling and circadian clock
+[ensemble]   12,104 / 21,060 tree models fitted (57%), 10.1 tree models fitted/min, about 14 h 50 min left (ETA 09:39); category 26/45: light signalling and circadian clock
+[ensemble]   12,137 / 21,060 tree models fitted (58%), 10.1 tree models fitted/min, about 14 h 45 min left (ETA 09:35); category 26/45: light signalling and circadian clock
+[ensemble]   12,161 / 21,060 tree models fitted (58%), 10.1 tree models fitted/min, about 14 h 42 min left (ETA 09:33); category 26/45: light signalling and circadian clock
+[ensemble] light signalling and circadian clock AUPRC/random  trees  3.38  formula  2.01  network  3.39  gnn  2.13  ensemble  3.73   0 new genes called   mix used in 5/5 folds   (19 min)
+[ensemble]   12,191 / 21,060 tree models fitted (58%), 10.1 tree models fitted/min, about 14 h 37 min left (ETA 09:29); category 27/45: transport (any)
+[ensemble]   12,221 / 21,060 tree models fitted (58%), 10.1 tree models fitted/min, about 14 h 33 min left (ETA 09:26); category 27/45: transport (any)
+[ensemble]   12,239 / 21,060 tree models fitted (58%), 10.1 tree models fitted/min, about 14 h 31 min left (ETA 09:25); category 27/45: transport (any)
+[ensemble]   12,273 / 21,060 tree models fitted (58%), 10.1 tree models fitted/min, about 14 h 26 min left (ETA 09:21); category 27/45: transport (any)
+[ensemble]   12,312 / 21,060 tree models fitted (58%), 10.2 tree models fitted/min, about 14 h 20 min left (ETA 09:17); category 27/45: transport (any)
+[ensemble]   12,351 / 21,060 tree models fitted (59%), 10.2 tree models fitted/min, about 14 h 14 min left (ETA 09:12); category 27/45: transport (any)
+[ensemble]   12,390 / 21,060 tree models fitted (59%), 10.2 tree models fitted/min, about 14 h 09 min left (ETA 09:07); category 27/45: transport (any)
+[ensemble]   12,429 / 21,060 tree models fitted (59%), 10.2 tree models fitted/min, about 14 h 03 min left (ETA 09:03); category 27/45: transport (any)
+[ensemble]   12,468 / 21,060 tree models fitted (59%), 10.3 tree models fitted/min, about 13 h 57 min left (ETA 08:58); category 27/45: transport (any)
+[ensemble]   12,506 / 21,060 tree models fitted (59%), 10.3 tree models fitted/min, about 13 h 52 min left (ETA 08:54); category 27/45: transport (any)
+[ensemble]   12,545 / 21,060 tree models fitted (60%), 10.3 tree models fitted/min, about 13 h 46 min left (ETA 08:49); category 27/45: transport (any)
+[ensemble]   12,572 / 21,060 tree models fitted (60%), 10.3 tree models fitted/min, about 13 h 42 min left (ETA 08:47); category 27/45: transport (any)
+[ensemble]   12,602 / 21,060 tree models fitted (60%), 10.3 tree models fitted/min, about 13 h 38 min left (ETA 08:44); category 27/45: transport (any)
+[ensemble]   12,624 / 21,060 tree models fitted (60%), 10.3 tree models fitted/min, about 13 h 35 min left (ETA 08:42); category 27/45: transport (any)
+[ensemble] transport (any)              AUPRC/random  trees  2.76  formula  4.13  network  4.21  gnn  3.93  ensemble  4.24   784 new genes called   mix used in 5/5 folds   (15 min)
+[ensemble]   12,652 / 21,060 tree models fitted (60%), 10.4 tree models fitted/min, about 13 h 31 min left (ETA 08:39); category 28/45: metabolism (any)
+[ensemble]   12,681 / 21,060 tree models fitted (60%), 10.4 tree models fitted/min, about 13 h 27 min left (ETA 08:36); category 28/45: metabolism (any)
+[ensemble]   12,707 / 21,060 tree models fitted (60%), 10.4 tree models fitted/min, about 13 h 24 min left (ETA 08:34); category 28/45: metabolism (any)
+[ensemble]   12,735 / 21,060 tree models fitted (60%), 10.4 tree models fitted/min, about 13 h 20 min left (ETA 08:31); category 28/45: metabolism (any)
+[ensemble]   12,762 / 21,060 tree models fitted (61%), 10.4 tree models fitted/min, about 13 h 17 min left (ETA 08:28); category 28/45: metabolism (any)
+[ensemble]   12,785 / 21,060 tree models fitted (61%), 10.4 tree models fitted/min, about 13 h 14 min left (ETA 08:26); category 28/45: metabolism (any)
+[ensemble]   12,819 / 21,060 tree models fitted (61%), 10.4 tree models fitted/min, about 13 h 09 min left (ETA 08:23); category 28/45: metabolism (any)
+[ensemble]   12,850 / 21,060 tree models fitted (61%), 10.5 tree models fitted/min, about 13 h 05 min left (ETA 08:20); category 28/45: metabolism (any)
+[ensemble]   12,873 / 21,060 tree models fitted (61%), 10.5 tree models fitted/min, about 13 h 02 min left (ETA 08:18); category 28/45: metabolism (any)
+[ensemble]   12,902 / 21,060 tree models fitted (61%), 10.5 tree models fitted/min, about 12 h 58 min left (ETA 08:15); category 28/45: metabolism (any)
+[ensemble]   12,936 / 21,060 tree models fitted (61%), 10.5 tree models fitted/min, about 12 h 53 min left (ETA 08:12); category 28/45: metabolism (any)
+[ensemble]   12,967 / 21,060 tree models fitted (62%), 10.5 tree models fitted/min, about 12 h 49 min left (ETA 08:08); category 28/45: metabolism (any)
+[ensemble]   13,001 / 21,060 tree models fitted (62%), 10.5 tree models fitted/min, about 12 h 45 min left (ETA 08:05); category 28/45: metabolism (any)
+[ensemble]   13,027 / 21,060 tree models fitted (62%), 10.5 tree models fitted/min, about 12 h 41 min left (ETA 08:03); category 28/45: metabolism (any)
+[ensemble]   13,060 / 21,060 tree models fitted (62%), 10.6 tree models fitted/min, about 12 h 37 min left (ETA 07:59); category 28/45: metabolism (any)
+[ensemble]   13,092 / 21,060 tree models fitted (62%), 10.6 tree models fitted/min, about 12 h 33 min left (ETA 07:56); category 28/45: metabolism (any)
+[ensemble] metabolism (any)             AUPRC/random  trees  1.32  formula  2.02  network  2.07  gnn  1.79  ensemble  2.08   2598 new genes called   mix used in 5/5 folds   (17 min)
+[ensemble]   13,123 / 21,060 tree models fitted (62%), 10.6 tree models fitted/min, about 12 h 29 min left (ETA 07:53); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,157 / 21,060 tree models fitted (62%), 10.6 tree models fitted/min, about 12 h 24 min left (ETA 07:50); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,183 / 21,060 tree models fitted (63%), 10.6 tree models fitted/min, about 12 h 21 min left (ETA 07:48); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,214 / 21,060 tree models fitted (63%), 10.6 tree models fitted/min, about 12 h 17 min left (ETA 07:45); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,244 / 21,060 tree models fitted (63%), 10.7 tree models fitted/min, about 12 h 13 min left (ETA 07:42); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,261 / 21,060 tree models fitted (63%), 10.7 tree models fitted/min, about 12 h 11 min left (ETA 07:41); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,292 / 21,060 tree models fitted (63%), 10.7 tree models fitted/min, about 12 h 07 min left (ETA 07:38); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,322 / 21,060 tree models fitted (63%), 10.7 tree models fitted/min, about 12 h 03 min left (ETA 07:35); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,339 / 21,060 tree models fitted (63%), 10.7 tree models fitted/min, about 12 h 02 min left (ETA 07:35); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,369 / 21,060 tree models fitted (63%), 10.7 tree models fitted/min, about 11 h 58 min left (ETA 07:32); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,396 / 21,060 tree models fitted (64%), 10.7 tree models fitted/min, about 11 h 54 min left (ETA 07:29); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,417 / 21,060 tree models fitted (64%), 10.7 tree models fitted/min, about 11 h 52 min left (ETA 07:28); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,443 / 21,060 tree models fitted (64%), 10.7 tree models fitted/min, about 11 h 49 min left (ETA 07:26); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,445 / 21,060 tree models fitted (64%), 9.3 tree models fitted/min, about 13 h 41 min left (ETA 12:37); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,461 / 21,060 tree models fitted (64%), 9.3 tree models fitted/min, about 13 h 39 min left (ETA 12:36); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,484 / 21,060 tree models fitted (64%), 9.3 tree models fitted/min, about 13 h 36 min left (ETA 12:34); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,509 / 21,060 tree models fitted (64%), 9.3 tree models fitted/min, about 13 h 32 min left (ETA 12:31); category 29/45: chloroplast and photosynthesis
+[ensemble]   13,539 / 21,060 tree models fitted (64%), 9.3 tree models fitted/min, about 13 h 27 min left (ETA 12:28); category 29/45: chloroplast and photosynthesis
+[ensemble] chloroplast and photosynthesis AUPRC/random  trees  1.25  formula  3.62  network  3.63  gnn  3.17  ensemble  3.69   1217 new genes called   mix used in 5/5 folds   (217 min)
+[ensemble]   13,573 / 21,060 tree models fitted (64%), 9.3 tree models fitted/min, about 13 h 22 min left (ETA 12:24); category 30/45: mitochondria and respiration
+[ensemble]   13,604 / 21,060 tree models fitted (65%), 9.3 tree models fitted/min, about 13 h 18 min left (ETA 12:21); category 30/45: mitochondria and respiration
+[ensemble]   13,638 / 21,060 tree models fitted (65%), 9.4 tree models fitted/min, about 13 h 13 min left (ETA 12:17); category 30/45: mitochondria and respiration
+[ensemble]   13,664 / 21,060 tree models fitted (65%), 9.4 tree models fitted/min, about 13 h 09 min left (ETA 12:14); category 30/45: mitochondria and respiration
+[ensemble]   13,703 / 21,060 tree models fitted (65%), 9.4 tree models fitted/min, about 13 h 04 min left (ETA 12:10); category 30/45: mitochondria and respiration
+[ensemble]   13,729 / 21,060 tree models fitted (65%), 9.4 tree models fitted/min, about 13 h 00 min left (ETA 12:07); category 30/45: mitochondria and respiration
+[ensemble]   13,768 / 21,060 tree models fitted (65%), 9.4 tree models fitted/min, about 12 h 54 min left (ETA 12:03); category 30/45: mitochondria and respiration
+[ensemble]   13,799 / 21,060 tree models fitted (66%), 9.4 tree models fitted/min, about 12 h 50 min left (ETA 12:00); category 30/45: mitochondria and respiration
+[ensemble]   13,833 / 21,060 tree models fitted (66%), 9.4 tree models fitted/min, about 12 h 45 min left (ETA 11:56); category 30/45: mitochondria and respiration
+[ensemble]   13,863 / 21,060 tree models fitted (66%), 9.5 tree models fitted/min, about 12 h 41 min left (ETA 11:52); category 30/45: mitochondria and respiration
+[ensemble]   13,885 / 21,060 tree models fitted (66%), 9.5 tree models fitted/min, about 12 h 38 min left (ETA 11:50); category 30/45: mitochondria and respiration
+[ensemble]   13,924 / 21,060 tree models fitted (66%), 9.5 tree models fitted/min, about 12 h 32 min left (ETA 11:46); category 30/45: mitochondria and respiration
+[ensemble]   13,952 / 21,060 tree models fitted (66%), 9.5 tree models fitted/min, about 12 h 28 min left (ETA 11:43); category 30/45: mitochondria and respiration
+[ensemble]   13,988 / 21,060 tree models fitted (66%), 9.5 tree models fitted/min, about 12 h 23 min left (ETA 11:39); category 30/45: mitochondria and respiration
+[ensemble]   14,019 / 21,060 tree models fitted (67%), 9.5 tree models fitted/min, about 12 h 19 min left (ETA 11:36); category 30/45: mitochondria and respiration
+[ensemble] mitochondria and respiration AUPRC/random  trees  7.71  formula 10.49  network  8.28  gnn  5.08  ensemble 10.26   146 new genes called   mix used in 5/5 folds   (17 min)
+[ensemble]   14,046 / 21,060 tree models fitted (67%), 9.5 tree models fitted/min, about 12 h 15 min left (ETA 11:33); category 31/45: sugar
+[ensemble]   14,080 / 21,060 tree models fitted (67%), 9.6 tree models fitted/min, about 12 h 10 min left (ETA 11:29); category 31/45: sugar
+[ensemble]   14,106 / 21,060 tree models fitted (67%), 9.6 tree models fitted/min, about 12 h 06 min left (ETA 11:27); category 31/45: sugar
+[ensemble]   14,136 / 21,060 tree models fitted (67%), 9.6 tree models fitted/min, about 12 h 02 min left (ETA 11:23); category 31/45: sugar
+[ensemble]   14,163 / 21,060 tree models fitted (67%), 9.6 tree models fitted/min, about 11 h 59 min left (ETA 11:21); category 31/45: sugar
+[ensemble]   14,185 / 21,060 tree models fitted (67%), 9.6 tree models fitted/min, about 11 h 56 min left (ETA 11:19); category 31/45: sugar
+[ensemble]   14,210 / 21,060 tree models fitted (67%), 9.6 tree models fitted/min, about 11 h 52 min left (ETA 11:17); category 31/45: sugar
+[ensemble]   14,241 / 21,060 tree models fitted (68%), 9.6 tree models fitted/min, about 11 h 48 min left (ETA 11:14); category 31/45: sugar
+[ensemble]   14,270 / 21,060 tree models fitted (68%), 9.6 tree models fitted/min, about 11 h 44 min left (ETA 11:11); category 31/45: sugar
+[ensemble]   14,297 / 21,060 tree models fitted (68%), 9.6 tree models fitted/min, about 11 h 40 min left (ETA 11:08); category 31/45: sugar
+[ensemble]   14,327 / 21,060 tree models fitted (68%), 9.7 tree models fitted/min, about 11 h 36 min left (ETA 11:05); category 31/45: sugar
+[ensemble]   14,345 / 21,060 tree models fitted (68%), 9.7 tree models fitted/min, about 11 h 34 min left (ETA 11:04); category 31/45: sugar
+[ensemble]   14,371 / 21,060 tree models fitted (68%), 9.7 tree models fitted/min, about 11 h 31 min left (ETA 11:01); category 31/45: sugar
+[ensemble]   14,400 / 21,060 tree models fitted (68%), 9.7 tree models fitted/min, about 11 h 27 min left (ETA 10:58); category 31/45: sugar
+[ensemble]   14,418 / 21,060 tree models fitted (68%), 9.7 tree models fitted/min, about 11 h 25 min left (ETA 10:57); category 31/45: sugar
+[ensemble]   14,448 / 21,060 tree models fitted (69%), 9.7 tree models fitted/min, about 11 h 21 min left (ETA 10:54); category 31/45: sugar
+[ensemble]   14,477 / 21,060 tree models fitted (69%), 9.7 tree models fitted/min, about 11 h 17 min left (ETA 10:51); category 31/45: sugar
+[ensemble]   14,501 / 21,060 tree models fitted (69%), 9.7 tree models fitted/min, about 11 h 14 min left (ETA 10:49); category 31/45: sugar
+[ensemble] sugar                        AUPRC/random  trees  1.81  formula  4.77  network  5.51  gnn  2.99  ensemble  5.64   1 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   14,535 / 21,060 tree models fitted (69%), 9.7 tree models fitted/min, about 11 h 09 min left (ETA 10:46); category 32/45: cell wall
+[ensemble]   14,567 / 21,060 tree models fitted (69%), 9.8 tree models fitted/min, about 11 h 05 min left (ETA 10:43); category 32/45: cell wall
+[ensemble]   14,592 / 21,060 tree models fitted (69%), 9.8 tree models fitted/min, about 11 h 01 min left (ETA 10:41); category 32/45: cell wall
+[ensemble]   14,626 / 21,060 tree models fitted (69%), 9.8 tree models fitted/min, about 10 h 57 min left (ETA 10:37); category 32/45: cell wall
+[ensemble]   14,653 / 21,060 tree models fitted (70%), 9.8 tree models fitted/min, about 10 h 53 min left (ETA 10:35); category 32/45: cell wall
+[ensemble]   14,683 / 21,060 tree models fitted (70%), 9.8 tree models fitted/min, about 10 h 49 min left (ETA 10:32); category 32/45: cell wall
+[ensemble]   14,717 / 21,060 tree models fitted (70%), 9.8 tree models fitted/min, about 10 h 45 min left (ETA 10:28); category 32/45: cell wall
+[ensemble]   14,743 / 21,060 tree models fitted (70%), 9.8 tree models fitted/min, about 10 h 42 min left (ETA 10:26); category 32/45: cell wall
+[ensemble]   14,774 / 21,060 tree models fitted (70%), 9.8 tree models fitted/min, about 10 h 38 min left (ETA 10:23); category 32/45: cell wall
+[ensemble]   14,800 / 21,060 tree models fitted (70%), 9.9 tree models fitted/min, about 10 h 34 min left (ETA 10:21); category 32/45: cell wall
+[ensemble]   14,826 / 21,060 tree models fitted (70%), 9.9 tree models fitted/min, about 10 h 31 min left (ETA 10:19); category 32/45: cell wall
+[ensemble]   14,860 / 21,060 tree models fitted (71%), 9.9 tree models fitted/min, about 10 h 27 min left (ETA 10:15); category 32/45: cell wall
+[ensemble]   14,886 / 21,060 tree models fitted (71%), 9.9 tree models fitted/min, about 10 h 24 min left (ETA 10:14); category 32/45: cell wall
+[ensemble]   14,912 / 21,060 tree models fitted (71%), 9.9 tree models fitted/min, about 10 h 20 min left (ETA 10:11); category 32/45: cell wall
+[ensemble]   14,941 / 21,060 tree models fitted (71%), 9.9 tree models fitted/min, about 10 h 17 min left (ETA 10:09); category 32/45: cell wall
+[ensemble]   14,964 / 21,060 tree models fitted (71%), 9.9 tree models fitted/min, about 10 h 14 min left (ETA 10:07); category 32/45: cell wall
+[ensemble] cell wall                    AUPRC/random  trees  2.73  formula  5.13  network  5.38  gnn  4.18  ensemble  5.72   60 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   14,994 / 21,060 tree models fitted (71%), 9.9 tree models fitted/min, about 10 h 10 min left (ETA 10:04); category 33/45: lipids and fatty acids
+[ensemble]   15,024 / 21,060 tree models fitted (71%), 10.0 tree models fitted/min, about 10 h 06 min left (ETA 10:02); category 33/45: lipids and fatty acids
+[ensemble]   15,043 / 21,060 tree models fitted (71%), 10.0 tree models fitted/min, about 10 h 04 min left (ETA 10:00); category 33/45: lipids and fatty acids
+[ensemble]   15,072 / 21,060 tree models fitted (72%), 10.0 tree models fitted/min, about 10 h 00 min left (ETA 09:58); category 33/45: lipids and fatty acids
+[ensemble]   15,103 / 21,060 tree models fitted (72%), 10.0 tree models fitted/min, about 9 h 56 min left (ETA 09:55); category 33/45: lipids and fatty acids
+[ensemble]   15,121 / 21,060 tree models fitted (72%), 10.0 tree models fitted/min, about 9 h 54 min left (ETA 09:54); category 33/45: lipids and fatty acids
+[ensemble]   15,150 / 21,060 tree models fitted (72%), 10.0 tree models fitted/min, about 9 h 50 min left (ETA 09:51); category 33/45: lipids and fatty acids
+[ensemble]   15,179 / 21,060 tree models fitted (72%), 10.0 tree models fitted/min, about 9 h 47 min left (ETA 09:48); category 33/45: lipids and fatty acids
+[ensemble]   15,199 / 21,060 tree models fitted (72%), 10.0 tree models fitted/min, about 9 h 44 min left (ETA 09:47); category 33/45: lipids and fatty acids
+[ensemble]   15,224 / 21,060 tree models fitted (72%), 10.0 tree models fitted/min, about 9 h 41 min left (ETA 09:45); category 33/45: lipids and fatty acids
+[ensemble]   15,255 / 21,060 tree models fitted (72%), 10.0 tree models fitted/min, about 9 h 38 min left (ETA 09:42); category 33/45: lipids and fatty acids
+[ensemble]   15,280 / 21,060 tree models fitted (73%), 10.1 tree models fitted/min, about 9 h 34 min left (ETA 09:40); category 33/45: lipids and fatty acids
+[ensemble]   15,307 / 21,060 tree models fitted (73%), 10.1 tree models fitted/min, about 9 h 31 min left (ETA 09:38); category 33/45: lipids and fatty acids
+[ensemble]   15,336 / 21,060 tree models fitted (73%), 10.1 tree models fitted/min, about 9 h 28 min left (ETA 09:35); category 33/45: lipids and fatty acids
+[ensemble]   15,358 / 21,060 tree models fitted (73%), 10.1 tree models fitted/min, about 9 h 25 min left (ETA 09:34); category 33/45: lipids and fatty acids
+[ensemble]   15,388 / 21,060 tree models fitted (73%), 10.1 tree models fitted/min, about 9 h 21 min left (ETA 09:31); category 33/45: lipids and fatty acids
+[ensemble]   15,419 / 21,060 tree models fitted (73%), 10.1 tree models fitted/min, about 9 h 17 min left (ETA 09:28); category 33/45: lipids and fatty acids
+[ensemble] lipids and fatty acids       AUPRC/random  trees  8.30  formula 15.08  network  9.91  gnn  8.17  ensemble 16.16   0 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   15,445 / 21,060 tree models fitted (73%), 10.1 tree models fitted/min, about 9 h 14 min left (ETA 09:26); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,476 / 21,060 tree models fitted (73%), 10.1 tree models fitted/min, about 9 h 11 min left (ETA 09:24); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,510 / 21,060 tree models fitted (74%), 10.1 tree models fitted/min, about 9 h 07 min left (ETA 09:21); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,536 / 21,060 tree models fitted (74%), 10.2 tree models fitted/min, about 9 h 03 min left (ETA 09:19); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,567 / 21,060 tree models fitted (74%), 10.2 tree models fitted/min, about 9 h 00 min left (ETA 09:16); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,592 / 21,060 tree models fitted (74%), 10.2 tree models fitted/min, about 8 h 57 min left (ETA 09:14); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,619 / 21,060 tree models fitted (74%), 10.2 tree models fitted/min, about 8 h 54 min left (ETA 09:12); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,653 / 21,060 tree models fitted (74%), 10.2 tree models fitted/min, about 8 h 49 min left (ETA 09:09); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,671 / 21,060 tree models fitted (74%), 10.2 tree models fitted/min, about 8 h 47 min left (ETA 09:08); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,705 / 21,060 tree models fitted (75%), 10.2 tree models fitted/min, about 8 h 43 min left (ETA 09:06); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,736 / 21,060 tree models fitted (75%), 10.2 tree models fitted/min, about 8 h 40 min left (ETA 09:03); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,757 / 21,060 tree models fitted (75%), 10.2 tree models fitted/min, about 8 h 37 min left (ETA 09:02); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,792 / 21,060 tree models fitted (75%), 10.3 tree models fitted/min, about 8 h 33 min left (ETA 08:58); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,822 / 21,060 tree models fitted (75%), 10.3 tree models fitted/min, about 8 h 30 min left (ETA 08:56); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,861 / 21,060 tree models fitted (75%), 10.3 tree models fitted/min, about 8 h 25 min left (ETA 08:52); category 34/45: flavonoids and secondary metabolites
+[ensemble]   15,900 / 21,060 tree models fitted (75%), 10.3 tree models fitted/min, about 8 h 20 min left (ETA 08:49); category 34/45: flavonoids and secondary metabolites
+[ensemble] flavonoids and secondary metabolites AUPRC/random  trees 11.41  formula 16.57  network 16.77  gnn 17.25  ensemble 19.28   0 new genes called   mix used in 5/5 folds   (17 min)
+[ensemble]   15,931 / 21,060 tree models fitted (76%), 10.3 tree models fitted/min, about 8 h 17 min left (ETA 08:46); category 35/45: nutrient uptake (any)
+[ensemble]   15,965 / 21,060 tree models fitted (76%), 10.3 tree models fitted/min, about 8 h 13 min left (ETA 08:43); category 35/45: nutrient uptake (any)
+[ensemble]   15,991 / 21,060 tree models fitted (76%), 10.3 tree models fitted/min, about 8 h 10 min left (ETA 08:42); category 35/45: nutrient uptake (any)
+[ensemble]   16,023 / 21,060 tree models fitted (76%), 10.4 tree models fitted/min, about 8 h 06 min left (ETA 08:39); category 35/45: nutrient uptake (any)
+[ensemble]   16,056 / 21,060 tree models fitted (76%), 10.4 tree models fitted/min, about 8 h 02 min left (ETA 08:36); category 35/45: nutrient uptake (any)
+[ensemble]   16,087 / 21,060 tree models fitted (76%), 10.4 tree models fitted/min, about 7 h 59 min left (ETA 08:34); category 35/45: nutrient uptake (any)
+[ensemble]   16,121 / 21,060 tree models fitted (77%), 10.4 tree models fitted/min, about 7 h 55 min left (ETA 08:31); category 35/45: nutrient uptake (any)
+[ensemble]   16,147 / 21,060 tree models fitted (77%), 10.4 tree models fitted/min, about 7 h 52 min left (ETA 08:29); category 35/45: nutrient uptake (any)
+[ensemble]   16,182 / 21,060 tree models fitted (77%), 10.4 tree models fitted/min, about 7 h 48 min left (ETA 08:26); category 35/45: nutrient uptake (any)
+[ensemble]   16,212 / 21,060 tree models fitted (77%), 10.4 tree models fitted/min, about 7 h 44 min left (ETA 08:24); category 35/45: nutrient uptake (any)
+[ensemble]   16,243 / 21,060 tree models fitted (77%), 10.4 tree models fitted/min, about 7 h 41 min left (ETA 08:21); category 35/45: nutrient uptake (any)
+[ensemble]   16,277 / 21,060 tree models fitted (77%), 10.5 tree models fitted/min, about 7 h 37 min left (ETA 08:18); category 35/45: nutrient uptake (any)
+[ensemble]   16,304 / 21,060 tree models fitted (77%), 10.5 tree models fitted/min, about 7 h 34 min left (ETA 08:16); category 35/45: nutrient uptake (any)
+[ensemble]   16,342 / 21,060 tree models fitted (78%), 10.5 tree models fitted/min, about 7 h 29 min left (ETA 08:13); category 35/45: nutrient uptake (any)
+[ensemble]   16,373 / 21,060 tree models fitted (78%), 10.5 tree models fitted/min, about 7 h 26 min left (ETA 08:11); category 35/45: nutrient uptake (any)
+[ensemble] nutrient uptake (any)        AUPRC/random  trees  2.35  formula  4.16  network  4.51  gnn  3.21  ensemble  4.53   223 new genes called   mix used in 5/5 folds   (16 min)
+[ensemble]   16,399 / 21,060 tree models fitted (78%), 10.5 tree models fitted/min, about 7 h 23 min left (ETA 08:09); category 36/45: nitrogen
+[ensemble]   16,425 / 21,060 tree models fitted (78%), 10.5 tree models fitted/min, about 7 h 20 min left (ETA 08:07); category 36/45: nitrogen
+[ensemble]   16,447 / 21,060 tree models fitted (78%), 10.5 tree models fitted/min, about 7 h 18 min left (ETA 08:06); category 36/45: nitrogen
+[ensemble]   16,472 / 21,060 tree models fitted (78%), 10.5 tree models fitted/min, about 7 h 15 min left (ETA 08:04); category 36/45: nitrogen
+[ensemble]   16,500 / 21,060 tree models fitted (78%), 10.5 tree models fitted/min, about 7 h 12 min left (ETA 08:02); category 36/45: nitrogen
+[ensemble]   16,524 / 21,060 tree models fitted (78%), 10.6 tree models fitted/min, about 7 h 09 min left (ETA 08:00); category 36/45: nitrogen
+[ensemble]   16,550 / 21,060 tree models fitted (79%), 10.6 tree models fitted/min, about 7 h 06 min left (ETA 07:58); category 36/45: nitrogen
+[ensemble]   16,577 / 21,060 tree models fitted (79%), 10.6 tree models fitted/min, about 7 h 03 min left (ETA 07:56); category 36/45: nitrogen
+[ensemble]   16,602 / 21,060 tree models fitted (79%), 10.6 tree models fitted/min, about 7 h 01 min left (ETA 07:55); category 36/45: nitrogen
+[ensemble]   16,628 / 21,060 tree models fitted (79%), 10.6 tree models fitted/min, about 6 h 58 min left (ETA 07:53); category 36/45: nitrogen
+[ensemble]   16,659 / 21,060 tree models fitted (79%), 10.6 tree models fitted/min, about 6 h 54 min left (ETA 07:51); category 36/45: nitrogen
+[ensemble]   16,680 / 21,060 tree models fitted (79%), 10.6 tree models fitted/min, about 6 h 52 min left (ETA 07:50); category 36/45: nitrogen
+[ensemble]   16,706 / 21,060 tree models fitted (79%), 10.6 tree models fitted/min, about 6 h 49 min left (ETA 07:48); category 36/45: nitrogen
+[ensemble]   16,735 / 21,060 tree models fitted (79%), 10.6 tree models fitted/min, about 6 h 46 min left (ETA 07:46); category 36/45: nitrogen
+[ensemble]   16,758 / 21,060 tree models fitted (80%), 10.6 tree models fitted/min, about 6 h 44 min left (ETA 07:45); category 36/45: nitrogen
+[ensemble]   16,784 / 21,060 tree models fitted (80%), 10.6 tree models fitted/min, about 6 h 41 min left (ETA 07:43); category 36/45: nitrogen
+[ensemble]   16,815 / 21,060 tree models fitted (80%), 10.7 tree models fitted/min, about 6 h 38 min left (ETA 07:41); category 36/45: nitrogen
+[ensemble]   16,837 / 21,060 tree models fitted (80%), 10.7 tree models fitted/min, about 6 h 35 min left (ETA 07:39); category 36/45: nitrogen
+[ensemble] nitrogen                     AUPRC/random  trees  7.74  formula  7.25  network 10.01  gnn  5.14  ensemble 10.09   72 new genes called   mix used in 5/5 folds   (19 min)
+[ensemble]   16,865 / 21,060 tree models fitted (80%), 10.7 tree models fitted/min, about 6 h 32 min left (ETA 07:37); category 37/45: phosphate
+[ensemble]   16,893 / 21,060 tree models fitted (80%), 10.7 tree models fitted/min, about 6 h 29 min left (ETA 07:35); category 37/45: phosphate
+[ensemble]   16,914 / 21,060 tree models fitted (80%), 10.7 tree models fitted/min, about 6 h 27 min left (ETA 07:34); category 37/45: phosphate
+[ensemble]   16,940 / 21,060 tree models fitted (80%), 10.7 tree models fitted/min, about 6 h 24 min left (ETA 07:32); category 37/45: phosphate
+[ensemble]   16,970 / 21,060 tree models fitted (81%), 10.7 tree models fitted/min, about 6 h 21 min left (ETA 07:30); category 37/45: phosphate
+[ensemble]   16,992 / 21,060 tree models fitted (81%), 10.7 tree models fitted/min, about 6 h 19 min left (ETA 07:29); category 37/45: phosphate
+[ensemble]   17,020 / 21,060 tree models fitted (81%), 10.7 tree models fitted/min, about 6 h 16 min left (ETA 07:27); category 37/45: phosphate
+[ensemble]   17,049 / 21,060 tree models fitted (81%), 10.7 tree models fitted/min, about 6 h 13 min left (ETA 07:25); category 37/45: phosphate
+[ensemble]   17,070 / 21,060 tree models fitted (81%), 10.8 tree models fitted/min, about 6 h 11 min left (ETA 07:24); category 37/45: phosphate
+[ensemble]   17,096 / 21,060 tree models fitted (81%), 10.8 tree models fitted/min, about 6 h 08 min left (ETA 07:22); category 37/45: phosphate
+[ensemble]   17,126 / 21,060 tree models fitted (81%), 10.8 tree models fitted/min, about 6 h 05 min left (ETA 07:20); category 37/45: phosphate
+[ensemble]   17,148 / 21,060 tree models fitted (81%), 10.8 tree models fitted/min, about 6 h 02 min left (ETA 07:19); category 37/45: phosphate
+[ensemble]   17,174 / 21,060 tree models fitted (82%), 10.8 tree models fitted/min, about 6 h 00 min left (ETA 07:17); category 37/45: phosphate
+[ensemble]   17,205 / 21,060 tree models fitted (82%), 10.8 tree models fitted/min, about 5 h 56 min left (ETA 07:15); category 37/45: phosphate
+[ensemble]   17,226 / 21,060 tree models fitted (82%), 10.8 tree models fitted/min, about 5 h 54 min left (ETA 07:14); category 37/45: phosphate
+[ensemble]   17,252 / 21,060 tree models fitted (82%), 10.8 tree models fitted/min, about 5 h 52 min left (ETA 07:12); category 37/45: phosphate
+[ensemble]   17,283 / 21,060 tree models fitted (82%), 10.8 tree models fitted/min, about 5 h 48 min left (ETA 07:10); category 37/45: phosphate
+[ensemble]   17,309 / 21,060 tree models fitted (82%), 10.8 tree models fitted/min, about 5 h 46 min left (ETA 07:08); category 37/45: phosphate
+[ensemble] phosphate                    AUPRC/random  trees  7.79  formula  9.03  network 11.91  gnn  6.10  ensemble 11.65   24 new genes called   mix used in 5/5 folds   (19 min)
+[ensemble]   17,341 / 21,060 tree models fitted (82%), 10.9 tree models fitted/min, about 5 h 42 min left (ETA 07:06); category 38/45: micronutrients
+[ensemble]   17,369 / 21,060 tree models fitted (82%), 10.9 tree models fitted/min, about 5 h 39 min left (ETA 07:04); category 38/45: micronutrients
+[ensemble]   17,389 / 21,060 tree models fitted (83%), 10.9 tree models fitted/min, about 5 h 37 min left (ETA 07:03); category 38/45: micronutrients
+[ensemble]   17,421 / 21,060 tree models fitted (83%), 10.9 tree models fitted/min, about 5 h 34 min left (ETA 07:01); category 38/45: micronutrients
+[ensemble]   17,452 / 21,060 tree models fitted (83%), 10.9 tree models fitted/min, about 5 h 31 min left (ETA 06:59); category 38/45: micronutrients
+[ensemble]   17,473 / 21,060 tree models fitted (83%), 10.9 tree models fitted/min, about 5 h 29 min left (ETA 06:58); category 38/45: micronutrients
+[ensemble]   17,503 / 21,060 tree models fitted (83%), 10.9 tree models fitted/min, about 5 h 26 min left (ETA 06:56); category 38/45: micronutrients
+[ensemble]   17,530 / 21,060 tree models fitted (83%), 10.9 tree models fitted/min, about 5 h 23 min left (ETA 06:54); category 38/45: micronutrients
+[ensemble]   17,551 / 21,060 tree models fitted (83%), 10.9 tree models fitted/min, about 5 h 21 min left (ETA 06:53); category 38/45: micronutrients
+[ensemble]   17,582 / 21,060 tree models fitted (83%), 10.9 tree models fitted/min, about 5 h 18 min left (ETA 06:51); category 38/45: micronutrients
+[ensemble]   17,614 / 21,060 tree models fitted (84%), 10.9 tree models fitted/min, about 5 h 14 min left (ETA 06:49); category 38/45: micronutrients
+[ensemble]   17,629 / 21,060 tree models fitted (84%), 11.0 tree models fitted/min, about 5 h 13 min left (ETA 06:48); category 38/45: micronutrients
+[ensemble]   17,660 / 21,060 tree models fitted (84%), 11.0 tree models fitted/min, about 5 h 10 min left (ETA 06:46); category 38/45: micronutrients
+[ensemble]   17,694 / 21,060 tree models fitted (84%), 11.0 tree models fitted/min, about 5 h 06 min left (ETA 06:44); category 38/45: micronutrients
+[ensemble]   17,722 / 21,060 tree models fitted (84%), 11.0 tree models fitted/min, about 5 h 03 min left (ETA 06:42); category 38/45: micronutrients
+[ensemble]   17,753 / 21,060 tree models fitted (84%), 11.0 tree models fitted/min, about 5 h 00 min left (ETA 06:40); category 38/45: micronutrients
+[ensemble]   17,777 / 21,060 tree models fitted (84%), 11.0 tree models fitted/min, about 4 h 58 min left (ETA 06:39); category 38/45: micronutrients
+[ensemble] micronutrients               AUPRC/random  trees  7.55  formula  8.64  network 10.56  gnn  6.05  ensemble 10.45   69 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   17,790 / 21,060 tree models fitted (84%), 10.9 tree models fitted/min, about 5 h 00 min left (ETA 06:59); category 39/45: cell biology (any)
+[ensemble]   17,829 / 21,060 tree models fitted (85%), 10.9 tree models fitted/min, about 4 h 56 min left (ETA 06:56); category 39/45: cell biology (any)
+[ensemble]   17,863 / 21,060 tree models fitted (85%), 10.9 tree models fitted/min, about 4 h 52 min left (ETA 06:53); category 39/45: cell biology (any)
+[ensemble]   17,902 / 21,060 tree models fitted (85%), 10.9 tree models fitted/min, about 4 h 48 min left (ETA 06:50); category 39/45: cell biology (any)
+[ensemble]   17,940 / 21,060 tree models fitted (85%), 11.0 tree models fitted/min, about 4 h 44 min left (ETA 06:47); category 39/45: cell biology (any)
+[ensemble]   17,980 / 21,060 tree models fitted (85%), 11.0 tree models fitted/min, about 4 h 40 min left (ETA 06:45); category 39/45: cell biology (any)
+[ensemble]   18,019 / 21,060 tree models fitted (86%), 11.0 tree models fitted/min, about 4 h 36 min left (ETA 06:42); category 39/45: cell biology (any)
+[ensemble]   18,063 / 21,060 tree models fitted (86%), 11.0 tree models fitted/min, about 4 h 32 min left (ETA 06:38); category 39/45: cell biology (any)
+[ensemble]   18,093 / 21,060 tree models fitted (86%), 11.0 tree models fitted/min, about 4 h 29 min left (ETA 06:36); category 39/45: cell biology (any)
+[ensemble]   18,124 / 21,060 tree models fitted (86%), 11.0 tree models fitted/min, about 4 h 26 min left (ETA 06:34); category 39/45: cell biology (any)
+[ensemble]   18,154 / 21,060 tree models fitted (86%), 11.0 tree models fitted/min, about 4 h 23 min left (ETA 06:32); category 39/45: cell biology (any)
+[ensemble]   18,180 / 21,060 tree models fitted (86%), 11.1 tree models fitted/min, about 4 h 20 min left (ETA 06:31); category 39/45: cell biology (any)
+[ensemble]   18,214 / 21,060 tree models fitted (86%), 11.1 tree models fitted/min, about 4 h 17 min left (ETA 06:28); category 39/45: cell biology (any)
+[ensemble]   18,251 / 21,060 tree models fitted (87%), 11.1 tree models fitted/min, about 4 h 13 min left (ETA 06:26); category 39/45: cell biology (any)
+[ensemble] cell biology (any)           AUPRC/random  trees  0.94  formula  1.87  network  1.89  gnn  1.60  ensemble  1.95   56 new genes called   mix used in 5/5 folds   (32 min)
+[ensemble]   18,283 / 21,060 tree models fitted (87%), 11.1 tree models fitted/min, about 4 h 10 min left (ETA 06:23); category 40/45: autophagy and protein degradation
+[ensemble]   18,318 / 21,060 tree models fitted (87%), 11.1 tree models fitted/min, about 4 h 06 min left (ETA 06:21); category 40/45: autophagy and protein degradation
+[ensemble]   18,352 / 21,060 tree models fitted (87%), 11.1 tree models fitted/min, about 4 h 03 min left (ETA 06:19); category 40/45: autophagy and protein degradation
+[ensemble]   18,388 / 21,060 tree models fitted (87%), 11.1 tree models fitted/min, about 3 h 59 min left (ETA 06:17); category 40/45: autophagy and protein degradation
+[ensemble]   18,422 / 21,060 tree models fitted (87%), 11.1 tree models fitted/min, about 3 h 56 min left (ETA 06:14); category 40/45: autophagy and protein degradation
+[ensemble]   18,461 / 21,060 tree models fitted (88%), 11.2 tree models fitted/min, about 3 h 52 min left (ETA 06:12); category 40/45: autophagy and protein degradation
+[ensemble]   18,487 / 21,060 tree models fitted (88%), 11.2 tree models fitted/min, about 3 h 50 min left (ETA 06:10); category 40/45: autophagy and protein degradation
+[ensemble]   18,526 / 21,060 tree models fitted (88%), 11.2 tree models fitted/min, about 3 h 46 min left (ETA 06:07); category 40/45: autophagy and protein degradation
+[ensemble]   18,557 / 21,060 tree models fitted (88%), 11.2 tree models fitted/min, about 3 h 43 min left (ETA 06:06); category 40/45: autophagy and protein degradation
+[ensemble]   18,591 / 21,060 tree models fitted (88%), 11.2 tree models fitted/min, about 3 h 40 min left (ETA 06:03); category 40/45: autophagy and protein degradation
+[ensemble]   18,625 / 21,060 tree models fitted (88%), 11.2 tree models fitted/min, about 3 h 36 min left (ETA 06:01); category 40/45: autophagy and protein degradation
+[ensemble]   18,652 / 21,060 tree models fitted (89%), 11.2 tree models fitted/min, about 3 h 34 min left (ETA 06:00); category 40/45: autophagy and protein degradation
+[ensemble]   18,682 / 21,060 tree models fitted (89%), 11.2 tree models fitted/min, about 3 h 31 min left (ETA 05:58); category 40/45: autophagy and protein degradation
+[ensemble]   18,713 / 21,060 tree models fitted (89%), 11.3 tree models fitted/min, about 3 h 28 min left (ETA 05:56); category 40/45: autophagy and protein degradation
+[ensemble] autophagy and protein degradation AUPRC/random  trees  2.28  formula  8.28  network 10.91  gnn  2.31  ensemble 11.42   26 new genes called   mix used in 5/5 folds   (15 min)
+[ensemble]   18,747 / 21,060 tree models fitted (89%), 11.3 tree models fitted/min, about 3 h 25 min left (ETA 05:54); category 41/45: protein trafficking and ER stress
+[ensemble]   18,786 / 21,060 tree models fitted (89%), 11.3 tree models fitted/min, about 3 h 21 min left (ETA 05:51); category 41/45: protein trafficking and ER stress
+[ensemble]   18,816 / 21,060 tree models fitted (89%), 11.3 tree models fitted/min, about 3 h 18 min left (ETA 05:50); category 41/45: protein trafficking and ER stress
+[ensemble]   18,845 / 21,060 tree models fitted (89%), 11.3 tree models fitted/min, about 3 h 15 min left (ETA 05:48); category 41/45: protein trafficking and ER stress
+[ensemble]   18,864 / 21,060 tree models fitted (90%), 11.3 tree models fitted/min, about 3 h 14 min left (ETA 05:47); category 41/45: protein trafficking and ER stress
+[ensemble]   18,890 / 21,060 tree models fitted (90%), 11.3 tree models fitted/min, about 3 h 11 min left (ETA 05:46); category 41/45: protein trafficking and ER stress
+[ensemble]   18,907 / 21,060 tree models fitted (90%), 11.3 tree models fitted/min, about 3 h 10 min left (ETA 05:45); category 41/45: protein trafficking and ER stress
+[ensemble]   18,934 / 21,060 tree models fitted (90%), 11.3 tree models fitted/min, about 3 h 07 min left (ETA 05:44); category 41/45: protein trafficking and ER stress
+[ensemble]   18,960 / 21,060 tree models fitted (90%), 11.3 tree models fitted/min, about 3 h 05 min left (ETA 05:43); category 41/45: protein trafficking and ER stress
+[ensemble]   18,986 / 21,060 tree models fitted (90%), 11.3 tree models fitted/min, about 3 h 02 min left (ETA 05:41); category 41/45: protein trafficking and ER stress
+[ensemble]   19,020 / 21,060 tree models fitted (90%), 11.4 tree models fitted/min, about 2 h 59 min left (ETA 05:40); category 41/45: protein trafficking and ER stress
+[ensemble]   19,046 / 21,060 tree models fitted (90%), 11.4 tree models fitted/min, about 2 h 57 min left (ETA 05:38); category 41/45: protein trafficking and ER stress
+[ensemble]   19,077 / 21,060 tree models fitted (91%), 11.4 tree models fitted/min, about 2 h 54 min left (ETA 05:36); category 41/45: protein trafficking and ER stress
+[ensemble]   19,107 / 21,060 tree models fitted (91%), 11.4 tree models fitted/min, about 2 h 51 min left (ETA 05:35); category 41/45: protein trafficking and ER stress
+[ensemble]   19,142 / 21,060 tree models fitted (91%), 11.4 tree models fitted/min, about 2 h 48 min left (ETA 05:32); category 41/45: protein trafficking and ER stress
+[ensemble]   19,176 / 21,060 tree models fitted (91%), 11.4 tree models fitted/min, about 2 h 45 min left (ETA 05:30); category 41/45: protein trafficking and ER stress
+[ensemble] protein trafficking and ER stress AUPRC/random  trees  1.31  formula  4.27  network  2.33  gnn  2.47  ensemble  3.38   0 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   19,211 / 21,060 tree models fitted (91%), 11.4 tree models fitted/min, about 2 h 41 min left (ETA 05:28); category 42/45: epigenetics and chromatin
+[ensemble]   19,241 / 21,060 tree models fitted (91%), 11.4 tree models fitted/min, about 2 h 39 min left (ETA 05:26); category 42/45: epigenetics and chromatin
+[ensemble]   19,267 / 21,060 tree models fitted (91%), 11.4 tree models fitted/min, about 2 h 36 min left (ETA 05:25); category 42/45: epigenetics and chromatin
+[ensemble]   19,306 / 21,060 tree models fitted (92%), 11.5 tree models fitted/min, about 2 h 33 min left (ETA 05:23); category 42/45: epigenetics and chromatin
+[ensemble]   19,336 / 21,060 tree models fitted (92%), 11.5 tree models fitted/min, about 2 h 30 min left (ETA 05:21); category 42/45: epigenetics and chromatin
+[ensemble]   19,358 / 21,060 tree models fitted (92%), 11.5 tree models fitted/min, about 2 h 28 min left (ETA 05:20); category 42/45: epigenetics and chromatin
+[ensemble]   19,389 / 21,060 tree models fitted (92%), 11.5 tree models fitted/min, about 2 h 25 min left (ETA 05:18); category 42/45: epigenetics and chromatin
+[ensemble]   19,415 / 21,060 tree models fitted (92%), 11.5 tree models fitted/min, about 2 h 23 min left (ETA 05:17); category 42/45: epigenetics and chromatin
+[ensemble]   19,449 / 21,060 tree models fitted (92%), 11.5 tree models fitted/min, about 2 h 19 min left (ETA 05:15); category 42/45: epigenetics and chromatin
+[ensemble]   19,480 / 21,060 tree models fitted (92%), 11.5 tree models fitted/min, about 2 h 17 min left (ETA 05:13); category 42/45: epigenetics and chromatin
+[ensemble]   19,501 / 21,060 tree models fitted (93%), 11.5 tree models fitted/min, about 2 h 15 min left (ETA 05:12); category 42/45: epigenetics and chromatin
+[ensemble]   19,529 / 21,060 tree models fitted (93%), 11.5 tree models fitted/min, about 2 h 12 min left (ETA 05:11); category 42/45: epigenetics and chromatin
+[ensemble]   19,558 / 21,060 tree models fitted (93%), 11.5 tree models fitted/min, about 2 h 10 min left (ETA 05:09); category 42/45: epigenetics and chromatin
+[ensemble]   19,579 / 21,060 tree models fitted (93%), 11.6 tree models fitted/min, about 2 h 08 min left (ETA 05:08); category 42/45: epigenetics and chromatin
+[ensemble]   19,610 / 21,060 tree models fitted (93%), 11.6 tree models fitted/min, about 2 h 05 min left (ETA 05:07); category 42/45: epigenetics and chromatin
+[ensemble]   19,644 / 21,060 tree models fitted (93%), 11.6 tree models fitted/min, about 2 h 02 min left (ETA 05:05); category 42/45: epigenetics and chromatin
+[ensemble] epigenetics and chromatin    AUPRC/random  trees  2.43  formula  5.59  network  6.04  gnn  3.32  ensemble  6.16   0 new genes called   mix used in 5/5 folds   (17 min)
+[ensemble]   19,675 / 21,060 tree models fitted (93%), 11.6 tree models fitted/min, about 1 h 59 min left (ETA 05:03); category 43/45: small RNAs
+[ensemble]   19,704 / 21,060 tree models fitted (94%), 11.6 tree models fitted/min, about 1 h 56 min left (ETA 05:02); category 43/45: small RNAs
+[ensemble]   19,722 / 21,060 tree models fitted (94%), 11.6 tree models fitted/min, about 1 h 55 min left (ETA 05:01); category 43/45: small RNAs
+[ensemble]   19,748 / 21,060 tree models fitted (94%), 11.6 tree models fitted/min, about 1 h 53 min left (ETA 05:00); category 43/45: small RNAs
+[ensemble]   19,779 / 21,060 tree models fitted (94%), 11.6 tree models fitted/min, about 1 h 50 min left (ETA 04:58); category 43/45: small RNAs
+[ensemble]   19,800 / 21,060 tree models fitted (94%), 11.6 tree models fitted/min, about 1 h 48 min left (ETA 04:57); category 43/45: small RNAs
+[ensemble]   19,826 / 21,060 tree models fitted (94%), 11.6 tree models fitted/min, about 1 h 46 min left (ETA 04:56); category 43/45: small RNAs
+[ensemble]   19,857 / 21,060 tree models fitted (94%), 11.6 tree models fitted/min, about 1 h 43 min left (ETA 04:55); category 43/45: small RNAs
+[ensemble]   19,882 / 21,060 tree models fitted (94%), 11.6 tree models fitted/min, about 1 h 41 min left (ETA 04:53); category 43/45: small RNAs
+[ensemble]   19,909 / 21,060 tree models fitted (95%), 11.7 tree models fitted/min, about 1 h 38 min left (ETA 04:52); category 43/45: small RNAs
+[ensemble]   19,942 / 21,060 tree models fitted (95%), 11.7 tree models fitted/min, about 1 h 35 min left (ETA 04:50); category 43/45: small RNAs
+[ensemble]   19,961 / 21,060 tree models fitted (95%), 11.7 tree models fitted/min, about 1 h 34 min left (ETA 04:50); category 43/45: small RNAs
+[ensemble]   19,995 / 21,060 tree models fitted (95%), 11.7 tree models fitted/min, about 1 h 31 min left (ETA 04:48); category 43/45: small RNAs
+[ensemble]   20,026 / 21,060 tree models fitted (95%), 11.7 tree models fitted/min, about 1 h 28 min left (ETA 04:46); category 43/45: small RNAs
+[ensemble]   20,047 / 21,060 tree models fitted (95%), 11.7 tree models fitted/min, about 1 h 26 min left (ETA 04:45); category 43/45: small RNAs
+[ensemble]   20,078 / 21,060 tree models fitted (95%), 11.7 tree models fitted/min, about 1 h 23 min left (ETA 04:44); category 43/45: small RNAs
+[ensemble]   20,112 / 21,060 tree models fitted (95%), 11.7 tree models fitted/min, about 1 h 20 min left (ETA 04:42); category 43/45: small RNAs
+[ensemble] small RNAs                   AUPRC/random  trees  1.61  formula  3.47  network  8.40  gnn  4.04  ensemble  8.78   2 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   20,143 / 21,060 tree models fitted (96%), 11.7 tree models fitted/min, about 1 h 18 min left (ETA 04:40); category 44/45: RNA processing and editing
+[ensemble]   20,177 / 21,060 tree models fitted (96%), 11.7 tree models fitted/min, about 1 h 15 min left (ETA 04:39); category 44/45: RNA processing and editing
+[ensemble]   20,198 / 21,060 tree models fitted (96%), 11.7 tree models fitted/min, about 1 h 13 min left (ETA 04:38); category 44/45: RNA processing and editing
+[ensemble]   20,229 / 21,060 tree models fitted (96%), 11.8 tree models fitted/min, about 1 h 10 min left (ETA 04:36); category 44/45: RNA processing and editing
+[ensemble]   20,260 / 21,060 tree models fitted (96%), 11.8 tree models fitted/min, about 1 h 07 min left (ETA 04:34); category 44/45: RNA processing and editing
+[ensemble]   20,281 / 21,060 tree models fitted (96%), 11.8 tree models fitted/min, about 1 h 06 min left (ETA 04:34); category 44/45: RNA processing and editing
+[ensemble]   20,312 / 21,060 tree models fitted (96%), 11.8 tree models fitted/min, about 1 h 03 min left (ETA 04:32); category 44/45: RNA processing and editing
+[ensemble]   20,346 / 21,060 tree models fitted (97%), 11.8 tree models fitted/min, about 1 h 00 min left (ETA 04:31); category 44/45: RNA processing and editing
+[ensemble]   20,372 / 21,060 tree models fitted (97%), 11.8 tree models fitted/min, about 58 min left (ETA 04:29); category 44/45: RNA processing and editing
+[ensemble]   20,403 / 21,060 tree models fitted (97%), 11.8 tree models fitted/min, about 55 min left (ETA 04:28); category 44/45: RNA processing and editing
+[ensemble]   20,428 / 21,060 tree models fitted (97%), 11.8 tree models fitted/min, about 53 min left (ETA 04:27); category 44/45: RNA processing and editing
+[ensemble]   20,455 / 21,060 tree models fitted (97%), 11.8 tree models fitted/min, about 51 min left (ETA 04:25); category 44/45: RNA processing and editing
+[ensemble]   20,489 / 21,060 tree models fitted (97%), 11.8 tree models fitted/min, about 48 min left (ETA 04:24); category 44/45: RNA processing and editing
+[ensemble]   20,510 / 21,060 tree models fitted (97%), 11.8 tree models fitted/min, about 46 min left (ETA 04:23); category 44/45: RNA processing and editing
+[ensemble]   20,542 / 21,060 tree models fitted (98%), 11.9 tree models fitted/min, about 43 min left (ETA 04:21); category 44/45: RNA processing and editing
+[ensemble]   20,575 / 21,060 tree models fitted (98%), 11.9 tree models fitted/min, about 40 min left (ETA 04:19); category 44/45: RNA processing and editing
+[ensemble] RNA processing and editing   AUPRC/random  trees  2.38  formula  7.35  network  4.83  gnn  7.59  ensemble  6.26   0 new genes called   mix used in 5/5 folds   (18 min)
+[ensemble]   20,598 / 21,060 tree models fitted (98%), 11.9 tree models fitted/min, about 38 min left (ETA 04:18); category 45/45: DNA repair and recombination
+[ensemble]   20,632 / 21,060 tree models fitted (98%), 11.9 tree models fitted/min, about 36 min left (ETA 04:17); category 45/45: DNA repair and recombination
+[ensemble]   20,658 / 21,060 tree models fitted (98%), 11.9 tree models fitted/min, about 33 min left (ETA 04:15); category 45/45: DNA repair and recombination
+[ensemble]   20,689 / 21,060 tree models fitted (98%), 11.9 tree models fitted/min, about 31 min left (ETA 04:14); category 45/45: DNA repair and recombination
+[ensemble]   20,723 / 21,060 tree models fitted (98%), 11.9 tree models fitted/min, about 28 min left (ETA 04:12); category 45/45: DNA repair and recombination
+[ensemble]   20,745 / 21,060 tree models fitted (99%), 11.9 tree models fitted/min, about 26 min left (ETA 04:11); category 45/45: DNA repair and recombination
+[ensemble]   20,775 / 21,060 tree models fitted (99%), 11.9 tree models fitted/min, about 23 min left (ETA 04:10); category 45/45: DNA repair and recombination
+[ensemble]   20,793 / 21,060 tree models fitted (99%), 9.9 tree models fitted/min, about 27 min left (ETA 10:16); category 45/45: DNA repair and recombination
+[ensemble]   20,801 / 21,060 tree models fitted (99%), 9.9 tree models fitted/min, about 26 min left (ETA 10:17); category 45/45: DNA repair and recombination
+[ensemble]   20,824 / 21,060 tree models fitted (99%), 9.9 tree models fitted/min, about 23 min left (ETA 10:15); category 45/45: DNA repair and recombination
+[ensemble]   20,845 / 21,060 tree models fitted (99%), 9.9 tree models fitted/min, about 21 min left (ETA 10:14); category 45/45: DNA repair and recombination
+[ensemble]   20,871 / 21,060 tree models fitted (99%), 9.9 tree models fitted/min, about 19 min left (ETA 10:13); category 45/45: DNA repair and recombination
+[ensemble]   20,894 / 21,060 tree models fitted (99%), 9.9 tree models fitted/min, about 16 min left (ETA 10:11); category 45/45: DNA repair and recombination
+[ensemble]   20,921 / 21,060 tree models fitted (99%), 9.9 tree models fitted/min, about 14 min left (ETA 10:10); category 45/45: DNA repair and recombination
+[ensemble]   20,957 / 21,060 tree models fitted (100%), 9.9 tree models fitted/min, about 10 min left (ETA 10:07); category 45/45: DNA repair and recombination
+[ensemble]   20,983 / 21,060 tree models fitted (100%), 9.9 tree models fitted/min, about 7 min left (ETA 10:06); category 45/45: DNA repair and recombination
+[ensemble]   21,022 / 21,060 tree models fitted (100%), 9.9 tree models fitted/min, about 3 min left (ETA 10:03); category 45/45: DNA repair and recombination
+[ensemble]   21,058 / 21,060 tree models fitted (100%), 10.0 tree models fitted/min, about 12 s left (ETA 10:00); category 45/45: DNA repair and recombination
+[ensemble]   21,060 / 21,060 tree models fitted (100%), 10.0 tree models fitted/min; category 45/45: DNA repair and recombination
+[ensemble] DNA repair and recombination AUPRC/random  trees  7.36  formula  9.06  network 17.33  gnn 15.22  ensemble 17.05   2 new genes called   mix used in 5/5 folds   (381 min)
+[ensemble] ensemble beats the trees (cross-validated AUPRC) in 76 of 76 categories; median gain +0.120
+[ensemble] median AUPRC / random over categories, trees    1.91
+[ensemble] median AUPRC / random over categories, formula  3.65
+[ensemble] median AUPRC / random over categories, network  4.25
+[ensemble] median AUPRC / random over categories, gnn      2.74
+[ensemble] 43,908 new gene-category calls (pipeline: 21,516) -> output/ensemble/
+[ensemble] formula abiotic stress (any): score = sigmoid(-0.05 + 0.32*z[co-expression] + 0.27*z[BLAST relatives] + 0.25*z[GO slim + KEGG] + 0.21*z[protein embedding] + 0.17*z[STRING links] + 0.09*z[gene/protein structure] + 0.07*z[protein domains] + ...)
+[ensemble] formula drought: score = sigmoid(-0.23 + 0.35*z[co-expression] + 0.33*z[protein embedding] + 0.23*z[GO slim + KEGG] + 0.18*z[protein domains] + 0.14*z[gene/protein structure] + ...)
+[ensemble] formula salt: score = sigmoid(-0.16 + 0.29*z[GO slim + KEGG] + 0.28*z[protein embedding] + 0.23*z[co-expression] + 0.17*z[gene/protein structure] + 0.09*z[promoter motifs] + 0.08*z[protein domains] + ...)
+[ensemble] formula cold: score = sigmoid(-0.19 + 0.34*z[GO slim + KEGG] + 0.23*z[co-expression] + 0.19*z[chromosome region] + 0.17*z[protein embedding] + 0.17*z[gene/protein structure] + 0.07*z[protein domains] + ...)
+[ensemble] formula heat: score = sigmoid(-0.34 + 0.33*z[GO slim + KEGG] + 0.21*z[gene/protein structure] + 0.18*z[co-expression] + 0.18*z[protein embedding] + 0.17*z[promoter motifs] + 0.14*z[OGR DNA embedding] + 0.14*z[protein domains] + 0.13*z[STRING links] + 0.11*z[chromosome region] + ...)
+[ensemble] formula submergence: score = sigmoid(-0.75 + 0.79*z[co-expression] + 0.38*z[protein embedding] + 0.33*z[OGR DNA embedding] + 0.27*z[known TF binding sites] + 0.19*z[gene/protein structure] + 0.15*z[tissue co-expression] + 0.13*z[GO slim + KEGG] + ...)
+[ensemble] formula oxidative stress: score = sigmoid(-0.13 + 0.28*z[GO slim + KEGG] + 0.28*z[co-expression] + 0.17*z[protein embedding] + 0.14*z[gene/protein structure] + 0.11*z[protein domains] + 0.10*z[STRING links] + ...)
+[ensemble] formula toxic metals: score = sigmoid(-0.49 + 0.42*z[GO slim + KEGG] + 0.41*z[co-expression] + 0.37*z[protein domains] + 0.15*z[gene/protein structure] + 0.15*z[protein embedding] + 0.11*z[known TF binding sites] + 0.10*z[OGR DNA embedding] + 0.09*z[STRING links] + ...)
+[ensemble] formula UV and high light: score = sigmoid(-0.72 + 0.66*z[GO slim + KEGG] + 0.50*z[known TF binding sites] + 0.34*z[gene/protein structure] + 0.33*z[co-expression] + 0.26*z[chromosome region] + 0.25*z[promoter motifs] + 0.18*z[protein embedding] + ...)
+[ensemble] formula biotic stress (any): score = sigmoid(-0.18 + 0.43*z[GO slim + KEGG] + 0.33*z[co-expression] + 0.23*z[protein embedding] + 0.20*z[BLAST relatives] + 0.11*z[STRING links] + 0.11*z[protein domains] + 0.11*z[OGR DNA embedding] + ...)
+[ensemble] formula disease resistance: score = sigmoid(-0.24 + 0.44*z[GO slim + KEGG] + 0.33*z[co-expression] + 0.26*z[protein embedding] + 0.20*z[BLAST relatives] + 0.18*z[protein domains] + 0.16*z[STRING links] + ...)
+[ensemble] formula fungal disease: score = sigmoid(-0.33 + 0.44*z[protein embedding] + 0.39*z[co-expression] + 0.37*z[GO slim + KEGG] + 0.10*z[protein domains] + 0.09*z[gene/protein structure] + ...)
+[ensemble] formula bacterial disease: score = sigmoid(-0.26 + 0.36*z[GO slim + KEGG] + 0.32*z[protein embedding] + 0.25*z[co-expression] + 0.13*z[protein domains] + 0.10*z[STRING links] + ...)
+[ensemble] formula virus disease: score = sigmoid(-0.37 + 0.35*z[chromosome region] + 0.32*z[gene/protein structure] + 0.31*z[co-expression] + 0.18*z[protein domains] + 0.14*z[GO slim + KEGG] + 0.13*z[protein embedding] + ...)
+[ensemble] formula insect resistance: score = sigmoid(-0.51 + 0.47*z[GO slim + KEGG] + 0.38*z[protein embedding] + 0.37*z[co-expression] + 0.24*z[known TF binding sites] + 0.18*z[STRING links] + 0.13*z[promoter motifs] + ...)
+[ensemble] formula symbiosis and beneficial microbes: score = sigmoid(-1.02 + 0.40*z[GO slim + KEGG] + 0.37*z[co-expression] + 0.37*z[gene/protein structure] + 0.30*z[protein embedding] + 0.29*z[known TF binding sites] + 0.26*z[tissue co-expression] + 0.23*z[chromosome region] + 0.21*z[BLAST relatives] + 0.19*z[STRING links] + ...)
+[ensemble] formula growth and development (any): score = sigmoid(-0.00 + 0.26*z[co-expression] + 0.25*z[GO slim + KEGG] + 0.18*z[protein embedding] + 0.17*z[BLAST relatives] + 0.10*z[STRING links] + 0.07*z[promoter motifs] + ...)
+[ensemble] formula plant height: score = sigmoid(-0.11 + 0.30*z[co-expression] + 0.26*z[GO slim + KEGG] + 0.13*z[protein domains] + 0.11*z[promoter motifs] + 0.08*z[gene/protein structure] + 0.08*z[protein embedding] + ...)
+[ensemble] formula tillering: score = sigmoid(-0.23 + 0.36*z[GO slim + KEGG] + 0.23*z[co-expression] + 0.23*z[protein domains] + 0.15*z[promoter motifs] + 0.13*z[protein embedding] + 0.10*z[known TF binding sites] + ...)
+[ensemble] formula plant architecture: score = sigmoid(-0.31 + 0.38*z[protein embedding] + 0.27*z[GO slim + KEGG] + 0.25*z[co-expression] + 0.17*z[chromosome region] + 0.16*z[promoter motifs] + 0.13*z[OGR DNA embedding] + 0.11*z[gene/protein structure] + 0.08*z[known TF binding sites] + ...)
+[ensemble] formula leaf shape: score = sigmoid(-0.13 + 0.33*z[GO slim + KEGG] + 0.17*z[co-expression] + 0.12*z[promoter motifs] + 0.11*z[protein embedding] + 0.11*z[gene/protein structure] + ...)
+[ensemble] formula senescence: score = sigmoid(-0.26 + 0.37*z[co-expression] + 0.28*z[protein embedding] + 0.24*z[GO slim + KEGG] + 0.17*z[protein domains] + 0.17*z[STRING links] + 0.13*z[OGR DNA embedding] + 0.10*z[promoter motifs] + ...)
+[ensemble] formula root: score = sigmoid(-0.15 + 0.34*z[co-expression] + 0.22*z[protein embedding] + 0.22*z[GO slim + KEGG] + 0.16*z[STRING links] + 0.11*z[protein domains] + 0.10*z[gene/protein structure] + ...)
+[ensemble] formula root hair: score = sigmoid(-0.23 + 0.29*z[co-expression] + 0.29*z[protein embedding] + 0.20*z[GO slim + KEGG] + 0.18*z[protein domains] + 0.17*z[tissue co-expression] + 0.17*z[OGR DNA embedding] + 0.08*z[gene/protein structure] + ...)
+[ensemble] formula meristem: score = sigmoid(-0.40 + 0.47*z[GO slim + KEGG] + 0.39*z[co-expression] + 0.28*z[protein embedding] + 0.11*z[gene/protein structure] + 0.09*z[protein domains] + ...)
+[ensemble] formula cell division and cell cycle: score = sigmoid(-0.36 + 0.42*z[co-expression] + 0.37*z[GO slim + KEGG] + 0.30*z[protein embedding] + 0.17*z[chromosome region] + 0.13*z[gene/protein structure] + 0.12*z[STRING links] + 0.09*z[OGR DNA embedding] + ...)
+[ensemble] formula cell elongation and expansion: score = sigmoid(-0.18 + 0.29*z[co-expression] + 0.27*z[GO slim + KEGG] + 0.17*z[promoter motifs] + 0.17*z[protein embedding] + 0.12*z[protein domains] + 0.08*z[gene/protein structure] + 0.07*z[known TF binding sites] + ...)
+[ensemble] formula vascular development: score = sigmoid(-0.49 + 0.47*z[protein embedding] + 0.33*z[GO slim + KEGG] + 0.21*z[STRING links] + 0.21*z[co-expression] + 0.19*z[OGR DNA embedding] + 0.11*z[protein domains] + 0.09*z[gene/protein structure] + ...)
+[ensemble] formula stomata: score = sigmoid(-0.11 + 0.30*z[GO slim + KEGG] + 0.21*z[chromosome region] + 0.12*z[promoter motifs] + 0.09*z[OGR DNA embedding] + 0.09*z[co-expression] + 0.05*z[gene/protein structure] + ...)
+[ensemble] formula epidermis, cuticle and wax: score = sigmoid(-0.47 + 0.34*z[GO slim + KEGG] + 0.29*z[chromosome region] + 0.27*z[co-expression] + 0.27*z[protein embedding] + 0.22*z[STRING links] + 0.21*z[tissue co-expression] + 0.19*z[gene/protein structure] + ...)
+[ensemble] formula programmed cell death: score = sigmoid(-0.16 + 0.30*z[co-expression] + 0.25*z[gene/protein structure] + 0.21*z[protein embedding] + 0.16*z[GO slim + KEGG] + 0.06*z[OGR DNA embedding] + 0.06*z[known TF binding sites] + ...)
+[ensemble] formula reproduction (any): score = sigmoid(-0.14 + 0.36*z[co-expression] + 0.28*z[GO slim + KEGG] + 0.22*z[protein embedding] + 0.18*z[BLAST relatives] + 0.15*z[STRING links] + 0.12*z[protein domains] + 0.08*z[chromosome region] + ...)
+[ensemble] formula heading date: score = sigmoid(-0.53 + 0.58*z[GO slim + KEGG] + 0.33*z[protein domains] + 0.31*z[co-expression] + 0.25*z[protein embedding] + 0.15*z[STRING links] + 0.11*z[chromosome region] + ...)
+[ensemble] formula flower and spikelet development: score = sigmoid(-0.44 + 0.39*z[GO slim + KEGG] + 0.37*z[co-expression] + 0.31*z[protein embedding] + 0.16*z[STRING links] + 0.11*z[promoter motifs] + 0.10*z[protein domains] + 0.09*z[known TF binding sites] + ...)
+[ensemble] formula fertility: score = sigmoid(-0.42 + 0.66*z[co-expression] + 0.34*z[GO slim + KEGG] + 0.22*z[protein embedding] + 0.16*z[STRING links] + 0.14*z[chromosome region] + 0.14*z[protein domains] + ...)
+[ensemble] formula female organs and fertilization: score = sigmoid(-0.73 + 0.59*z[co-expression] + 0.43*z[protein domains] + 0.32*z[GO slim + KEGG] + 0.19*z[protein embedding] + 0.19*z[chromosome region] + 0.16*z[OGR DNA embedding] + 0.12*z[gene/protein structure] + ...)
+[ensemble] formula seed setting: score = sigmoid(-0.07 + 0.13*z[promoter motifs] + 0.11*z[protein embedding] + 0.11*z[co-expression] + 0.10*z[OGR DNA embedding] + 0.10*z[tissue co-expression] + 0.10*z[gene/protein structure] + 0.08*z[STRING links] + 0.05*z[protein domains] + ...)
+[ensemble] formula seed, grain and yield (any): score = sigmoid(-0.08 + 0.34*z[GO slim + KEGG] + 0.23*z[co-expression] + 0.14*z[protein embedding] + 0.13*z[STRING links] + 0.10*z[chromosome region] + 0.08*z[BLAST relatives] + 0.07*z[gene/protein structure] + ...)
+[ensemble] formula yield: score = sigmoid(-0.09 + 0.26*z[GO slim + KEGG] + 0.17*z[protein embedding] + 0.13*z[STRING links] + 0.11*z[OGR DNA embedding] + 0.08*z[co-expression] + 0.06*z[gene/protein structure] + ...)
+[ensemble] formula panicle and grain number: score = sigmoid(-0.14 + 0.28*z[co-expression] + 0.15*z[protein embedding] + 0.13*z[protein domains] + 0.11*z[chromosome region] + 0.11*z[known TF binding sites] + 0.10*z[GO slim + KEGG] + 0.08*z[promoter motifs] + 0.07*z[tissue co-expression] + ...)
+[ensemble] GNN relies most on (AUPRC drop when scrambled, mean over categories): GO/KEGG similarity +0.009, STRING +0.008, shared domains +0.006, co-expression +0.006, BLAST relatives +0.005
+[ensemble] each model on its own (unstudied genes, probability >= the call threshold): trees 26,376, formula 39,264, network 40,460, gnn 37,248, ensemble 43,908; called by all 4 12,551
+[ensemble] agreement (Cohen's kappa, all categories): trees-formula 0.61, trees-network 0.46, trees-gnn 0.65, formula-network 0.67, formula-gnn 0.74, network-gnn 0.60
+[ensemble] on the known genes (cross-validation)  trees                  precision 0.52  recall 0.07  (3,759 called)
+[ensemble] on the known genes (cross-validation)  formula                precision 0.62  recall 0.22  (9,321 called)
+[ensemble] on the known genes (cross-validation)  network                precision 0.63  recall 0.23  (9,959 called)
+[ensemble] on the known genes (cross-validation)  gnn                    precision 0.59  recall 0.16  (7,144 called)
+[ensemble] on the known genes (cross-validation)  any model (>=1 of 4)   precision 0.55  recall 0.31  (15,384 called)
+[ensemble] on the known genes (cross-validation)  at least 2 of 4        precision 0.65  recall 0.21  (8,688 called)
+[ensemble] on the known genes (cross-validation)  at least 3 of 4        precision 0.69  recall 0.12  (4,654 called)
+[ensemble] on the known genes (cross-validation)  all 4 models           precision 0.68  recall 0.04  (1,457 called)
+[ensemble] on the known genes (cross-validation)  ensemble               precision 0.63  recall 0.24  (10,370 called)
+[ensemble] -> ensemble_calls_by_model.csv, ensemble_probability_<model>.csv, ensemble_agreement.csv, ensemble_rules_on_known_genes.csv in output/ensemble/
+[ensemble] draw the figures with:  Rscript rice_figures.R

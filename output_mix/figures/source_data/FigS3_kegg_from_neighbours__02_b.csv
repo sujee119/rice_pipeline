@@ -1,0 +1,21 @@
+"Pathway","Precision_in_testing","Calls"
+"Ribosome",0.608,1951
+"Ribosome biogenesis in eukaryotes",0.582,625
+"Oxidative phosphorylation",0.567,457
+"Spliceosome",0.584,358
+"RNA polymerase",0.5735,268
+"Motor proteins",0.548,244
+"Protein processing in endoplasmic reticulum",0.539,235
+"Nucleotide excision repair",0.5355,224
+"ATP-dependent chromatin remodeling",0.5385,182
+"DNA replication",0.56,178
+"osa04156",0.527,175
+"Proteasome",0.574,170
+"IgSF CAM signaling",0.548,166
+"Homologous recombination",0.537,125
+"Mismatch repair",0.539,120
+"Citrate cycle (TCA cycle)",0.5665,114
+"Basal transcription factors",0.578,113
+"Ubiquitin mediated proteolysis",0.534,101
+"Photosynthesis",0.544,87
+"Glycolysis / Gluconeogenesis",0.5505,80

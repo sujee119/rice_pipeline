@@ -1,0 +1,221 @@
+"Category","Model","n"
+"abiotic stress (any)","trees",320
+"drought","trees",0
+"salt","trees",0
+"cold","trees",0
+"heat","trees",0
+"submergence","trees",5
+"oxidative stress","trees",0
+"toxic metals","trees",24
+"UV and high light","trees",0
+"biotic stress (any)","trees",0
+"disease resistance","trees",21
+"fungal disease","trees",6
+"bacterial disease","trees",0
+"virus disease","trees",6
+"insect resistance","trees",0
+"symbiosis and beneficial microbes","trees",48
+"growth and development (any)","trees",23258
+"plant height","trees",0
+"tillering","trees",0
+"plant architecture","trees",0
+"leaf shape","trees",0
+"senescence","trees",0
+"root","trees",16
+"root hair","trees",0
+"meristem","trees",0
+"cell division and cell cycle","trees",0
+"cell elongation and expansion","trees",0
+"vascular development","trees",0
+"stomata","trees",0
+"epidermis, cuticle and wax","trees",0
+"programmed cell death","trees",0
+"reproduction (any)","trees",1020
+"heading date","trees",0
+"flower and spikelet development","trees",0
+"fertility","trees",744
+"female organs and fertilization","trees",6
+"seed setting","trees",0
+"seed, grain and yield (any)","trees",0
+"yield","trees",0
+"panicle and grain number","trees",0
+"grain size","trees",0
+"grain quality","trees",0
+"embryo and seed development","trees",0
+"germination and dormancy","trees",0
+"abiotic stress (any)","formula",1021
+"drought","formula",29
+"salt","formula",10
+"cold","formula",0
+"heat","formula",8
+"submergence","formula",0
+"oxidative stress","formula",27
+"toxic metals","formula",0
+"UV and high light","formula",0
+"biotic stress (any)","formula",1374
+"disease resistance","formula",650
+"fungal disease","formula",42
+"bacterial disease","formula",8
+"virus disease","formula",0
+"insect resistance","formula",0
+"symbiosis and beneficial microbes","formula",4
+"growth and development (any)","formula",26995
+"plant height","formula",0
+"tillering","formula",0
+"plant architecture","formula",0
+"leaf shape","formula",0
+"senescence","formula",0
+"root","formula",85
+"root hair","formula",1
+"meristem","formula",1
+"cell division and cell cycle","formula",13
+"cell elongation and expansion","formula",0
+"vascular development","formula",2
+"stomata","formula",0
+"epidermis, cuticle and wax","formula",0
+"programmed cell death","formula",0
+"reproduction (any)","formula",1000
+"heading date","formula",22
+"flower and spikelet development","formula",3
+"fertility","formula",974
+"female organs and fertilization","formula",1
+"seed setting","formula",0
+"seed, grain and yield (any)","formula",340
+"yield","formula",0
+"panicle and grain number","formula",0
+"grain size","formula",0
+"grain quality","formula",4
+"embryo and seed development","formula",0
+"germination and dormancy","formula",0
+"abiotic stress (any)","network",2670
+"drought","network",56
+"salt","network",13
+"cold","network",14
+"heat","network",16
+"submergence","network",4
+"oxidative stress","network",0
+"toxic metals","network",45
+"UV and high light","network",0
+"biotic stress (any)","network",1911
+"disease resistance","network",1293
+"fungal disease","network",124
+"bacterial disease","network",0
+"virus disease","network",5
+"insect resistance","network",0
+"symbiosis and beneficial microbes","network",0
+"growth and development (any)","network",20175
+"plant height","network",76
+"tillering","network",4
+"plant architecture","network",0
+"leaf shape","network",0
+"senescence","network",0
+"root","network",123
+"root hair","network",0
+"meristem","network",4
+"cell division and cell cycle","network",12
+"cell elongation and expansion","network",1
+"vascular development","network",0
+"stomata","network",0
+"epidermis, cuticle and wax","network",0
+"programmed cell death","network",0
+"reproduction (any)","network",3911
+"heading date","network",17
+"flower and spikelet development","network",1
+"fertility","network",1381
+"female organs and fertilization","network",0
+"seed setting","network",0
+"seed, grain and yield (any)","network",960
+"yield","network",0
+"panicle and grain number","network",5
+"grain size","network",3
+"grain quality","network",45
+"embryo and seed development","network",0
+"germination and dormancy","network",0
+"abiotic stress (any)","gnn",2162
+"drought","gnn",55
+"salt","gnn",29
+"cold","gnn",0
+"heat","gnn",41
+"submergence","gnn",0
+"oxidative stress","gnn",0
+"toxic metals","gnn",0
+"UV and high light","gnn",0
+"biotic stress (any)","gnn",387
+"disease resistance","gnn",533
+"fungal disease","gnn",78
+"bacterial disease","gnn",0
+"virus disease","gnn",0
+"insect resistance","gnn",0
+"symbiosis and beneficial microbes","gnn",0
+"growth and development (any)","gnn",28634
+"plant height","gnn",0
+"tillering","gnn",2
+"plant architecture","gnn",0
+"leaf shape","gnn",0
+"senescence","gnn",0
+"root","gnn",0
+"root hair","gnn",0
+"meristem","gnn",0
+"cell division and cell cycle","gnn",41
+"cell elongation and expansion","gnn",0
+"vascular development","gnn",6
+"stomata","gnn",0
+"epidermis, cuticle and wax","gnn",1
+"programmed cell death","gnn",0
+"reproduction (any)","gnn",15
+"heading date","gnn",0
+"flower and spikelet development","gnn",3
+"fertility","gnn",141
+"female organs and fertilization","gnn",0
+"seed setting","gnn",0
+"seed, grain and yield (any)","gnn",1
+"yield","gnn",0
+"panicle and grain number","gnn",0
+"grain size","gnn",0
+"grain quality","gnn",5
+"embryo and seed development","gnn",0
+"germination and dormancy","gnn",0
+"abiotic stress (any)","ensemble",2348
+"drought","ensemble",41
+"salt","ensemble",63
+"cold","ensemble",7
+"heat","ensemble",31
+"submergence","ensemble",0
+"oxidative stress","ensemble",3
+"toxic metals","ensemble",55
+"UV and high light","ensemble",0
+"biotic stress (any)","ensemble",1633
+"disease resistance","ensemble",633
+"fungal disease","ensemble",96
+"bacterial disease","ensemble",0
+"virus disease","ensemble",0
+"insect resistance","ensemble",0
+"symbiosis and beneficial microbes","ensemble",0
+"growth and development (any)","ensemble",25731
+"plant height","ensemble",0
+"tillering","ensemble",10
+"plant architecture","ensemble",0
+"leaf shape","ensemble",0
+"senescence","ensemble",0
+"root","ensemble",31
+"root hair","ensemble",24
+"meristem","ensemble",1
+"cell division and cell cycle","ensemble",17
+"cell elongation and expansion","ensemble",1
+"vascular development","ensemble",0
+"stomata","ensemble",0
+"epidermis, cuticle and wax","ensemble",0
+"programmed cell death","ensemble",0
+"reproduction (any)","ensemble",3279
+"heading date","ensemble",24
+"flower and spikelet development","ensemble",1
+"fertility","ensemble",1203
+"female organs and fertilization","ensemble",0
+"seed setting","ensemble",0
+"seed, grain and yield (any)","ensemble",1461
+"yield","ensemble",0
+"panicle and grain number","ensemble",10
+"grain size","ensemble",2
+"grain quality","ensemble",59
+"embryo and seed development","ensemble",2
+"germination and dormancy","ensemble",0

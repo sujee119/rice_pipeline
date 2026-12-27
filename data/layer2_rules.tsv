@@ -1,0 +1,195 @@
+# Second-layer rules for rice_layer2.py: the rules you ticked in the sheet 'Combo rules for the second layer'
+# (read 2026-11-20, sheet revision 240; includes the SA/JA revision: combo rows 25 and 27 out, single link row 33 in):
+# 59 pair rules and 124 single links.
+# TAB-separated, one rule per line. kind 'pair' = IF a known gene is in if_a AND and_b THEN it is often in the target;
+# kind 'single' = IF if_a THEN target (and_b empty). The second layer gives each target its own first-layer score plus
+# the scores of the categories in its rules (a pair also adds 'both high'); cross-validation then keeps a target's
+# second layer only if it predicts better. Edit freely: delete a line to drop a rule, add one to add a rule (names
+# exactly as in data/function_categories.tsv; check with: python rice_layer2.py --check). The other columns are the
+# counts on the known genes, for reference only: pct_in_target = % of the known genes with if_a (and and_b) that are
+# in the target; lift = that / the average; known_genes = known genes with if_a (and and_b); best_single_pct = the
+# same % for if_a or and_b alone.
+target	if_a	and_b	kind	pct_in_target	lift	known_genes	best_single_pct	from
+abiotic stress (any)	abscisic acid		single	80	2.3	299		Single links row 3
+abiotic stress (any)	stomata		single	70	2.0	71		Single links row 4
+drought	stomata	abscisic acid	pair	90	8.1	20	49	Combo rules row 2
+drought	abscisic acid		single	49	4.4	299		Single links row 5
+drought	stomata		single	48	4.3	71		Single links row 6
+drought	salt		single	40	3.6	428		Single links row 7
+salt	abscisic acid		single	42	3.3	299		Single links row 9
+submergence	gibberellin	ethylene	pair	29	29.8	17	11	Combo rules row 11
+submergence	ethylene		single	11	10.8	131		Single links row 14
+submergence	hormones (any)		single	2	2.1	972		Single links row 16
+oxidative stress	programmed cell death	chloroplast and photosynthesis	pair	47	8.0	17	19	Combo rules row 13
+oxidative stress	senescence		single	20	3.4	104		Single links row 17
+oxidative stress	programmed cell death		single	19	3.3	151		Single links row 18
+toxic metals	oxidative stress	transport (any)	pair	38	14.1	13	14	Combo rules row 15
+toxic metals	micronutrients		single	16	5.8	178		Single links row 20
+toxic metals	transport (any)		single	14	5.2	253		Single links row 21
+biotic stress (any)	salicylic acid		single	73	3.4	111		Single links row 23
+biotic stress (any)	jasmonate		single	67	3.1	169		Single links row 24
+biotic stress (any)	programmed cell death		single	52	2.4	151		Single links row 25
+disease resistance	senescence	signalling (any)	pair	62	3.6	16	32	Combo rules row 22
+disease resistance	salicylic acid		single	69	4.0	111		Single links row 26
+disease resistance	jasmonate		single	58	3.3	169		Single links row 27
+fungal disease	salicylic acid		single	43	7.4	111		Single links row 29
+fungal disease	jasmonate		single	25	4.4	169		Single links row 31
+bacterial disease	jasmonate		single	17	6.2	169		Single links row 32
+bacterial disease	salicylic acid		single	16	6.1	111		Single links row 33
+insect resistance	jasmonate		single	11	8.2	169		Single links row 35
+insect resistance	hormones (any)		single	4	2.6	972		Single links row 37
+plant height	grain size	gibberellin	pair	82	9.5	17	45	Combo rules row 33
+plant height	gibberellin		single	45	5.3	163		Single links row 39
+tillering	plant height	nitrogen	pair	62	12.7	8	21	Combo rules row 36
+tillering	gibberellin	nitrogen	pair	50	10.1	10	14	Combo rules row 38
+tillering	strigolactone		single	86	17.5	22		Single links row 41
+tillering	plant architecture		single	35	7.1	108		Single links row 42
+plant architecture	tillering	brassinosteroid	pair	62	19.3	8	31	Combo rules row 39
+plant architecture	cell elongation and expansion	auxin	pair	55	16.9	11	19	Combo rules row 40
+plant architecture	cell division and cell cycle	gibberellin	pair	43	13.3	14	11	Combo rules row 41
+plant architecture	brassinosteroid		single	31	9.5	117		Single links row 44
+plant architecture	tillering		single	23	7.1	165		Single links row 45
+plant architecture	leaf shape		single	20	6.1	121		Single links row 46
+leaf shape	plant architecture		single	22	6.1	108		Single links row 48
+leaf shape	cell elongation and expansion		single	19	5.2	69		Single links row 49
+senescence	drought	heading date	pair	38	12.4	13	5	Combo rules row 47
+senescence	chloroplast and photosynthesis		single	11	3.5	295		Single links row 51
+root	auxin	phosphate	pair	89	11.3	9	35	Combo rules row 48
+root	abscisic acid	nitrogen	pair	75	9.6	8	25	Combo rules row 49
+root	auxin		single	35	4.5	206		Single links row 53
+root	phosphate		single	29	3.7	117		Single links row 54
+root	nitrogen		single	25	3.2	109		Single links row 55
+root hair	transport (any)	phosphate	pair	19	22.4	32	6	Combo rules row 51
+root hair	transport (any)		single	5	5.7	253		Single links row 56
+root hair	nutrient uptake (any)		single	3	3.5	378		Single links row 57
+meristem	flower and spikelet development		single	31	6.7	167		Single links row 58
+meristem	cytokinin		single	22	4.7	78		Single links row 59
+meristem	cell division and cell cycle		single	21	4.5	145		Single links row 60
+cell division and cell cycle	meristem	cell wall	pair	46	10.6	13	19	Combo rules row 55
+cell division and cell cycle	auxin	cell wall	pair	38	8.9	13	13	Combo rules row 56
+cell division and cell cycle	plant architecture	gibberellin	pair	38	8.6	16	15	Combo rules row 57
+cell division and cell cycle	meristem		single	19	4.5	155		Single links row 61
+cell elongation and expansion	plant height	cell wall	pair	24	11.6	25	8	Combo rules row 60
+cell elongation and expansion	plant height		single	8	3.9	289		Single links row 66
+vascular development	micronutrients		single	22	5.0	178		Single links row 67
+vascular development	transport (any)		single	21	4.8	253		Single links row 68
+vascular development	toxic metals		single	20	4.5	91		Single links row 69
+stomata	drought	plant height	pair	22	10.5	27	9	Combo rules row 64
+stomata	root	abscisic acid	pair	21	9.7	34	7	Combo rules row 65
+stomata	drought		single	9	4.3	371		Single links row 70
+stomata	abscisic acid		single	7	3.1	299		Single links row 72
+programmed cell death	signalling (any)	ethylene	pair	35	7.8	17	9	Combo rules row 69
+programmed cell death	senescence		single	16	3.6	104		Single links row 75
+programmed cell death	oxidative stress		single	15	3.3	196		Single links row 76
+reproduction (any)	DNA repair and recombination		single	63	2.8	30		Single links row 77
+reproduction (any)	meristem		single	49	2.1	155		Single links row 78
+reproduction (any)	panicle and grain number		single	48	2.1	346		Single links row 79
+heading date	flower and spikelet development	yield	pair	41	9.9	27	25	Combo rules row 73
+heading date	plant height	flower and spikelet development	pair	38	9.4	26	25	Combo rules row 74
+heading date	flower and spikelet development		single	25	6.1	167		Single links row 80
+heading date	panicle and grain number		single	11	2.8	346		Single links row 81
+heading date	plant height		single	11	2.6	289		Single links row 82
+flower and spikelet development	female organs and fertilization		single	63	12.6	19		Single links row 83
+flower and spikelet development	heading date		single	31	6.1	137		Single links row 85
+fertility	DNA repair and recombination		single	63	5.0	30		Single links row 86
+fertility	flower and spikelet development		single	33	2.6	167		Single links row 88
+seed, grain and yield (any)	tillering	brassinosteroid	pair	100	3.2	8	62	Combo rules row 82
+seed, grain and yield (any)	vascular development	sugar	pair	100	3.2	8	70	Combo rules row 83
+seed, grain and yield (any)	sugar		single	70	2.2	90		Single links row 89
+yield	meristem	grain size	pair	92	8.9	12	34	Combo rules row 84
+yield	fungal disease	grain quality	pair	70	6.8	10	22	Combo rules row 86
+yield	grain size		single	34	3.3	229		Single links row 91
+yield	nitrogen		single	34	3.3	109		Single links row 92
+yield	tillering		single	32	3.1	165		Single links row 93
+panicle and grain number	grain size	cytokinin	pair	88	8.5	8	35	Combo rules row 87
+panicle and grain number	cytokinin		single	35	3.3	78		Single links row 95
+grain size	cell elongation and expansion	grain quality	pair	75	10.9	8	35	Combo rules row 90
+grain size	cell elongation and expansion		single	35	5.1	69		Single links row 98
+grain size	embryo and seed development		single	28	4.0	80		Single links row 99
+grain quality	grain size	germination and dormancy	pair	69	7.7	13	32	Combo rules row 93
+grain quality	fertility	germination and dormancy	pair	58	6.5	12	24	Combo rules row 94
+grain quality	yield	germination and dormancy	pair	58	6.5	12	24	Combo rules row 95
+grain quality	embryo and seed development		single	49	5.5	80		Single links row 100
+grain quality	sugar		single	48	5.3	90		Single links row 101
+grain quality	grain size		single	32	3.6	229		Single links row 102
+embryo and seed development	grain quality	transport (any)	pair	26	10.7	35	13	Combo rules row 96
+embryo and seed development	transport (any)	sugar	pair	22	9.3	27	8	Combo rules row 97
+embryo and seed development	fertility	transport (any)	pair	19	8.0	26	4	Combo rules row 98
+embryo and seed development	grain quality		single	13	5.5	299		Single links row 103
+embryo and seed development	grain size		single	10	4.0	229		Single links row 104
+germination and dormancy	grain size	abscisic acid	pair	38	10.1	16	18	Combo rules row 99
+germination and dormancy	panicle and grain number	abscisic acid	pair	35	9.6	31	18	Combo rules row 100
+germination and dormancy	drought	panicle and grain number	pair	29	7.9	41	9	Combo rules row 101
+germination and dormancy	abscisic acid		single	18	4.9	299		Single links row 106
+germination and dormancy	gibberellin		single	11	3.0	163		Single links row 107
+germination and dormancy	grain quality		single	10	2.7	299		Single links row 108
+hormones (any)	leaf shape	signalling (any)	pair	100	3.4	24	59	Combo rules row 102
+hormones (any)	insect resistance		single	76	2.6	46		Single links row 109
+hormones (any)	plant architecture		single	66	2.3	108		Single links row 110
+hormones (any)	germination and dormancy		single	65	2.2	124		Single links row 111
+signalling (any)	brassinosteroid		single	51	7.0	117		Single links row 112
+signalling (any)	bacterial disease		single	22	3.1	89		Single links row 113
+signalling (any)	plant architecture		single	22	3.0	108		Single links row 114
+auxin	plant architecture	transport (any)	pair	90	14.6	10	29	Combo rules row 108
+auxin	tillering	transport (any)	pair	68	11.0	28	27	Combo rules row 109
+auxin	meristem	transport (any)	pair	64	10.3	11	19	Combo rules row 110
+auxin	cytokinin		single	38	6.2	78		Single links row 115
+auxin	plant architecture		single	29	4.7	108		Single links row 116
+auxin	root		single	27	4.5	262		Single links row 117
+gibberellin	plant height	nitrogen	pair	75	15.4	8	26	Combo rules row 111
+gibberellin	plant height		single	26	5.3	289		Single links row 118
+gibberellin	brassinosteroid		single	15	3.0	117		Single links row 119
+gibberellin	germination and dormancy		single	15	3.0	124		Single links row 120
+brassinosteroid	leaf shape	signalling (any)	pair	83	23.8	24	30	Combo rules row 114
+brassinosteroid	plant architecture	signalling (any)	pair	83	23.8	24	33	Combo rules row 115
+brassinosteroid	plant architecture		single	33	9.5	108		Single links row 121
+brassinosteroid	leaf shape		single	30	8.5	121		Single links row 122
+abscisic acid	cold	ethylene	pair	73	8.1	11	25	Combo rules row 117
+abscisic acid	germination and dormancy		single	44	4.9	124		Single links row 124
+abscisic acid	drought		single	40	4.4	371		Single links row 125
+abscisic acid	salt		single	29	3.3	428		Single links row 126
+jasmonate	insect resistance		single	41	8.2	46		Single links row 128
+ethylene	submergence		single	42	10.8	33		Single links row 133
+cytokinin	plant height	meristem	pair	32	13.6	22	11	Combo rules row 130
+cytokinin	meristem		single	11	4.7	155		Single links row 137
+cytokinin	panicle and grain number		single	8	3.3	346		Single links row 138
+transport (any)	root hair	nutrient uptake (any)	pair	91	12.0	11	43	Combo rules row 132
+transport (any)	toxic metals		single	40	5.2	91		Single links row 139
+transport (any)	vascular development		single	36	4.8	146		Single links row 140
+transport (any)	micronutrients		single	35	4.6	178		Single links row 141
+metabolism (any)	grain quality	gibberellin	pair	83	3.6	23	55	Combo rules row 135
+metabolism (any)	grain quality		single	55	2.4	299		Single links row 142
+chloroplast and photosynthesis	senescence		single	31	3.5	104		Single links row 144
+chloroplast and photosynthesis	mitochondria and respiration		single	19	2.2	78		Single links row 145
+chloroplast and photosynthesis	sugar		single	19	2.1	90		Single links row 146
+mitochondria and respiration	chloroplast and photosynthesis		single	5	2.2	295		Single links row 147
+sugar	embryo and seed development	transport (any)	pair	55	20.3	11	11	Combo rules row 141
+sugar	chloroplast and photosynthesis	cell wall	pair	45	16.9	11	6	Combo rules row 142
+sugar	grain size	transport (any)	pair	44	16.5	18	11	Combo rules row 143
+sugar	grain quality		single	14	5.3	299		Single links row 148
+sugar	transport (any)		single	11	4.0	253		Single links row 149
+sugar	grain size		single	9	3.2	229		Single links row 150
+cell wall	plant height	meristem	pair	23	4.2	22	9	Combo rules row 145
+cell wall	plant height	cell division and cell cycle	pair	21	3.9	29	9	Combo rules row 146
+cell wall	cell elongation and expansion		single	20	3.8	69		Single links row 151
+cell wall	vascular development		single	14	2.7	146		Single links row 152
+nutrient uptake (any)	transport (any)		single	47	4.1	253		Single links row 153
+nutrient uptake (any)	vascular development		single	38	3.4	146		Single links row 154
+nutrient uptake (any)	toxic metals		single	36	3.2	91		Single links row 155
+nitrogen	yield	transport (any)	pair	32	9.8	44	13	Combo rules row 152
+nitrogen	transport (any)		single	13	3.9	253		Single links row 156
+nitrogen	yield		single	11	3.3	343		Single links row 157
+nitrogen	root		single	10	3.2	262		Single links row 158
+phosphate	root hair	transport (any)	pair	50	14.3	12	25	Combo rules row 154
+phosphate	root		single	13	3.7	262		Single links row 159
+phosphate	transport (any)		single	13	3.6	253		Single links row 160
+phosphate	signalling (any)		single	9	2.7	245		Single links row 161
+micronutrients	toxic metals	transport (any)	pair	53	9.9	36	31	Combo rules row 157
+micronutrients	vascular development	transport (any)	pair	43	8.2	53	27	Combo rules row 158
+micronutrients	toxic metals		single	31	5.8	91		Single links row 162
+micronutrients	vascular development		single	27	5.0	146		Single links row 163
+micronutrients	transport (any)		single	25	4.6	253		Single links row 164
+autophagy and protein degradation	cold		single	5	3.0	161		Single links row 166
+autophagy and protein degradation	jasmonate		single	5	2.9	169		Single links row 167
+DNA repair and recombination	fertility		single	4	5.0	427		Single links row 168
+DNA repair and recombination	reproduction (any)		single	2	2.8	763		Single links row 169

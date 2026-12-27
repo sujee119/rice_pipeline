@@ -1,0 +1,193 @@
+"Category","Pair","K"
+"hormones (any)","Trees vs Formula",0
+"signalling (any)","Trees vs Formula",0
+"auxin","Trees vs Formula",0.4373
+"gibberellin","Trees vs Formula",
+"brassinosteroid","Trees vs Formula",0.0525
+"abscisic acid","Trees vs Formula",0
+"jasmonate","Trees vs Formula",0
+"salicylic acid","Trees vs Formula",0.1428
+"ethylene","Trees vs Formula",0.0999
+"cytokinin","Trees vs Formula",
+"strigolactone","Trees vs Formula",
+"calcium signalling","Trees vs Formula",
+"light signalling and circadian clock","Trees vs Formula",
+"transport (any)","Trees vs Formula",0.5143
+"metabolism (any)","Trees vs Formula",0.1174
+"chloroplast and photosynthesis","Trees vs Formula",0
+"mitochondria and respiration","Trees vs Formula",0.1535
+"sugar","Trees vs Formula",0
+"cell wall","Trees vs Formula",0.0407
+"lipids and fatty acids","Trees vs Formula",
+"flavonoids and secondary metabolites","Trees vs Formula",
+"nutrient uptake (any)","Trees vs Formula",0.147
+"nitrogen","Trees vs Formula",0.3992
+"phosphate","Trees vs Formula",0.2754
+"micronutrients","Trees vs Formula",0.2938
+"cell biology (any)","Trees vs Formula",0
+"autophagy and protein degradation","Trees vs Formula",0
+"protein trafficking and ER stress","Trees vs Formula",
+"epigenetics and chromatin","Trees vs Formula",
+"small RNAs","Trees vs Formula",
+"RNA processing and editing","Trees vs Formula",
+"DNA repair and recombination","Trees vs Formula",
+"hormones (any)","Trees vs Network",0
+"signalling (any)","Trees vs Network",0
+"auxin","Trees vs Network",0.2496
+"gibberellin","Trees vs Network",0
+"brassinosteroid","Trees vs Network",0.3827
+"abscisic acid","Trees vs Network",0
+"jasmonate","Trees vs Network",0
+"salicylic acid","Trees vs Network",0
+"ethylene","Trees vs Network",0.3027
+"cytokinin","Trees vs Network",0
+"strigolactone","Trees vs Network",
+"calcium signalling","Trees vs Network",
+"light signalling and circadian clock","Trees vs Network",
+"transport (any)","Trees vs Network",0.5427
+"metabolism (any)","Trees vs Network",0.1185
+"chloroplast and photosynthesis","Trees vs Network",0
+"mitochondria and respiration","Trees vs Network",-2e-04
+"sugar","Trees vs Network",0
+"cell wall","Trees vs Network",-1e-04
+"lipids and fatty acids","Trees vs Network",
+"flavonoids and secondary metabolites","Trees vs Network",
+"nutrient uptake (any)","Trees vs Network",0.2373
+"nitrogen","Trees vs Network",0.5374
+"phosphate","Trees vs Network",0.2887
+"micronutrients","Trees vs Network",0.283
+"cell biology (any)","Trees vs Network",0
+"autophagy and protein degradation","Trees vs Network",0
+"protein trafficking and ER stress","Trees vs Network",
+"epigenetics and chromatin","Trees vs Network",0
+"small RNAs","Trees vs Network",
+"RNA processing and editing","Trees vs Network",
+"DNA repair and recombination","Trees vs Network",0
+"hormones (any)","Trees vs GNN",0
+"signalling (any)","Trees vs GNN",0
+"auxin","Trees vs GNN",0
+"gibberellin","Trees vs GNN",
+"brassinosteroid","Trees vs GNN",0
+"abscisic acid","Trees vs GNN",0
+"jasmonate","Trees vs GNN",
+"salicylic acid","Trees vs GNN",0
+"ethylene","Trees vs GNN",-1e-04
+"cytokinin","Trees vs GNN",
+"strigolactone","Trees vs GNN",
+"calcium signalling","Trees vs GNN",
+"light signalling and circadian clock","Trees vs GNN",
+"transport (any)","Trees vs GNN",0.5161
+"metabolism (any)","Trees vs GNN",0.1964
+"chloroplast and photosynthesis","Trees vs GNN",0
+"mitochondria and respiration","Trees vs GNN",-1e-04
+"sugar","Trees vs GNN",
+"cell wall","Trees vs GNN",-1e-04
+"lipids and fatty acids","Trees vs GNN",
+"flavonoids and secondary metabolites","Trees vs GNN",
+"nutrient uptake (any)","Trees vs GNN",0.0746
+"nitrogen","Trees vs GNN",-4e-04
+"phosphate","Trees vs GNN",0.0831
+"micronutrients","Trees vs GNN",0.1423
+"cell biology (any)","Trees vs GNN",0
+"autophagy and protein degradation","Trees vs GNN",
+"protein trafficking and ER stress","Trees vs GNN",
+"epigenetics and chromatin","Trees vs GNN",
+"small RNAs","Trees vs GNN",
+"RNA processing and editing","Trees vs GNN",
+"DNA repair and recombination","Trees vs GNN",0
+"hormones (any)","Formula vs Network",0.4883
+"signalling (any)","Formula vs Network",0.3124
+"auxin","Formula vs Network",0.6173
+"gibberellin","Formula vs Network",0
+"brassinosteroid","Formula vs Network",-1e-04
+"abscisic acid","Formula vs Network",0.4135
+"jasmonate","Formula vs Network",0.2725
+"salicylic acid","Formula vs Network",0.1332
+"ethylene","Formula vs Network",0.3157
+"cytokinin","Formula vs Network",0
+"strigolactone","Formula vs Network",
+"calcium signalling","Formula vs Network",
+"light signalling and circadian clock","Formula vs Network",
+"transport (any)","Formula vs Network",0.8282
+"metabolism (any)","Formula vs Network",0.6957
+"chloroplast and photosynthesis","Formula vs Network",0.7441
+"mitochondria and respiration","Formula vs Network",0.0679
+"sugar","Formula vs Network",0.7272
+"cell wall","Formula vs Network",0.3991
+"lipids and fatty acids","Formula vs Network",
+"flavonoids and secondary metabolites","Formula vs Network",
+"nutrient uptake (any)","Formula vs Network",0.4725
+"nitrogen","Formula vs Network",0.5347
+"phosphate","Formula vs Network",0.4345
+"micronutrients","Formula vs Network",0.1414
+"cell biology (any)","Formula vs Network",0.0942
+"autophagy and protein degradation","Formula vs Network",0.1738
+"protein trafficking and ER stress","Formula vs Network",
+"epigenetics and chromatin","Formula vs Network",0
+"small RNAs","Formula vs Network",
+"RNA processing and editing","Formula vs Network",
+"DNA repair and recombination","Formula vs Network",0
+"hormones (any)","Formula vs GNN",0.3122
+"signalling (any)","Formula vs GNN",0.3415
+"auxin","Formula vs GNN",0
+"gibberellin","Formula vs GNN",
+"brassinosteroid","Formula vs GNN",0
+"abscisic acid","Formula vs GNN",0.2707
+"jasmonate","Formula vs GNN",0
+"salicylic acid","Formula vs GNN",0
+"ethylene","Formula vs GNN",0
+"cytokinin","Formula vs GNN",
+"strigolactone","Formula vs GNN",
+"calcium signalling","Formula vs GNN",
+"light signalling and circadian clock","Formula vs GNN",
+"transport (any)","Formula vs GNN",0.8357
+"metabolism (any)","Formula vs GNN",0.5264
+"chloroplast and photosynthesis","Formula vs GNN",0.6897
+"mitochondria and respiration","Formula vs GNN",0.024
+"sugar","Formula vs GNN",0
+"cell wall","Formula vs GNN",0.1337
+"lipids and fatty acids","Formula vs GNN",
+"flavonoids and secondary metabolites","Formula vs GNN",
+"nutrient uptake (any)","Formula vs GNN",0.6308
+"nitrogen","Formula vs GNN",-4e-04
+"phosphate","Formula vs GNN",0.111
+"micronutrients","Formula vs GNN",0.3569
+"cell biology (any)","Formula vs GNN",0.1043
+"autophagy and protein degradation","Formula vs GNN",0
+"protein trafficking and ER stress","Formula vs GNN",
+"epigenetics and chromatin","Formula vs GNN",
+"small RNAs","Formula vs GNN",
+"RNA processing and editing","Formula vs GNN",
+"DNA repair and recombination","Formula vs GNN",0
+"hormones (any)","Network vs GNN",0.3085
+"signalling (any)","Network vs GNN",0.3252
+"auxin","Network vs GNN",0
+"gibberellin","Network vs GNN",0
+"brassinosteroid","Network vs GNN",0
+"abscisic acid","Network vs GNN",0.3444
+"jasmonate","Network vs GNN",0
+"salicylic acid","Network vs GNN",0
+"ethylene","Network vs GNN",-1e-04
+"cytokinin","Network vs GNN",0
+"strigolactone","Network vs GNN",
+"calcium signalling","Network vs GNN",
+"light signalling and circadian clock","Network vs GNN",
+"transport (any)","Network vs GNN",0.8365
+"metabolism (any)","Network vs GNN",0.5605
+"chloroplast and photosynthesis","Network vs GNN",0.7314
+"mitochondria and respiration","Network vs GNN",0
+"sugar","Network vs GNN",0
+"cell wall","Network vs GNN",0.1884
+"lipids and fatty acids","Network vs GNN",
+"flavonoids and secondary metabolites","Network vs GNN",
+"nutrient uptake (any)","Network vs GNN",0.3266
+"nitrogen","Network vs GNN",-4e-04
+"phosphate","Network vs GNN",0.1665
+"micronutrients","Network vs GNN",0.12
+"cell biology (any)","Network vs GNN",0.0451
+"autophagy and protein degradation","Network vs GNN",0
+"protein trafficking and ER stress","Network vs GNN",
+"epigenetics and chromatin","Network vs GNN",0
+"small RNAs","Network vs GNN",
+"RNA processing and editing","Network vs GNN",
+"DNA repair and recombination","Network vs GNN",0.1884

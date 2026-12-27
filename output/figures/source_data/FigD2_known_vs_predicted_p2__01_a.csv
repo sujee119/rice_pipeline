@@ -1,0 +1,166 @@
+"Category","Part","Genes"
+"Hormones (Any)","Known: keywords and language model agree",419
+"Signalling (Any)","Known: keywords and language model agree",130
+"Auxin","Known: keywords and language model agree",128
+"Gibberellin","Known: keywords and language model agree",93
+"Brassinosteroid","Known: keywords and language model agree",96
+"Abscisic Acid","Known: keywords and language model agree",147
+"Jasmonate","Known: keywords and language model agree",137
+"Salicylic Acid","Known: keywords and language model agree",76
+"Ethylene","Known: keywords and language model agree",84
+"Cytokinin","Known: keywords and language model agree",21
+"Strigolactone","Known: keywords and language model agree",7
+"Calcium Signalling","Known: keywords and language model agree",14
+"Light Signalling and Circadian Clock","Known: keywords and language model agree",0
+"Transport (Any)","Known: keywords and language model agree",167
+"Metabolism (Any)","Known: keywords and language model agree",125
+"Chloroplast and Photosynthesis","Known: keywords and language model agree",265
+"Mitochondria and Respiration","Known: keywords and language model agree",72
+"Sugar","Known: keywords and language model agree",53
+"Cell Wall","Known: keywords and language model agree",147
+"Amino Acids","Known: keywords and language model agree",5
+"Lipids and Fatty Acids","Known: keywords and language model agree",5
+"Flavonoids and Secondary Metabolites","Known: keywords and language model agree",15
+"Nutrient Uptake (Any)","Known: keywords and language model agree",80
+"Nitrogen","Known: keywords and language model agree",79
+"Phosphate","Known: keywords and language model agree",86
+"Micronutrients","Known: keywords and language model agree",10
+"Cell Biology (Any)","Known: keywords and language model agree",46
+"Autophagy and Protein Degradation","Known: keywords and language model agree",5
+"Protein Trafficking and ER Stress","Known: keywords and language model agree",5
+"Epigenetics and Chromatin","Known: keywords and language model agree",2
+"Small RNAs","Known: keywords and language model agree",1
+"RNA Processing and Editing","Known: keywords and language model agree",0
+"DNA Repair and Recombination","Known: keywords and language model agree",8
+"Hormones (Any)","Known: keywords only",553
+"Signalling (Any)","Known: keywords only",116
+"Auxin","Known: keywords only",76
+"Gibberellin","Known: keywords only",70
+"Brassinosteroid","Known: keywords only",21
+"Abscisic Acid","Known: keywords only",153
+"Jasmonate","Known: keywords only",33
+"Salicylic Acid","Known: keywords only",37
+"Ethylene","Known: keywords only",48
+"Cytokinin","Known: keywords only",57
+"Strigolactone","Known: keywords only",14
+"Calcium Signalling","Known: keywords only",3
+"Light Signalling and Circadian Clock","Known: keywords only",0
+"Transport (Any)","Known: keywords only",86
+"Metabolism (Any)","Known: keywords only",641
+"Chloroplast and Photosynthesis","Known: keywords only",28
+"Mitochondria and Respiration","Known: keywords only",6
+"Sugar","Known: keywords only",37
+"Cell Wall","Known: keywords only",32
+"Amino Acids","Known: keywords only",7
+"Lipids and Fatty Acids","Known: keywords only",2
+"Flavonoids and Secondary Metabolites","Known: keywords only",6
+"Nutrient Uptake (Any)","Known: keywords only",296
+"Nitrogen","Known: keywords only",30
+"Phosphate","Known: keywords only",31
+"Micronutrients","Known: keywords only",166
+"Cell Biology (Any)","Known: keywords only",68
+"Autophagy and Protein Degradation","Known: keywords only",50
+"Protein Trafficking and ER Stress","Known: keywords only",18
+"Epigenetics and Chromatin","Known: keywords only",3
+"Small RNAs","Known: keywords only",0
+"RNA Processing and Editing","Known: keywords only",1
+"DNA Repair and Recombination","Known: keywords only",22
+"Hormones (Any)","Known: language model only",318
+"Signalling (Any)","Known: language model only",868
+"Auxin","Known: language model only",37
+"Gibberellin","Known: language model only",41
+"Brassinosteroid","Known: language model only",21
+"Abscisic Acid","Known: language model only",47
+"Jasmonate","Known: language model only",126
+"Salicylic Acid","Known: language model only",61
+"Ethylene","Known: language model only",28
+"Cytokinin","Known: language model only",5
+"Strigolactone","Known: language model only",5
+"Calcium Signalling","Known: language model only",39
+"Light Signalling and Circadian Clock","Known: language model only",64
+"Transport (Any)","Known: language model only",280
+"Metabolism (Any)","Known: language model only",311
+"Chloroplast and Photosynthesis","Known: language model only",371
+"Mitochondria and Respiration","Known: language model only",24
+"Sugar","Known: language model only",17
+"Cell Wall","Known: language model only",41
+"Amino Acids","Known: language model only",11
+"Lipids and Fatty Acids","Known: language model only",36
+"Flavonoids and Secondary Metabolites","Known: language model only",22
+"Nutrient Uptake (Any)","Known: language model only",46
+"Nitrogen","Known: language model only",37
+"Phosphate","Known: language model only",33
+"Micronutrients","Known: language model only",11
+"Cell Biology (Any)","Known: language model only",478
+"Autophagy and Protein Degradation","Known: language model only",24
+"Protein Trafficking and ER Stress","Known: language model only",66
+"Epigenetics and Chromatin","Known: language model only",82
+"Small RNAs","Known: language model only",74
+"RNA Processing and Editing","Known: language model only",61
+"DNA Repair and Recombination","Known: language model only",29
+"Hormones (Any)","Predicted: probability ≥ 0.7",130
+"Signalling (Any)","Predicted: probability ≥ 0.7",2
+"Auxin","Predicted: probability ≥ 0.7",10
+"Gibberellin","Predicted: probability ≥ 0.7",1
+"Brassinosteroid","Predicted: probability ≥ 0.7",0
+"Abscisic Acid","Predicted: probability ≥ 0.7",1
+"Jasmonate","Predicted: probability ≥ 0.7",3
+"Salicylic Acid","Predicted: probability ≥ 0.7",0
+"Ethylene","Predicted: probability ≥ 0.7",8
+"Cytokinin","Predicted: probability ≥ 0.7",3
+"Strigolactone","Predicted: probability ≥ 0.7",0
+"Calcium Signalling","Predicted: probability ≥ 0.7",0
+"Light Signalling and Circadian Clock","Predicted: probability ≥ 0.7",0
+"Transport (Any)","Predicted: probability ≥ 0.7",485
+"Metabolism (Any)","Predicted: probability ≥ 0.7",1063
+"Chloroplast and Photosynthesis","Predicted: probability ≥ 0.7",727
+"Mitochondria and Respiration","Predicted: probability ≥ 0.7",0
+"Sugar","Predicted: probability ≥ 0.7",0
+"Cell Wall","Predicted: probability ≥ 0.7",5
+"Amino Acids","Predicted: probability ≥ 0.7",0
+"Lipids and Fatty Acids","Predicted: probability ≥ 0.7",0
+"Flavonoids and Secondary Metabolites","Predicted: probability ≥ 0.7",0
+"Nutrient Uptake (Any)","Predicted: probability ≥ 0.7",141
+"Nitrogen","Predicted: probability ≥ 0.7",0
+"Phosphate","Predicted: probability ≥ 0.7",8
+"Micronutrients","Predicted: probability ≥ 0.7",29
+"Cell Biology (Any)","Predicted: probability ≥ 0.7",3
+"Autophagy and Protein Degradation","Predicted: probability ≥ 0.7",15
+"Protein Trafficking and ER Stress","Predicted: probability ≥ 0.7",0
+"Epigenetics and Chromatin","Predicted: probability ≥ 0.7",0
+"Small RNAs","Predicted: probability ≥ 0.7",0
+"RNA Processing and Editing","Predicted: probability ≥ 0.7",0
+"DNA Repair and Recombination","Predicted: probability ≥ 0.7",0
+"Hormones (Any)","Predicted: probability 0.5–0.7",1044
+"Signalling (Any)","Predicted: probability 0.5–0.7",483
+"Auxin","Predicted: probability 0.5–0.7",31
+"Gibberellin","Predicted: probability 0.5–0.7",30
+"Brassinosteroid","Predicted: probability 0.5–0.7",24
+"Abscisic Acid","Predicted: probability 0.5–0.7",56
+"Jasmonate","Predicted: probability 0.5–0.7",20
+"Salicylic Acid","Predicted: probability 0.5–0.7",2
+"Ethylene","Predicted: probability 0.5–0.7",14
+"Cytokinin","Predicted: probability 0.5–0.7",0
+"Strigolactone","Predicted: probability 0.5–0.7",0
+"Calcium Signalling","Predicted: probability 0.5–0.7",0
+"Light Signalling and Circadian Clock","Predicted: probability 0.5–0.7",0
+"Transport (Any)","Predicted: probability 0.5–0.7",299
+"Metabolism (Any)","Predicted: probability 0.5–0.7",1535
+"Chloroplast and Photosynthesis","Predicted: probability 0.5–0.7",490
+"Mitochondria and Respiration","Predicted: probability 0.5–0.7",146
+"Sugar","Predicted: probability 0.5–0.7",1
+"Cell Wall","Predicted: probability 0.5–0.7",55
+"Amino Acids","Predicted: probability 0.5–0.7",0
+"Lipids and Fatty Acids","Predicted: probability 0.5–0.7",0
+"Flavonoids and Secondary Metabolites","Predicted: probability 0.5–0.7",0
+"Nutrient Uptake (Any)","Predicted: probability 0.5–0.7",82
+"Nitrogen","Predicted: probability 0.5–0.7",72
+"Phosphate","Predicted: probability 0.5–0.7",16
+"Micronutrients","Predicted: probability 0.5–0.7",40
+"Cell Biology (Any)","Predicted: probability 0.5–0.7",53
+"Autophagy and Protein Degradation","Predicted: probability 0.5–0.7",11
+"Protein Trafficking and ER Stress","Predicted: probability 0.5–0.7",0
+"Epigenetics and Chromatin","Predicted: probability 0.5–0.7",0
+"Small RNAs","Predicted: probability 0.5–0.7",2
+"RNA Processing and Editing","Predicted: probability 0.5–0.7",0
+"DNA Repair and Recombination","Predicted: probability 0.5–0.7",2

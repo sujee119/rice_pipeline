@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1120" width="1160" height="1120">
+        <rect x="0" y="0" width="1160" height="1120" fill="#ffffff" /><text x="20" y="30" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0e6b63" letter-spacing="0.9">KNOWN FUNCTION · LOOKED UP</text>
+        <text x="470" y="30" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#59655e" letter-spacing="0.9">GENE STRUCTURE</text>
+        <text x="720" y="30" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#ad500b" letter-spacing="0.9">EXPRESSION · PREDICTED</text>
+
+        
+        <rect x="20" y="44" width="420" height="238" rx="10" fill="#0e6b63" stroke="#0e6b63" fill-opacity="0.06" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="32" y="56" width="192" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="44" y="75" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">MSU gene list</text>
+        <text x="44" y="92" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">all.locus_brief_info.txt</text>
+        <rect x="236" y="56" width="192" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="248" y="75" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">RAP-DB ↔ MSU IDs</text>
+        <text x="248" y="92" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">rap_msu.txt</text>
+        <rect x="32" y="112" width="192" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.9" stroke-dasharray="5 4" />
+        <text x="44" y="131" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">RAP → NCBI gene IDs</text>
+        <text x="44" y="148" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">rap_ncbi_biomart.tsv</text>
+        <rect x="236" y="112" width="192" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="248" y="131" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">KEGG pathways</text>
+        <text x="248" y="148" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">rice_kegg_pathways.txt</text>
+        <rect x="32" y="168" width="192" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.9" stroke-dasharray="5 4" />
+        <text x="44" y="187" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">UniProt rice proteins</text>
+        <text x="44" y="204" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">uniprot_rice.tsv</text>
+        <rect x="32" y="224" width="192" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.9" stroke-dasharray="5 4" />
+        <text x="44" y="243" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">funRiceGenes papers</text>
+        <text x="44" y="260" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">reference.table.txt</text>
+        <rect x="236" y="168" width="192" height="102" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="248" y="187" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">funRiceGenes genes</text>
+        <text x="248" y="206" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">geneInfo_fun.txt</text>
+        <text x="248" y="222" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">genefam_fun.txt</text>
+        <text x="248" y="238" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">geneKeyword.table.txt</text>
+        <text x="248" y="259" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">symbols, families, keywords</text>
+
+        
+        <path d="M230,282 V313" fill="none" stroke="#0e6b63" stroke-width="1.5" />
+        <polygon points="230.0,314.0 225.5,305.0 234.5,305.0" fill="#0e6b63" /><rect x="80" y="316" width="300" height="74" rx="10" fill="#ffffff" stroke="#0e6b63" stroke-width="2" />
+        <text x="230" y="340" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2420">integrate</text>
+        <text x="230" y="360" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">MSU → RAP-DB → NCBI → KEGG</text>
+        <text x="230" y="377" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">UniProt and papers → each gene</text>
+        <path d="M230,390 V411" fill="none" stroke="#0e6b63" stroke-width="1.5" />
+        <polygon points="230.0,412.0 225.5,403.0 234.5,403.0" fill="#0e6b63" /><rect x="60" y="414" width="340" height="174" rx="10" fill="#0e6b63" stroke="#0e6b63" fill-opacity="0.06" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="72" y="426" width="316" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="84" y="445" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Pathways and linked IDs</text>
+        <text x="84" y="462" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">kegg_pathways_by_gene.csv</text>
+        <rect x="72" y="478" width="316" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="84" y="497" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Names, keywords, GO terms, function</text>
+        <text x="84" y="514" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">uniprot_by_gene.csv</text>
+        <rect x="72" y="530" width="316" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="84" y="549" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Literature keywords and papers</text>
+        <text x="84" y="566" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">gene_keywords.csv</text>
+        <path d="M230,588 V833" fill="none" stroke="#0e6b63" stroke-width="1.5" />
+
+        
+        <polygon points="230.0,834.0 225.5,825.0 234.5,825.0" fill="#0e6b63" /><rect x="480" y="56" width="200" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="492" y="75" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">MSU gene models</text>
+        <text x="492" y="92" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">data/msu_rice.gff3</text>
+        <path d="M580,102 V313" fill="none" stroke="#59655e" stroke-width="1.5" />
+        <polygon points="580.0,314.0 575.5,305.0 584.5,305.0" fill="#59655e" /><rect x="480" y="316" width="200" height="74" rx="10" fill="#ffffff" stroke="#59655e" stroke-width="2" />
+        <text x="580" y="340" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2420">bed</text>
+        <text x="580" y="360" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">gene positions</text>
+        <text x="580" y="377" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">exon lengths</text>
+        <path d="M580,390 V411" fill="none" stroke="#59655e" stroke-width="1.5" />
+        <polygon points="580.0,412.0 575.5,403.0 584.5,403.0" fill="#59655e" /><rect x="470" y="414" width="220" height="122" rx="10" fill="#59655e" stroke="#59655e" fill-opacity="0.06" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="480" y="426" width="200" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="492" y="445" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Gene positions</text>
+        <text x="492" y="462" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">rice_genes.bed</text>
+        <rect x="480" y="478" width="200" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="492" y="497" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Exon lengths</text>
+        <text x="492" y="514" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">rice_gene_lengths.tsv</text>
+        <path d="M580,536 V833" fill="none" stroke="#59655e" stroke-width="1.5" />
+
+        
+        <polygon points="580.0,834.0 575.5,825.0 584.5,825.0" fill="#59655e" /><rect x="720" y="44" width="205" height="126" rx="10" fill="#ad500b" stroke="#ad500b" fill-opacity="0.06" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="732" y="56" width="181" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="744" y="75" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Genome (MSU7)</text>
+        <text x="744" y="92" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">osa1_r7.asm.fa.gz</text>
+        <rect x="732" y="112" width="181" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="744" y="131" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">OGR model</text>
+        <text x="744" y="148" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">models/ogr-1.25b</text>
+        <rect x="935" y="44" width="205" height="126" rx="10" fill="#ad500b" stroke="#ad500b" fill-opacity="0.06" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="947" y="56" width="181" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="959" y="75" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Measured expression</text>
+        <text x="959" y="92" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">data/reads.csv</text>
+        <rect x="947" y="112" width="181" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="959" y="131" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Experiment names</text>
+        <text x="959" y="148" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">data/metadata.xlsx</text>
+
+        
+        <path d="M822,170 V401" fill="none" stroke="#ad500b" stroke-width="1.5" />
+        <polygon points="822.0,402.0 817.5,393.0 826.5,393.0" fill="#ad500b" /><rect x="732" y="404" width="181" height="90" rx="10" fill="#ffffff" stroke="#ad500b" stroke-width="2" />
+        <text x="822.5" y="427" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2420">embed · GPU</text>
+        <text x="822.5" y="447" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">32 kb around each TSS</text>
+        <text x="822.5" y="464" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">OGR reads the DNA</text>
+        <text x="822.5" y="481" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">→ window + promoter</text>
+        <path d="M680,449 H729" fill="none" stroke="#59655e" stroke-width="1.5" />
+        <polygon points="730.0,449.0 721.0,453.5 721.0,444.5" fill="#59655e" /><text x="704" y="441" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="11" font-weight="600" fill="#59655e">TSS</text>
+        <path d="M822,494 V521" fill="none" stroke="#ad500b" stroke-width="1.5" />
+        <polygon points="822.0,522.0 817.5,513.0 826.5,513.0" fill="#ad500b" /><rect x="732" y="524" width="181" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="744" y="543" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">OGR fingerprints</text>
+        <text x="744" y="560" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">ogr_embeddings/</text>
+
+        
+        <path d="M822,570 V603" fill="none" stroke="#ad500b" stroke-width="1.5" />
+        <polygon points="822.0,604.0 817.5,595.0 826.5,595.0" fill="#ad500b" /><path d="M1037,170 V603" fill="none" stroke="#ad500b" stroke-width="1.5" />
+        <polygon points="1037.0,604.0 1032.5,595.0 1041.5,595.0" fill="#ad500b" /><text x="1047" y="390" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="11" font-weight="600" fill="#59655e">targets</text>
+        <path d="M680,501 H702 V646 H717" fill="none" stroke="#59655e" stroke-width="1.5" />
+        <polygon points="718.0,646.0 709.0,650.5 709.0,641.5" fill="#59655e" /><text x="692" y="494" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="11" font-weight="600" fill="#59655e">TPM</text>
+        <rect x="720" y="606" width="420" height="98" rx="10" fill="#ffffff" stroke="#ad500b" stroke-width="2" />
+        <text x="930" y="630" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2420">train · minutes</text>
+        <text x="930" y="650" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">log TPM per experiment is the target</text>
+        <text x="930" y="668" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">learns on Chr1–10, scored on Chr11–12</text>
+        <text x="930" y="686" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">against a k-mer baseline; keeps the better</text>
+        <path d="M822,704 V731" fill="none" stroke="#ad500b" stroke-width="1.5" />
+        <polygon points="822.0,732.0 817.5,723.0 826.5,723.0" fill="#ad500b" /><path d="M1037,704 V731" fill="none" stroke="#ad500b" stroke-width="1.5" />
+        <polygon points="1037.0,732.0 1032.5,723.0 1041.5,723.0" fill="#ad500b" /><rect x="720" y="734" width="205" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="732" y="753" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Predicted expression</text>
+        <text x="732" y="770" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">unannotated_predictions.csv</text>
+        <rect x="935" y="734" width="205" height="46" rx="6" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="947" y="753" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1b2420">Accuracy check</text>
+        <text x="947" y="770" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="11" font-weight="400" fill="#59655e">validation_metrics.csv</text>
+        <path d="M822,780 V833" fill="none" stroke="#ad500b" stroke-width="1.5" />
+        <polygon points="822.0,834.0 817.5,825.0 826.5,825.0" fill="#ad500b" /><path d="M1037,780 V833" fill="none" stroke="#ad500b" stroke-width="1.5" />
+
+        
+        <polygon points="1037.0,834.0 1032.5,825.0 1041.5,825.0" fill="#ad500b" /><rect x="20" y="836" width="1120" height="66" rx="10" fill="#1b2420" />
+        <text x="580" y="863" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#f4f6f3">report → rice_gene_master_table.csv</text>
+        <text x="580" y="885" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#f4f6f3" fill-opacity="0.82">one row per gene: location · names · keywords · GO terms · pathways · papers · measured or predicted expression</text>
+        <path d="M580,902 V931" fill="none" stroke="#59655e" stroke-width="1.5" />
+        <polygon points="580.0,932.0 575.5,923.0 584.5,923.0" fill="#59655e" /><rect x="360" y="934" width="440" height="50" rx="8" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-opacity="0.55" />
+        <text x="580" y="955" text-anchor="middle" font-family="'IBM Plex Mono', Consolas, 'Courier New', monospace" font-size="12.5" font-weight="500" fill="#1b2420">search --query "blast|sheath blight"</text>
+        <text x="580" y="974" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">search_&lt;words&gt;.csv: the genes that match</text>
+        <path d="M580,984 V1013" fill="none" stroke="#59655e" stroke-width="1.5" />
+        <polygon points="580.0,1014.0 575.5,1005.0 584.5,1005.0" fill="#59655e" /><rect x="330" y="1016" width="500" height="58" rx="10" fill="#ffffff" stroke="#1b2420" stroke-width="1.6" />
+        <text x="580" y="1040" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#1b2420">Your candidate genes</text>
+        <text x="580" y="1061" text-anchor="middle" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">function evidence + expression → a hypothesis to test</text>
+
+        
+        <rect x="20" y="1094" width="28" height="16" rx="3" fill="#ffffff" stroke="#59655e" stroke-width="1.1" />
+        <text x="56" y="1106" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">your file</text>
+        <rect x="140" y="1094" width="28" height="16" rx="3" fill="#ffffff" stroke="#59655e" stroke-width="1.1" stroke-dasharray="5 4" />
+        <text x="176" y="1106" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">fetched by download</text>
+        <line x1="340" y1="1102" x2="372" y2="1102" stroke="#0e6b63" stroke-width="2.5" />
+        <text x="380" y="1106" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">looks up known facts</text>
+        <line x1="540" y1="1102" x2="572" y2="1102" stroke="#ad500b" stroke-width="2.5" />
+        <text x="580" y="1106" font-family="Helvetica, 'Nimbus Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59655e">predicts expression</text>
+      </svg>

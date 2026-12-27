@@ -1,0 +1,184 @@
+﻿Target,If_A,And_B,Kind,Status,Weight_percent,Target_kept
+abiotic stress (any),abscisic acid,,single,used,4.9,no
+abiotic stress (any),stomata,,single,used,0.0,no
+drought,stomata,abscisic acid,pair,used,0.0,yes
+drought,abscisic acid,,single,used,15.5,yes
+drought,stomata,,single,used,0.0,yes
+drought,salt,,single,used,25.1,yes
+salt,abscisic acid,,single,used,6.5,no
+submergence,gibberellin,ethylene,pair,used,0.0,no
+submergence,ethylene,,single,used,20.8,no
+submergence,hormones (any),,single,used,1.5,no
+oxidative stress,programmed cell death,chloroplast and photosynthesis,pair,used,0.9,no
+oxidative stress,senescence,,single,used,12.8,no
+oxidative stress,programmed cell death,,single,used,8.6,no
+toxic metals,oxidative stress,transport (any),pair,used,0.9,no
+toxic metals,micronutrients,,single,used,13.0,no
+toxic metals,transport (any),,single,used,0.9,no
+biotic stress (any),salicylic acid,,single,used,8.7,no
+biotic stress (any),jasmonate,,single,used,7.3,no
+biotic stress (any),programmed cell death,,single,used,3.7,no
+disease resistance,senescence,signalling (any),pair,used,3.7,no
+disease resistance,salicylic acid,,single,used,7.2,no
+disease resistance,jasmonate,,single,used,1.4,no
+fungal disease,salicylic acid,,single,used,10.3,no
+fungal disease,jasmonate,,single,used,8.2,no
+bacterial disease,jasmonate,,single,used,23.0,no
+bacterial disease,salicylic acid,,single,used,28.9,no
+insect resistance,jasmonate,,single,used,28.6,no
+insect resistance,hormones (any),,single,used,21.7,no
+plant height,grain size,gibberellin,pair,used,0.0,no
+plant height,gibberellin,,single,used,14.9,no
+tillering,plant height,nitrogen,pair,used,0.0,no
+tillering,gibberellin,nitrogen,pair,used,0.0,no
+tillering,strigolactone,,single,used,22.6,no
+tillering,plant architecture,,single,used,1.3,no
+plant architecture,tillering,brassinosteroid,pair,used,0.0,no
+plant architecture,cell elongation and expansion,auxin,pair,used,0.0,no
+plant architecture,cell division and cell cycle,gibberellin,pair,used,15.1,no
+plant architecture,brassinosteroid,,single,used,13.9,no
+plant architecture,tillering,,single,used,1.5,no
+plant architecture,leaf shape,,single,used,14.5,no
+leaf shape,plant architecture,,single,used,27.0,no
+leaf shape,cell elongation and expansion,,single,used,2.8,no
+senescence,drought,heading date,pair,used,2.1,no
+senescence,chloroplast and photosynthesis,,single,used,8.8,no
+root,auxin,phosphate,pair,used,3.7,no
+root,abscisic acid,nitrogen,pair,used,0.0,no
+root,auxin,,single,used,9.2,no
+root,phosphate,,single,used,7.5,no
+root,nitrogen,,single,used,5.0,no
+root hair,transport (any),phosphate,pair,used,5.0,no
+root hair,transport (any),,single,used,9.3,no
+root hair,nutrient uptake (any),,single,used,10.2,no
+meristem,flower and spikelet development,,single,used,20.3,no
+meristem,cytokinin,,single,used,4.1,no
+meristem,cell division and cell cycle,,single,used,18.4,no
+cell division and cell cycle,meristem,cell wall,pair,used,0.9,no
+cell division and cell cycle,auxin,cell wall,pair,used,0.0,no
+cell division and cell cycle,plant architecture,gibberellin,pair,used,0.0,no
+cell division and cell cycle,meristem,,single,used,2.8,no
+cell elongation and expansion,plant height,cell wall,pair,used,12.4,no
+cell elongation and expansion,plant height,,single,used,17.9,no
+vascular development,micronutrients,,single,used,13.5,no
+vascular development,transport (any),,single,used,6.6,no
+vascular development,toxic metals,,single,used,1.7,no
+stomata,drought,plant height,pair,used,3.7,no
+stomata,root,abscisic acid,pair,used,1.9,no
+stomata,drought,,single,used,0.6,no
+stomata,abscisic acid,,single,used,13.0,no
+programmed cell death,signalling (any),ethylene,pair,used,0.0,no
+programmed cell death,senescence,,single,used,8.5,no
+programmed cell death,oxidative stress,,single,used,19.7,no
+reproduction (any),DNA repair and recombination,,single,used,0.6,no
+reproduction (any),meristem,,single,used,0.0,no
+reproduction (any),panicle and grain number,,single,used,7.5,no
+heading date,flower and spikelet development,yield,pair,used,0.0,no
+heading date,plant height,flower and spikelet development,pair,used,0.0,no
+heading date,flower and spikelet development,,single,used,0.5,no
+heading date,panicle and grain number,,single,used,0.0,no
+heading date,plant height,,single,used,17.8,no
+flower and spikelet development,female organs and fertilization,,single,used,21.6,yes
+flower and spikelet development,heading date,,single,used,24.9,yes
+fertility,DNA repair and recombination,,single,used,3.2,no
+fertility,flower and spikelet development,,single,used,0.0,no
+"seed, grain and yield (any)",tillering,brassinosteroid,pair,used,0.0,no
+"seed, grain and yield (any)",vascular development,sugar,pair,used,0.0,no
+"seed, grain and yield (any)",sugar,,single,used,8.9,no
+yield,meristem,grain size,pair,used,0.0,yes
+yield,fungal disease,grain quality,pair,used,1.9,yes
+yield,grain size,,single,used,22.7,yes
+yield,nitrogen,,single,used,26.7,yes
+yield,tillering,,single,used,11.5,yes
+panicle and grain number,grain size,cytokinin,pair,used,1.4,no
+panicle and grain number,cytokinin,,single,used,5.0,no
+grain size,cell elongation and expansion,grain quality,pair,used,0.0,no
+grain size,cell elongation and expansion,,single,used,5.5,no
+grain size,embryo and seed development,,single,used,1.6,no
+grain quality,grain size,germination and dormancy,pair,used,0.0,no
+grain quality,fertility,germination and dormancy,pair,used,0.0,no
+grain quality,yield,germination and dormancy,pair,used,1.3,no
+grain quality,embryo and seed development,,single,used,19.2,no
+grain quality,sugar,,single,used,5.0,no
+grain quality,grain size,,single,used,9.5,no
+embryo and seed development,grain quality,transport (any),pair,used,16.0,no
+embryo and seed development,transport (any),sugar,pair,used,0.0,no
+embryo and seed development,fertility,transport (any),pair,used,2.1,no
+embryo and seed development,grain quality,,single,used,17.2,no
+embryo and seed development,grain size,,single,used,0.0,no
+germination and dormancy,grain size,abscisic acid,pair,used,5.2,no
+germination and dormancy,panicle and grain number,abscisic acid,pair,used,0.0,no
+germination and dormancy,drought,panicle and grain number,pair,used,0.0,no
+germination and dormancy,abscisic acid,,single,used,28.4,no
+germination and dormancy,gibberellin,,single,used,0.4,no
+germination and dormancy,grain quality,,single,used,11.3,no
+hormones (any),leaf shape,signalling (any),pair,used,0.0,no
+hormones (any),insect resistance,,single,used,3.2,no
+hormones (any),plant architecture,,single,used,0.0,no
+hormones (any),germination and dormancy,,single,used,0.7,no
+signalling (any),brassinosteroid,,single,used,0.0,no
+signalling (any),bacterial disease,,single,used,1.3,no
+signalling (any),plant architecture,,single,used,1.3,no
+auxin,plant architecture,transport (any),pair,used,0.4,no
+auxin,tillering,transport (any),pair,used,0.0,no
+auxin,meristem,transport (any),pair,used,5.8,no
+auxin,cytokinin,,single,used,7.2,no
+auxin,plant architecture,,single,used,4.9,no
+auxin,root,,single,used,7.4,no
+gibberellin,plant height,nitrogen,pair,used,0.8,no
+gibberellin,plant height,,single,used,19.5,no
+gibberellin,brassinosteroid,,single,used,6.1,no
+gibberellin,germination and dormancy,,single,used,4.3,no
+brassinosteroid,leaf shape,signalling (any),pair,used,7.0,no
+brassinosteroid,plant architecture,signalling (any),pair,used,0.0,no
+brassinosteroid,plant architecture,,single,used,10.7,no
+brassinosteroid,leaf shape,,single,used,1.0,no
+abscisic acid,cold,ethylene,pair,used,0.1,no
+abscisic acid,germination and dormancy,,single,used,12.9,no
+abscisic acid,drought,,single,used,32.9,no
+abscisic acid,salt,,single,used,11.7,no
+jasmonate,insect resistance,,single,used,2.1,no
+ethylene,submergence,,single,used,20.9,no
+cytokinin,plant height,meristem,pair,used,0.0,no
+cytokinin,meristem,,single,used,25.3,no
+cytokinin,panicle and grain number,,single,used,12.6,no
+transport (any),root hair,nutrient uptake (any),pair,used,2.6,no
+transport (any),toxic metals,,single,used,0.0,no
+transport (any),vascular development,,single,used,3.5,no
+transport (any),micronutrients,,single,used,0.4,no
+metabolism (any),grain quality,gibberellin,pair,used,0.0,no
+metabolism (any),grain quality,,single,used,4.9,no
+chloroplast and photosynthesis,senescence,,single,used,0.3,no
+chloroplast and photosynthesis,mitochondria and respiration,,single,used,1.5,no
+chloroplast and photosynthesis,sugar,,single,used,5.4,no
+mitochondria and respiration,chloroplast and photosynthesis,,single,used,23.6,no
+sugar,embryo and seed development,transport (any),pair,used,0.8,no
+sugar,chloroplast and photosynthesis,cell wall,pair,used,0.7,no
+sugar,grain size,transport (any),pair,used,4.3,no
+sugar,grain quality,,single,used,20.8,no
+sugar,transport (any),,single,used,7.5,no
+sugar,grain size,,single,used,13.6,no
+cell wall,plant height,meristem,pair,used,0.0,no
+cell wall,plant height,cell division and cell cycle,pair,used,0.0,no
+cell wall,cell elongation and expansion,,single,used,11.0,no
+cell wall,vascular development,,single,used,1.3,no
+nutrient uptake (any),transport (any),,single,used,0.0,no
+nutrient uptake (any),vascular development,,single,used,0.0,no
+nutrient uptake (any),toxic metals,,single,used,6.5,no
+nitrogen,yield,transport (any),pair,used,16.0,no
+nitrogen,transport (any),,single,used,0.0,no
+nitrogen,yield,,single,used,4.3,no
+nitrogen,root,,single,used,0.1,no
+phosphate,root hair,transport (any),pair,used,0.0,no
+phosphate,root,,single,used,5.5,no
+phosphate,transport (any),,single,used,0.7,no
+phosphate,signalling (any),,single,used,21.2,no
+micronutrients,toxic metals,transport (any),pair,used,10.7,no
+micronutrients,vascular development,transport (any),pair,used,0.1,no
+micronutrients,toxic metals,,single,used,10.8,no
+micronutrients,vascular development,,single,used,0.5,no
+micronutrients,transport (any),,single,used,0.0,no
+autophagy and protein degradation,cold,,single,used,21.5,no
+autophagy and protein degradation,jasmonate,,single,used,1.9,no
+DNA repair and recombination,fertility,,single,used,4.9,no
+DNA repair and recombination,reproduction (any),,single,used,22.3,no

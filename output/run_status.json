@@ -1,0 +1,91 @@
+{
+ "version": "2026-11-13f",
+ "pid": 129079,
+ "command": "python rice_pipeline.py all --from train --llm-model qwen2.5:14b",
+ "started": 1796005049.1073,
+ "updated": 1796059849.285,
+ "heartbeat_seconds": 30.0,
+ "current_step": null,
+ "progress": null,
+ "health": {
+  "cpu_cores": 0.9993,
+  "memory": {
+   "process": 2813984768,
+   "total": 33657499648,
+   "available": 29327007744,
+   "swap_used": 12341248
+  },
+  "quiet_seconds": 569.1592,
+  "warnings": [],
+  "checked": 1796059837.6675
+ },
+ "steps": {
+  "train": {
+   "state": "done",
+   "seconds": 6141.0178,
+   "note": ""
+  },
+  "llm-labels": {
+   "state": "done",
+   "seconds": 4.7391,
+   "note": ""
+  },
+  "labels": {
+   "state": "done",
+   "seconds": 2.7738,
+   "note": ""
+  },
+  "motifs": {
+   "state": "done",
+   "seconds": 0.4158,
+   "note": ""
+  },
+  "proteins": {
+   "state": "done",
+   "seconds": 0.0017,
+   "note": ""
+  },
+  "blast": {
+   "state": "done",
+   "seconds": 25.1175,
+   "note": ""
+  },
+  "protein-embed": {
+   "state": "done",
+   "seconds": 0.3506,
+   "note": ""
+  },
+  "ppi": {
+   "state": "done",
+   "seconds": 142.2358,
+   "note": ""
+  },
+  "coexp": {
+   "state": "done",
+   "seconds": 622.5297,
+   "note": ""
+  },
+  "function": {
+   "state": "done",
+   "seconds": 13576.8007,
+   "note": ""
+  },
+  "cards": {
+   "state": "done",
+   "seconds": 33570.289,
+   "note": ""
+  },
+  "report": {
+   "state": "done",
+   "seconds": 130.5709,
+   "note": ""
+  },
+  "export": {
+   "state": "done",
+   "seconds": 582.5178,
+   "note": ""
+  }
+ },
+ "run_seconds_left": 0.0,
+ "steps_without_estimate": []
+}

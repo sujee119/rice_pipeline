@@ -1,0 +1,100 @@
+"Category","Source","n"
+"Hormones (Any)","Both",419
+"Signalling (Any)","Both",130
+"Auxin","Both",128
+"Gibberellin","Both",93
+"Brassinosteroid","Both",96
+"Abscisic Acid","Both",147
+"Jasmonate","Both",137
+"Salicylic Acid","Both",76
+"Ethylene","Both",84
+"Cytokinin","Both",21
+"Strigolactone","Both",7
+"Calcium Signalling","Both",14
+"Light Signalling and Circadian Clock","Both",0
+"Transport (Any)","Both",167
+"Metabolism (Any)","Both",125
+"Chloroplast and Photosynthesis","Both",265
+"Mitochondria and Respiration","Both",72
+"Sugar","Both",53
+"Cell Wall","Both",147
+"Amino Acids","Both",5
+"Lipids and Fatty Acids","Both",5
+"Flavonoids and Secondary Metabolites","Both",15
+"Nutrient Uptake (Any)","Both",80
+"Nitrogen","Both",79
+"Phosphate","Both",86
+"Micronutrients","Both",10
+"Cell Biology (Any)","Both",46
+"Autophagy and Protein Degradation","Both",5
+"Protein Trafficking and ER Stress","Both",5
+"Epigenetics and Chromatin","Both",2
+"Small RNAs","Both",1
+"RNA Processing and Editing","Both",0
+"DNA Repair and Recombination","Both",8
+"Hormones (Any)","Keyword rules only",553
+"Signalling (Any)","Keyword rules only",116
+"Auxin","Keyword rules only",76
+"Gibberellin","Keyword rules only",70
+"Brassinosteroid","Keyword rules only",21
+"Abscisic Acid","Keyword rules only",153
+"Jasmonate","Keyword rules only",33
+"Salicylic Acid","Keyword rules only",37
+"Ethylene","Keyword rules only",48
+"Cytokinin","Keyword rules only",57
+"Strigolactone","Keyword rules only",14
+"Calcium Signalling","Keyword rules only",3
+"Light Signalling and Circadian Clock","Keyword rules only",0
+"Transport (Any)","Keyword rules only",86
+"Metabolism (Any)","Keyword rules only",641
+"Chloroplast and Photosynthesis","Keyword rules only",28
+"Mitochondria and Respiration","Keyword rules only",6
+"Sugar","Keyword rules only",37
+"Cell Wall","Keyword rules only",32
+"Amino Acids","Keyword rules only",7
+"Lipids and Fatty Acids","Keyword rules only",2
+"Flavonoids and Secondary Metabolites","Keyword rules only",6
+"Nutrient Uptake (Any)","Keyword rules only",296
+"Nitrogen","Keyword rules only",30
+"Phosphate","Keyword rules only",31
+"Micronutrients","Keyword rules only",166
+"Cell Biology (Any)","Keyword rules only",68
+"Autophagy and Protein Degradation","Keyword rules only",50
+"Protein Trafficking and ER Stress","Keyword rules only",18
+"Epigenetics and Chromatin","Keyword rules only",3
+"Small RNAs","Keyword rules only",0
+"RNA Processing and Editing","Keyword rules only",1
+"DNA Repair and Recombination","Keyword rules only",22
+"Hormones (Any)","Language model only",318
+"Signalling (Any)","Language model only",868
+"Auxin","Language model only",37
+"Gibberellin","Language model only",41
+"Brassinosteroid","Language model only",21
+"Abscisic Acid","Language model only",47
+"Jasmonate","Language model only",126
+"Salicylic Acid","Language model only",61
+"Ethylene","Language model only",28
+"Cytokinin","Language model only",5
+"Strigolactone","Language model only",5
+"Calcium Signalling","Language model only",39
+"Light Signalling and Circadian Clock","Language model only",64
+"Transport (Any)","Language model only",280
+"Metabolism (Any)","Language model only",311
+"Chloroplast and Photosynthesis","Language model only",371
+"Mitochondria and Respiration","Language model only",24
+"Sugar","Language model only",17
+"Cell Wall","Language model only",41
+"Amino Acids","Language model only",11
+"Lipids and Fatty Acids","Language model only",36
+"Flavonoids and Secondary Metabolites","Language model only",22
+"Nutrient Uptake (Any)","Language model only",46
+"Nitrogen","Language model only",37
+"Phosphate","Language model only",33
+"Micronutrients","Language model only",11
+"Cell Biology (Any)","Language model only",478
+"Autophagy and Protein Degradation","Language model only",24
+"Protein Trafficking and ER Stress","Language model only",66
+"Epigenetics and Chromatin","Language model only",82
+"Small RNAs","Language model only",74
+"RNA Processing and Editing","Language model only",61
+"DNA Repair and Recombination","Language model only",29

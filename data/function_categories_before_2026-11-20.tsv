@@ -1,0 +1,46 @@
+# Function categories for the labels and function steps. One per line, TAB-separated:
+#   category <TAB> pattern <TAB> description <TAB> GO terms (optional, used in the cards)
+# The pattern is a regular expression (Python syntax) looked for in every funRiceGenes
+# literature keyword, in lower case. '|' means 'or'; \b marks the edge of a word, so
+# \bga\b matches the keyword 'GA' but not 'galactose'. A gene is a known example of a
+# category when one of its keywords matches. Edit, add or delete lines, then run the
+# labels and function steps again. output/function_unmatched_keywords.csv lists the
+# keywords no category catches.
+category	pattern	description	go_terms
+drought	drought|water[- ](loss|deficit|stress|use)|dehydration|osmotic	drought and water stress	GO:0009414 response to water deprivation
+salt	\bsalt|salin|sodium|alkalin	salt and alkali stress	GO:0009651 response to salt stress
+cold	cold|chill|freez|low[- ]temperature	cold and chilling	GO:0009409 response to cold
+heat	\bheat|high[- ]temperature|thermotoleran	heat stress	GO:0009408 response to heat
+submergence	submergence|flood|anaerobic|anoxi|hypoxi	submergence and flooding	GO:0001666 response to hypoxia
+disease resistance	disease|pathogen|immun|defen[cs]e|blast|blight|magnaporthe|pyricularia|\bxoo\b|xanthomonas|rhizoctonia|\br protein|lesion|virus|viral|\brsv\b|smut|chitin	resistance to any pathogen	GO:0006952 defense response
+fungal disease	blast|magnaporthe|pyricularia|sheath blight|rhizoctonia|smut|fung	blast, sheath blight, false smut	GO:0050832 defense response to fungus
+bacterial disease	bacteri|\bxoo\b|xanthomonas|leaf streak	bacterial blight and leaf streak	GO:0042742 defense response to bacterium
+insect resistance	insect|planthopper|\bbph\b|leafhopper|stem borer|gall midge|herbivor	planthoppers and other insects	GO:0002213 defense response to insect
+heading date	heading|flowering|photoperiod|florigen|day[- ]length	flowering time	GO:0048573 photoperiodism, flowering
+plant height	height|dwarf|stature|internode	plant height and dwarfism	
+tillering	tiller|branching|axillary|bud outgrowth	tillers and shoot branching	GO:0010223 secondary shoot formation
+grain size	grain (size|weight|length|width|shape|thickness)|seed (size|weight|length|width)|1000-grain|thousand-grain|kernel	grain size and weight	GO:0080113 regulation of seed growth
+panicle and grain number	panicle|grain number|grains per|spikelet (number|per)|spikelets per|inflorescence	panicle architecture and grain number	GO:0010229 inflorescence development
+yield	yield|biomass|productivity	yield and biomass	
+grain quality	starch|amylo|chalk|quality|\beating|cooking|prolamin|glutelin|storage protein|aroma|fragran|grain protein|endosperm|grain[- ]?filling|seed filling	starch, endosperm and grain quality	GO:0019252 starch biosynthetic process
+fertility	pollen|anther|tapet|microspor|steril|fertil(e|ity)|stamen|exine|meio|crossover|synap	pollen, anther, meiosis and fertility	GO:0009555 pollen development
+germination and dormancy	germinat|dormanc|sprouting|vivipar|vigou?r|longevity	seed germination, dormancy and vigour	GO:0009845 seed germination; GO:0010162 seed dormancy process
+root	\broots?\b|rhizosphere	root development	GO:0048364 root development
+leaf shape	leaf (development|shape|roll|angle|morpholog|size|width|inclination|blade|length)|lamina|rolled|narrow	leaf development and shape	GO:0048366 leaf development
+senescence	senescen|stay[- ]green	leaf senescence	GO:0010150 leaf senescence
+chloroplast and photosynthesis	chloroplast|photosynth|chlorophyll|photosystem|plastid|albino|chlorina|virescen|thylakoid|stroma|\bchl\b	chloroplast development and photosynthesis	GO:0009658 chloroplast organization; GO:0015979 photosynthesis
+auxin	auxin|\biaa\b|indole-3-acetic	auxin	GO:0009733 response to auxin
+gibberellin	gibberell|\bgas?\b	gibberellin (GA)	GO:0009739 response to gibberellin
+brassinosteroid	brassino|\bbrs?\b	brassinosteroid (BR)	GO:0009741 response to brassinosteroid
+abscisic acid	abscisic|\baba\b	abscisic acid (ABA)	GO:0009737 response to abscisic acid
+jasmonate	jasmon|\bja\b|\bmeja\b	jasmonic acid (JA)	GO:0009753 response to jasmonic acid
+salicylic acid	salicyl|\bsa\b	salicylic acid (SA)	GO:0009751 response to salicylic acid
+ethylene	ethylene|\bacc\b	ethylene	GO:0009723 response to ethylene
+cytokinin	cytokinin|zeatin|\bck\b	cytokinin	GO:0009735 response to cytokinin
+nitrogen	nitrogen|nitrate|ammonium|\bnue\b|\bn (use|utili[sz]ation|uptake|assimilation)	nitrogen uptake and use	GO:0010167 response to nitrate
+phosphate	phosphate|phosphorus|\bpi\b	phosphate uptake and signalling	GO:0016036 cellular response to phosphate starvation
+micronutrients	\biron\b|\bfe\b|zinc|\bzn\b|copper|\bcu\b|manganese|\bmn\b|boron|potassium|magnesium|silicon	iron, zinc, potassium and other nutrients	GO:0030001 metal ion transport
+toxic metals	cadmium|\bcd\b|arsen|alumin|\bal\b|mercury	cadmium, arsenic, aluminium	GO:0010038 response to metal ion
+cell wall	cell wall|lignin|cellulose|xylan|secondary wall|pectin|cuticle|cutin|\bwax|suberin|casparian	cell wall, lignin, cuticle	GO:0071554 cell wall organization or biogenesis
+oxidative stress	reactive oxygen|\bros\b|oxidative|redox|h2o2|hydrogen peroxide|antioxidant	reactive oxygen species	GO:0006979 response to oxidative stress
+sugar	sugar|sucrose|glucose|fructose|trehalose|carbohydrate	sugar transport and metabolism	GO:0005975 carbohydrate metabolic process

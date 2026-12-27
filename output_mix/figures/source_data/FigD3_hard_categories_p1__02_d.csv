@@ -1,0 +1,177 @@
+"Category","Data","Pct"
+"Abiotic Stress (Any)","Expression",100
+"Abiotic Stress (Any)","Pfam domain",93.6924167257264
+"Abiotic Stress (Any)","GO terms",89.0857547838412
+"Abiotic Stress (Any)","KEGG pathway",31.9631467044649
+"Drought","Expression",100
+"Drought","Pfam domain",95.0207468879668
+"Drought","GO terms",91.0788381742739
+"Drought","KEGG pathway",31.5352697095436
+"Salt","Expression",100
+"Salt","Pfam domain",95.2380952380952
+"Salt","GO terms",89.5238095238095
+"Salt","KEGG pathway",33.5238095238095
+"Cold","Expression",100
+"Cold","Pfam domain",91.304347826087
+"Cold","GO terms",84.7826086956522
+"Cold","KEGG pathway",29.1304347826087
+"Heat","Expression",100
+"Heat","Pfam domain",91.9642857142857
+"Heat","GO terms",87.5
+"Heat","KEGG pathway",36.6071428571429
+"Submergence","Expression",100
+"Submergence","Pfam domain",95.8333333333333
+"Submergence","GO terms",87.5
+"Submergence","KEGG pathway",47.9166666666667
+"Oxidative Stress","Expression",100
+"Oxidative Stress","Pfam domain",93.8053097345133
+"Oxidative Stress","GO terms",91.5929203539823
+"Oxidative Stress","KEGG pathway",40.7079646017699
+"Toxic Metals","Expression",100
+"Toxic Metals","Pfam domain",93.4782608695652
+"Toxic Metals","GO terms",90
+"Toxic Metals","KEGG pathway",23.0434782608696
+"UV and High Light","Expression",100
+"UV and High Light","Pfam domain",92.5925925925926
+"UV and High Light","GO terms",92.5925925925926
+"UV and High Light","KEGG pathway",48.1481481481481
+"Biotic Stress (Any)","Expression",100
+"Biotic Stress (Any)","Pfam domain",94.1943127962085
+"Biotic Stress (Any)","GO terms",90.0473933649289
+"Biotic Stress (Any)","KEGG pathway",30.4502369668246
+"Disease Resistance","Expression",100
+"Disease Resistance","Pfam domain",93.974358974359
+"Disease Resistance","GO terms",89.4871794871795
+"Disease Resistance","KEGG pathway",29.4871794871795
+"Fungal Disease","Expression",100
+"Fungal Disease","Pfam domain",95.1351351351351
+"Fungal Disease","GO terms",90.8108108108108
+"Fungal Disease","KEGG pathway",28.6486486486486
+"Bacterial Disease","Expression",100
+"Bacterial Disease","Pfam domain",92.1985815602837
+"Bacterial Disease","GO terms",87.9432624113475
+"Bacterial Disease","KEGG pathway",34.7517730496454
+"Virus Disease","Expression",100
+"Virus Disease","Pfam domain",100
+"Virus Disease","GO terms",92.3076923076923
+"Virus Disease","KEGG pathway",30.7692307692308
+"Insect Resistance","Expression",100
+"Insect Resistance","Pfam domain",91.9540229885057
+"Insect Resistance","GO terms",89.6551724137931
+"Insect Resistance","KEGG pathway",45.9770114942529
+"Symbiosis and Beneficial Microbes","Expression",100
+"Symbiosis and Beneficial Microbes","Pfam domain",93.1818181818182
+"Symbiosis and Beneficial Microbes","GO terms",90.9090909090909
+"Symbiosis and Beneficial Microbes","KEGG pathway",27.2727272727273
+"Growth and Development (Any)","Expression",100
+"Growth and Development (Any)","Pfam domain",94.5149822244794
+"Growth and Development (Any)","GO terms",90.9090909090909
+"Growth and Development (Any)","KEGG pathway",30.5231081767395
+"Plant Height","Expression",100
+"Plant Height","Pfam domain",92.9637526652452
+"Plant Height","GO terms",92.7505330490405
+"Plant Height","KEGG pathway",33.6886993603412
+"Tillering","Expression",100
+"Tillering","Pfam domain",92.8571428571429
+"Tillering","GO terms",91.9047619047619
+"Tillering","KEGG pathway",28.5714285714286
+"Plant Architecture","Expression",100
+"Plant Architecture","Pfam domain",93.9024390243902
+"Plant Architecture","GO terms",90.2439024390244
+"Plant Architecture","KEGG pathway",23.1707317073171
+"Leaf Shape","Expression",100
+"Leaf Shape","Pfam domain",95
+"Leaf Shape","GO terms",89.5833333333333
+"Leaf Shape","KEGG pathway",31.25
+"Senescence","Expression",100
+"Senescence","Pfam domain",95.6521739130435
+"Senescence","GO terms",92.7536231884058
+"Senescence","KEGG pathway",44.9275362318841
+"Root","Expression",100
+"Root","Pfam domain",94.8648648648649
+"Root","GO terms",91.2162162162162
+"Root","KEGG pathway",33.1081081081081
+"Root Hair","Expression",100
+"Root Hair","Pfam domain",94.3181818181818
+"Root Hair","GO terms",88.6363636363636
+"Root Hair","KEGG pathway",29.5454545454545
+"Meristem","Expression",100
+"Meristem","Pfam domain",92.6724137931034
+"Meristem","GO terms",92.2413793103448
+"Meristem","KEGG pathway",25.4310344827586
+"Cell Division and Cell Cycle","Expression",100
+"Cell Division and Cell Cycle","Pfam domain",93.3609958506224
+"Cell Division and Cell Cycle","GO terms",88.3817427385892
+"Cell Division and Cell Cycle","KEGG pathway",27.3858921161826
+"Cell Elongation and Expansion","Expression",100
+"Cell Elongation and Expansion","Pfam domain",92.5925925925926
+"Cell Elongation and Expansion","GO terms",86.4197530864197
+"Cell Elongation and Expansion","KEGG pathway",27.9835390946502
+"Vascular Development","Expression",100
+"Vascular Development","Pfam domain",96.7320261437908
+"Vascular Development","GO terms",92.156862745098
+"Vascular Development","KEGG pathway",17.6470588235294
+"Stomata","Expression",100
+"Stomata","Pfam domain",92.6605504587156
+"Stomata","GO terms",89.9082568807339
+"Stomata","KEGG pathway",42.2018348623853
+"Epidermis, Cuticle and Wax","Expression",100
+"Epidermis, Cuticle and Wax","Pfam domain",93.4426229508197
+"Epidermis, Cuticle and Wax","GO terms",90.1639344262295
+"Epidermis, Cuticle and Wax","KEGG pathway",36.0655737704918
+"Programmed Cell Death","Expression",100
+"Programmed Cell Death","Pfam domain",95.1219512195122
+"Programmed Cell Death","GO terms",92.0731707317073
+"Programmed Cell Death","KEGG pathway",32.9268292682927
+"Reproduction (Any)","Expression",100
+"Reproduction (Any)","Pfam domain",93.6283185840708
+"Reproduction (Any)","GO terms",89.2920353982301
+"Reproduction (Any)","KEGG pathway",29.646017699115
+"Heading Date","Expression",100
+"Heading Date","Pfam domain",94.0639269406393
+"Heading Date","GO terms",90.4109589041096
+"Heading Date","KEGG pathway",23.7442922374429
+"Flower and Spikelet Development","Expression",100
+"Flower and Spikelet Development","Pfam domain",95.1456310679612
+"Flower and Spikelet Development","GO terms",91.747572815534
+"Flower and Spikelet Development","KEGG pathway",20.3883495145631
+"Fertility","Expression",100
+"Fertility","Pfam domain",92.4078091106291
+"Fertility","GO terms",86.767895878525
+"Fertility","KEGG pathway",28.8503253796095
+"Female Organs and Fertilization","Expression",100
+"Female Organs and Fertilization","Pfam domain",88.5714285714286
+"Female Organs and Fertilization","GO terms",88.5714285714286
+"Female Organs and Fertilization","KEGG pathway",22.8571428571429
+"Seed Setting","Expression",100
+"Seed Setting","Pfam domain",99.21875
+"Seed Setting","GO terms",93.75
+"Seed Setting","KEGG pathway",32.8125
+"Seed, Grain and Yield (Any)","Expression",100
+"Seed, Grain and Yield (Any)","Pfam domain",94.6082561078349
+"Seed, Grain and Yield (Any)","GO terms",89.3007582139848
+"Seed, Grain and Yield (Any)","KEGG pathway",30.4128053917439
+"Yield","Expression",100
+"Yield","Pfam domain",94.5882352941177
+"Yield","GO terms",90.1176470588235
+"Yield","KEGG pathway",27.0588235294118
+"Panicle and Grain Number","Expression",100
+"Panicle and Grain Number","Pfam domain",92.6760563380282
+"Panicle and Grain Number","GO terms",89.0140845070423
+"Panicle and Grain Number","KEGG pathway",25.9154929577465
+"Grain Size","Expression",100
+"Grain Size","Pfam domain",93.7743190661479
+"Grain Size","GO terms",87.5486381322957
+"Grain Size","KEGG pathway",23.7354085603113
+"Grain Quality","Expression",100
+"Grain Quality","Pfam domain",95.6521739130435
+"Grain Quality","GO terms",91.304347826087
+"Grain Quality","KEGG pathway",40.0621118012422
+"Embryo and Seed Development","Expression",100
+"Embryo and Seed Development","Pfam domain",94.017094017094
+"Embryo and Seed Development","GO terms",91.4529914529915
+"Embryo and Seed Development","KEGG pathway",31.6239316239316
+"Germination and Dormancy","Expression",100
+"Germination and Dormancy","Pfam domain",95.4314720812183
+"Germination and Dormancy","GO terms",87.8172588832487
+"Germination and Dormancy","KEGG pathway",37.5634517766497

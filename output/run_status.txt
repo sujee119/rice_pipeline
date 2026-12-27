@@ -1,0 +1,22 @@
+rice_pipeline 2026-11-13f   status at 2026-12-01 02:30:49   (process 129079)
+command: python rice_pipeline.py all --from train --llm-model qwen2.5:14b
+started 11:17, running for 15 h 13 min
+
+step            state             time  progress
+train           done        1 h 42 min  
+llm-labels      done               5 s  
+labels          done               3 s  
+motifs          done               0 s  
+proteins        done               0 s  
+blast           done              25 s  
+protein-embed   done               0 s  
+ppi             done             2 min  
+coexp           done            10 min  
+function        done        3 h 46 min  
+cards           done        9 h 19 min  
+report          done             2 min  
+export          done             9 min  
+
+finished after 15 h 13 min
+last message: [export] full lists of every analysis -> output/full/ (17 files; README.csv lists every output file with its size and what it holds)
+computer: 1.0 CPU cores busy; this run uses 2.8 GB of memory, 29.3 GB free of 33.7 GB, swap in use 0.0 GB

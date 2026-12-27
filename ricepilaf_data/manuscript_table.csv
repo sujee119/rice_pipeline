@@ -1,0 +1,20 @@
+window,category,n_loci,MSU_ID,Symbol,p,rank,our_label,rp_description,rp_pfam,rp_qtaro,rp_pubmed_n
+Sub1,submergence,70,LOC_Os09g11460,Sub1C,0.294,1,yes,Ethylene-responsive transcription factor ERF073,AP2 domain,,10
+Sub1,submergence,70,LOC_Os09g11480,Sub1B,0.214,2,yes,Ethylene-responsive transcription factor 1,AP2 domain,,7
+Sub1,submergence,70,LOC_Os09g11190,,0.021,3,no,,,,0
+Xa21,disease resistance,108,LOC_Os11g35210,,0.897,1,no,Putative disease resistance protein RGA4,NB-ARC domain Rx N-terminal domain,,0
+Xa21,disease resistance,108,LOC_Os11g34920,,0.785,2,no,Disease resistance protein RGA5,NB-ARC domain Rx N-terminal domain,,0
+Xa21,disease resistance,108,LOC_Os11g35580,,0.785,2,no,Disease resistance protein RPM1,NB-ARC domain,,0
+Xa21,disease resistance,108,LOC_Os11g36180,,0.496,6,no,Receptor kinase-like protein Xa21,Protein kinase domain Wall-associated receptor kinase galacturonan-binding,,121
+Xa21,disease resistance,108,LOC_Os11g35500,xa21,0.458,16,yes,Receptor kinase-like protein Xa21,Protein kinase domain Leucine rich repeat N-terminal domain Leucine rich repeat,Resistance or Tolerance Bacterial blight resistance 10.1126/science.270.5243.1804,123
+TMS5,fertility,127,LOC_Os02g12300,OsPLL3,0.765,1,yes,Pectate lyase,"Pectate lyase Pectate lyase, N terminus",,1
+TMS5,fertility,127,LOC_Os02g12710,,0.568,2,no,,Interferon-related developmental regulator (IFRD),,0
+TMS5,fertility,127,LOC_Os02g12660,,0.333,3,no,U-box domain-containing protein 35,Protein kinase domain Universal stress protein family,,0
+TMS5,fertility,127,LOC_Os02g12350,HDA703,0.17,14,no,Histone deacetylase 3,Histone deacetylase domain,Morphological trait Panicle flower 10.1016/j.bbrc.2009.07.162 Seed 10.1016/j.bbrc.2009.07.162 Physiological trait Sterility 10.1016/j.bbrc.2009.07.162,3
+TMS5,fertility,127,LOC_Os02g12290,TMS5,0.086,34,yes,tRNase Z TRZ1,Beta-lactamase superfamily domain,Physiological trait Sterility 10.1038/srep06567,21
+qDTY12.1,drought,177,LOC_Os12g29400,OsABA45,0.684,1,yes,GEM-like protein 5,GRAM domain,,33
+qDTY12.1,drought,177,LOC_Os12g29330,,0.492,2,no,NAC domain-containing protein 83,No apical meristem (NAM) protein,,2
+qDTY12.1,drought,177,LOC_Os12g29220,Xa25,0.27,3,yes,Bidirectional sugar transporter SWEET13,Sugar efflux transporter for intercellular exchange,,13
+PHS_chr1,germination and dormancy,29,LOC_Os01g03750,MHZ4,0.08,1,no,"Protein MAO HUZI 4, chloroplastic",ABA DEFICIENT 4-like,,2
+PHS_chr1,germination and dormancy,29,LOC_Os01g03989,,0.056,2,no,,,,0
+PHS_chr1,germination and dormancy,29,LOC_Os01g03710,,0.051,3,no,Mannose-6-phosphate isomerase 1,Phosphomannose isomerase type I C-terminal,,0

@@ -1,0 +1,27 @@
+﻿Control,Row,MSU_ID,Symbol,Category,Category_path,Label_source,Omics_probability,Omics_lift,Omics_verdict,Sequence_probability,Sequence_lift,Sequence_verdict,Combined
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,abiotic stress (any),abiotic stress,keyword patterns only,0.3873,1.0,no verdict,0.3808,0.98,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,abscisic acid,hormones → abscisic acid,both,0.0788,1.0,no verdict,0.0522,0.66,conflict,conflict (sequence only)
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,biotic stress (any),biotic stress,keyword patterns only,0.2253,1.0,no verdict,0.3717,1.65,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,disease resistance,biotic stress → disease resistance,both,0.1831,1.0,no verdict,0.3065,1.68,weak,weak
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,drought,abiotic stress → drought,both,0.1098,1.0,no verdict,0.0765,0.7,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,fungal disease,biotic stress → disease resistance → fungal disease,keyword patterns only,0.0804,0.95,no verdict,0.1037,1.23,weak,weak
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,germination and dormancy,"seed, grain and yield → germination and dormancy",keyword patterns only,0.0483,1.08,no verdict,0.0833,1.86,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,gibberellin,hormones → gibberellin,keyword patterns only,0.0588,1.27,no verdict,0.0775,1.67,weak,weak
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,grain quality,"seed, grain and yield → grain quality",keyword patterns only,0.0656,0.9,no verdict,0.1,1.37,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,growth and development (any),growth and development,both,0.5439,1.04,no verdict,0.4625,0.88,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,hormones (any),hormones,keyword patterns only,0.383,1.14,no verdict,0.434,1.29,weak,weak
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,metabolism (any),metabolism,keyword patterns only,0.3122,1.06,no verdict,0.3368,1.14,weak,weak
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,nitrogen,nutrient uptake → nitrogen,keyword patterns only,0.025,0.75,no verdict,0.0156,0.47,conflict,conflict (sequence only)
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,nutrient uptake (any),nutrient uptake,keyword patterns only,0.0966,0.89,no verdict,0.0793,0.73,conflict,conflict (sequence only)
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,oxidative stress,abiotic stress → oxidative stress,both,0.1031,1.0,no verdict,0.1489,1.45,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,panicle and grain number,"seed, grain and yield → panicle and grain number",keyword patterns only,0.081,1.0,no verdict,0.1379,1.71,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,plant architecture,growth and development → plant architecture,keyword patterns only,0.0505,1.36,no verdict,0.0238,0.64,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,plant height,growth and development → plant height,keyword patterns only,0.1076,1.01,no verdict,0.1564,1.47,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,reproduction (any),reproduction,language model only,0.4677,1.72,no verdict,0.3716,1.37,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,"seed, grain and yield (any)","seed, grain and yield",keyword patterns only,0.2867,0.98,no verdict,0.4252,1.46,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,signalling (any),signalling,language model only,0.2657,1.01,no verdict,0.3784,1.43,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,stomata,growth and development → stomata,keyword patterns only,0.0244,0.99,no verdict,0.0472,1.9,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,strigolactone,hormones → strigolactone,keyword patterns only,0.0183,3.09,no verdict,0.0077,1.3,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,tillering,growth and development → tillering,keyword patterns only,0.044,0.92,no verdict,0.1,2.09,no verdict,no verdict
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,transport (any),transport,language model only,0.1262,1.04,no verdict,0.1053,0.87,conflict,conflict (sequence only)
+"OsSPL14, IPA1, WFP",known function,LOC_Os08g39890,OsSPL14,yield,"seed, grain and yield → yield",both,0.097,1.0,no verdict,0.1097,1.13,no verdict,no verdict

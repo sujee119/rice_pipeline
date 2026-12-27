@@ -1,0 +1,29 @@
+Batch	Group	Kind	Condition	Compared_with	Rules_reading
+Leaf | 21 days after transplanting | 50 bp | single	Leaf_T2-PiZt-11-S	genotype+treatment	pizt-11	Leaf_T2-PiZt-11-R	control: susceptible reaction
+Leaf | 21 days after transplanting | 50 bp | single	Leaf_T4-PiZt-11-S	genotype+treatment	pizt-11	Leaf_T4-PiZt-11-R	control: susceptible reaction
+Leaf | 45 days old plant | 50 bp | single	Leaf_Osbhlh148-WW	genotype	control	Leaf_Osbhlh148-DR	control: control
+Leaf | 45 days old plant | 50 bp | single	Leaf_Oshsfa2e-WW	genotype	control	Leaf_Oshsfa2e-DR	control: control
+Leaf | 45 days old plant | 50 bp | single	Leaf_WT-DR_SRP052306	control	control		treatment: drought
+Leaf | 45 days old plant | 50 bp | single	Leaf_WT-DR_SRP052309	control	control		treatment: drought
+Leaf | 45 days old plant | 50 bp | single	Leaf_WT-DR_SRP052310	control	control		treatment: drought
+Root | 14 days seedling | 202 bp | pair	Root_1h+Pi	treatment	phosphate resupply	Root_1h-Pi	control: control
+Root | 14 days seedling | 202 bp | pair	Root_24h+Pi	treatment	phosphate resupply	Root_24h-Pi	control: control
+Root | 14 days seedling | 202 bp | pair	Root_6h+Pi	treatment	phosphate resupply	Root_6h-Pi	control: control
+Root | 17 days seedling | 202 bp | pair	Root_3d+Pi	treatment	phosphate resupply	Root_3d-Pi	control: control
+Root | 21 days seedling | 202 bp | pair	Root_7d+Pi	treatment	phosphate resupply	Root_7d-Pi	control: control
+Root | 24 days seedling | 96 bp | single	Root_21d3d+Pi	treatment	phosphate resupply	Root_21d-Pi&3d+Pi | Root_21d3d-Pi	control: control
+Root | 35 days seedling | 121 bp | single	Root_DCL3a_+Pi	genotype+treatment	phosphate resupply	Root_DCL3a_-Pi | Root_WT_-Pi | Root_WT_+Pi	control: control
+Root | 35 days seedling | 121 bp | single	Root_WT_+Pi	treatment	phosphate resupply	Root_WT_-Pi | Root_DCL3a_-Pi | Root_DCL3a_+Pi	control: control
+Root | 35 days seedling | 202 bp | pair	Root_21d+1h+Pi	treatment	phosphate resupply	Root_21d+1h-Pi	control: control
+Root | 35 days seedling | 202 bp | pair	Root_21d+24h+Pi	treatment	phosphate resupply	Root_21d+24h-Pi	control: control
+Root | 35 days seedling | 202 bp | pair	Root_21d+6h+Pi	treatment	phosphate resupply	Root_21d+6h-Pi	control: control
+Root | 35 days seedling | 202 bp | pair	Root_21dd+Pi	treatment	phosphate resupply	Root_21dd-Pi	control: control
+Shoot | 14 days seedling | 202 bp | pair	Shoot_1h+Pi	treatment	phosphate resupply	Shoot_1h-Pi	control: control
+Shoot | 14 days seedling | 202 bp | pair	Shoot_24h+Pi	treatment	phosphate resupply	Shoot_24h-Pi	control: control
+Shoot | 14 days seedling | 202 bp | pair	Shoot_6h+Pi	treatment	phosphate resupply	Shoot_6h-Pi	control: control
+Shoot | 17 days seedling | 202 bp | pair	Shoot_3d+Pi	treatment	phosphate resupply	Shoot_3d-Pi	control: control
+Shoot | 21 days seedling | 202 bp | pair	Shoot_7d+Pi	treatment	phosphate resupply	Shoot_7d-Pi	control: control
+Shoot | 35 days seedling | 202 bp | pair	Shoot_21d+1h+Pi	treatment	phosphate resupply	Shoot_21d+1h-Pi	control: control
+Shoot | 35 days seedling | 202 bp | pair	Shoot_21d+24h+Pi	treatment	phosphate resupply	Shoot_21d+24h-Pi	control: control
+Shoot | 35 days seedling | 202 bp | pair	Shoot_21d+6h+Pi	treatment	phosphate resupply	Shoot_21d+6h-Pi	control: control
+Shoot | 35 days seedling | 202 bp | pair	Shoot_21dd+Pi	treatment	phosphate resupply	Shoot_21dd-Pi	control: control

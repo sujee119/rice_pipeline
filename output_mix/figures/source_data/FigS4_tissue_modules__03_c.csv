@@ -1,0 +1,25 @@
+"Tissue","What","n"
+"Anther","Modules",27
+"Anther","With enriched known function",10
+"Anther","With candidate regulator",7
+"Anther","Specific to the tissue",23
+"Leaf","Modules",15
+"Leaf","With enriched known function",13
+"Leaf","With candidate regulator",10
+"Leaf","Specific to the tissue",4
+"Panicle","Modules",31
+"Panicle","With enriched known function",11
+"Panicle","With candidate regulator",7
+"Panicle","Specific to the tissue",27
+"Root","Modules",17
+"Root","With enriched known function",12
+"Root","With candidate regulator",8
+"Root","Specific to the tissue",8
+"Seed","Modules",26
+"Seed","With enriched known function",11
+"Seed","With candidate regulator",5
+"Seed","Specific to the tissue",25
+"Shoot","Modules",18
+"Shoot","With enriched known function",16
+"Shoot","With candidate regulator",13
+"Shoot","Specific to the tissue",7

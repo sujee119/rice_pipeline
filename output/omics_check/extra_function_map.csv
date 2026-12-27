@@ -1,0 +1,670 @@
+﻿Literature_category,Literature_path,Suggested_category,Suggested_path,Genes_one_or_both_witnesses,Genes_both_witnesses,Examples
+signalling (any),signalling,metabolism (any),metabolism,65,0,OsSK4; DNL-4; OsCel9A; OsNTL3; OsIAA4
+root,growth and development → root,metabolism (any),metabolism,51,0,MHZ4; OsMTP9; OsYUCCA1; OsPht1; QHB
+transport (any),transport,metabolism (any),metabolism,44,0,OsMTP9; OsNTL3; OsPht1; OsABCG3; OsAUX1
+salt,abiotic stress → salt,metabolism (any),metabolism,39,0,OsSOAR1; OsHsfA7; OsDfr; QHB; OsAUX1
+drought,abiotic stress → drought,metabolism (any),metabolism,35,0,OsTATC; OsHsfA7; OsAUX1; ENAC1; OsEREBP2
+oxidative stress,abiotic stress → oxidative stress,metabolism (any),metabolism,29,0,QHB; OsAUX1; ENAC1; OsMYB48-1; OsPP18
+heading date,reproduction → heading date,hormones (any),hormones,28,0,OsTKPR2; OsLFL1; HBF2; OsWOX13; OsWRKY21
+plant height,growth and development → plant height,hormones (any),hormones,27,0,OsWRKY21; OsAOS3; OsSCL6-IIa; Ghd2; OsNLP1
+abscisic acid,hormones → abscisic acid,metabolism (any),metabolism,27,0,MHZ4; OsDfr; ENAC1; OsMYB48-1; OsDHSRP1
+panicle and grain number,"seed, grain and yield → panicle and grain number",metabolism (any),metabolism,27,0,DNL-4; OSH6; DWT1; QHB; OsVTE1
+fungal disease,biotic stress → disease resistance → fungal disease,metabolism (any),metabolism,25,0,OsNAC6; OsPRMT5; OsLOX5; OsPAL1; PAL
+plant height,growth and development → plant height,metabolism (any),metabolism,25,0,DNL-4; OsIAA4; OsYUCCA1; OsTARL2; QHB
+signalling (any),signalling,hormones (any),hormones,24,0,RDD1; OsPP2C08; OsHsfA4a; HBF2; OsSR45
+yield,"seed, grain and yield → yield",metabolism (any),metabolism,24,0,MHZ4; OsDfr; OsNADH-GOGAT1; OsAAP5; OsNAC6
+yield,"seed, grain and yield → yield",hormones (any),hormones,24,0,RDD1; OsGrx_C7; Ghd2; OsNLP1; OsRab6a
+fertility,reproduction → fertility,metabolism (any),metabolism,23,0,OsTKPR2; OsGT1; OS-CAD; OsRopGEF6; OsGCD1
+reproduction (any),reproduction,metabolism (any),metabolism,23,0,OsAIP1; OSH6; OsYUCCA1; DWT1; OsNADH-GOGAT1
+auxin,hormones → auxin,metabolism (any),metabolism,22,0,OsCel9A; OsIAA4; OsYUCCA1; OsRopGEF6; OsTARL2
+growth and development (any),growth and development,metabolism (any),metabolism,21,0,OsTKPR2; OsNADH-GOGAT1; OsGCD1; OsABCG3; OsMPS
+flower and spikelet development,reproduction → flower and spikelet development,hormones (any),hormones,19,0,OsTKPR2; OsRA2; OsETT2; ARF6; OsPRR1
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,hormones (any),hormones,19,0,RDD1; Os1BGlu4; OsSPL3; OsSCL6-IIa; OsGGPPS2
+growth and development (any),growth and development,hormones (any),hormones,18,0,OsTKPR2; NRR; OsWOX13; OsABCG3; OsBAG5
+toxic metals,abiotic stress → toxic metals,metabolism (any),metabolism,18,0,OsMTP9; OsGT1; OsYSL2; OsSEC24; OsHAK8
+root,growth and development → root,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,17,0,MHZ4; OsNAC6; OsVTE1; OsFAD2; ALDH2a
+panicle and grain number,"seed, grain and yield → panicle and grain number",hormones (any),hormones,17,0,OsRA2; Ghd2; OsMADS22; OsOXO4; OsLG1
+cold,abiotic stress → cold,metabolism (any),metabolism,17,0,ENAC1; OsMYB38; OsFAD2; OsRING-1; OsLPXC
+drought,abiotic stress → drought,hormones (any),hormones,17,0,OsWOX13; Asr3; Ghd2; OsDRZ1; OsAPX7
+reproduction (any),reproduction,hormones (any),hormones,17,0,RDD1; OsPAO1; OsBAG5; Glup3; SHAT1
+abiotic stress (any),abiotic stress,metabolism (any),metabolism,16,0,MHZ4; OsIAA4; OsGLYR2; OsLCB2a1; OsNRT2.1
+disease resistance,biotic stress → disease resistance,metabolism (any),metabolism,16,0,OsSK4; OsNTL3; OsIAA4; OsLCB2a1; EL5
+oxidative stress,abiotic stress → oxidative stress,hormones (any),hormones,16,0,OsJAZ10; OsMTI-1b; OsDRZ1; OsSAP6; OsAPX7
+cell biology (any),cell biology,hormones (any),hormones,15,0,OsWRKY102; OsETT2; Os1BGlu4; OsCOL10; OsNIN-like2
+fertility,reproduction → fertility,hormones (any),hormones,15,0,OsTKPR2; OsABCG3; LEPTO1; OsOSD1; OsMADS22
+jasmonate,hormones → jasmonate,metabolism (any),metabolism,15,0,OsSK4; OsNAC6; OsLOX5; OsPAL1; OsRING-1
+root,growth and development → root,transport (any),transport,15,0,OsMATE1; OsTPC1; OsCKT1; OsMTP8.1; OPT
+root,growth and development → root,hormones (any),hormones,15,0,OsWRKY102; OsGrx_C7; OsPAO1; OsWRKY21; OsAOS4
+transport (any),transport,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,15,0,OsMST7; OsABCG3; Rcn1; MIT; OHK4
+salt,abiotic stress → salt,hormones (any),hormones,15,0,OsGrx_C7; OsOFP3; OsCCT11; OsSAP6; OsZFP350
+micronutrients,nutrient uptake → micronutrients,metabolism (any),metabolism,14,0,OsNRT2.1; OsYSL2; OsSEC24; OsHAK8; OsYSL6
+signalling (any),signalling,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,14,0,OsSK4; DNL-4; OsMST7; OsRopGEF6; ARF8
+phosphate,nutrient uptake → phosphate,metabolism (any),metabolism,14,0,OsSQD2; OsPht1; OsAUX1; OsPIE1; OsSPX-MFS2
+yield,"seed, grain and yield → yield",chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,14,0,MHZ4; OsNADH-GOGAT1; OsNAC6; OsFAD2; Rcn1
+abiotic stress (any),abiotic stress,hormones (any),hormones,13,0,OsPP2C08; OsSR45; OsMADS22; OsRab6a; GASR2
+salt,abiotic stress → salt,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,13,0,OsNAC6; OsVTE1; OsCLP3; OsVPE3; OsNBL3
+leaf shape,growth and development → leaf shape,metabolism (any),metabolism,13,0,DNL-4; OSH6; OsVTE1; OsPIN1; cZOGT3
+vascular development,growth and development → vascular development,metabolism (any),metabolism,13,0,AL1; OsCER1; OsGL1-6; OsYSL16; OsZIP3
+reproduction (any),reproduction,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,13,0,OsMST7; OsNADH-GOGAT1; OsNAC6; OsVTE1; OsFAD2
+signalling (any),signalling,disease resistance,biotic stress → disease resistance,13,0,OsGLN2; OsDHSRP1; NBS-Str1; HDA710; OsPAL2
+grain quality,"seed, grain and yield → grain quality",hormones (any),hormones,13,0,RDD1; rFKBP75; Ghd2; REB; OsEFH1
+cold,abiotic stress → cold,hormones (any),hormones,13,0,OsPUB3; Asr3; OsPP2C27; CRP; OsTPP2
+cell biology (any),cell biology,metabolism (any),metabolism,13,0,OsCER1; OsHOX24; OsMTA3; OsORC5; OsZIP3
+fungal disease,biotic stress → disease resistance → fungal disease,hormones (any),hormones,13,0,APIP4; OsWRKY22; Gns6; OsOXO4; XB15
+tillering,growth and development → tillering,metabolism (any),metabolism,13,0,OsIAA4; DWT1; OsTARL2; QHB; OsAUX1
+transport (any),transport,hormones (any),hormones,12,0,OsWRKY10; RDD1; OsWRKY22; OsABCG3; OsSPL3
+grain quality,"seed, grain and yield → grain quality",metabolism (any),metabolism,12,0,OsNADH-GOGAT1; OsGCD1; OsAAP5; OsCER1; OsYSL2
+disease resistance,biotic stress → disease resistance,hormones (any),hormones,12,0,LEPTO1; OsBAG5; OsJAZ10; OsEFH1; OsZFP350
+signalling (any),signalling,transport (any),transport,12,0,OsHAD1; ERS2; OsPLDalpha4; OsPTR9; OsPIP2
+grain size,"seed, grain and yield → grain size",metabolism (any),metabolism,11,0,DNL-4; OsRAV11; QHB; SNG1; OsCER1
+transport (any),transport,nutrient uptake (any),nutrient uptake,11,0,OsAAP6; OsHAK2; PEPC-1; OsMST4; OsABCC7
+"seed, grain and yield (any)","seed, grain and yield",hormones (any),hormones,11,0,OsIAA2; OsPAO1; OsOFP3; RHS1; Glup3
+hormones (any),hormones,metabolism (any),metabolism,11,0,QHB; OsPAL2; OscZOG1; OsHAPL1; OsRR7
+flower and spikelet development,reproduction → flower and spikelet development,metabolism (any),metabolism,11,0,OsTKPR2; OS-CAD; OsRAV11; OsAUX1; OsYSL16
+drought,abiotic stress → drought,disease resistance,biotic stress → disease resistance,10,0,OsC3H10; OsDHSRP1; NBS-Str1; HDA710; OsSWEET15
+meristem,growth and development → meristem,hormones (any),hormones,10,0,OsRA2; OsETT2; LEPTO1; OsMADS22; OsLG1
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,transport (any),transport,10,0,OsPGLCT; OsCKT1; OsZNL; OsMTP8.1; OsYSL13
+tillering,growth and development → tillering,hormones (any),hormones,10,0,OsRA2; OsSCL6-IIa; OsSCL6-IIc; OsIAA17q5; DWL2
+germination and dormancy,"seed, grain and yield → germination and dormancy",metabolism (any),metabolism,10,0,OsHOX24; ARAG1; OsATL14; OsTZF1; AID1
+transport (any),transport,micronutrients,nutrient uptake → micronutrients,10,0,OsNRT2.4; OsNRT2.2; OsNIP1; OsPHO1; Z3
+mitochondria and respiration,metabolism → mitochondria and respiration,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,9,0,ALDH2a; MIT; OsNIN1; COX11; OsCAS
+yield,"seed, grain and yield → yield",transport (any),transport,9,0,OsSUT4; OsMRP5; OsFWL6; OsPIP1; OsPPKL2
+abscisic acid,hormones → abscisic acid,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,9,0,MHZ4; OsMST7; OsVTE1; Rcn1; OHK4
+plant height,growth and development → plant height,transport (any),transport,9,0,OsTPC1; OsBON1; OsSUT4; OsPIN1a; OsMADS15
+panicle and grain number,"seed, grain and yield → panicle and grain number",chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,9,0,DNL-4; OsVTE1; ALDH2a; Rcn1; OsARF12
+micronutrients,nutrient uptake → micronutrients,transport (any),transport,9,0,BOR2; OsKAT3; OsMTP8.1; OPT; OsYSL13
+grain size,"seed, grain and yield → grain size",hormones (any),hormones,9,0,RDD1; OsPUB3; Os4BGlu14; DEP3; OsFD2
+ethylene,hormones → ethylene,metabolism (any),metabolism,9,0,MHZ4; OsAAP5; OsMYB48-1; OsPIN1; OsRING-1
+drought,abiotic stress → drought,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,9,0,OsTATC; OsNAC6; OsVTE1; Rcn1; OsABA1
+fertility,reproduction → fertility,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,9,0,OsGT1; OsRopGEF6; OsABCG3; MIT; COX11
+cell elongation and expansion,growth and development → cell elongation and expansion,metabolism (any),metabolism,9,0,OsAIP1; OsAUX1; SNG1; Lsi6; sped1-D
+senescence,growth and development → senescence,metabolism (any),metabolism,9,0,OsPAO; cZOGT3; OsTZF1; OsMYB102; OsSAP1
+root hair,growth and development → root → root hair,metabolism (any),metabolism,9,0,OsCel9A; OsAUX1; OsPIE1; OsPIN1; OsACS
+toxic metals,abiotic stress → toxic metals,transport (any),transport,9,0,OsNramp6; OsMATE2; OsProT1; OsABCB24; OsCLT1
+plant height,growth and development → plant height,disease resistance,biotic stress → disease resistance,8,0,OsRacD; OsPPR676; YSA; OsGA20ox1; OsSLA1
+oxidative stress,abiotic stress → oxidative stress,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,8,0,OsVTE1; OsVPE3; OsPAO; OsNBL3; OsLPXC
+heading date,reproduction → heading date,metabolism (any),metabolism,8,0,OsTKPR2; HBF2; OsNCED1; mtRPL27a; OsHAPL1
+meristem,growth and development → meristem,metabolism (any),metabolism,8,0,EL5; OsCER1; OSH1; OscZOG1; OsZIP3
+fertility,reproduction → fertility,disease resistance,biotic stress → disease resistance,8,0,Osg1; OsSWEET15; OsRacD; OsPPR676; YSA
+cell elongation and expansion,growth and development → cell elongation and expansion,hormones (any),hormones,8,0,OsSPL3; LEPTO1; OsMADS22; DWL2; YPD1
+bacterial disease,biotic stress → disease resistance → bacterial disease,hormones (any),hormones,8,0,NRR; OsWRKY10; Pir7a; OsAOS3; JMJ704
+plant height,growth and development → plant height,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,8,0,DNL-4; OsVTE1; Rcn1; MIT; PTOX1
+micronutrients,nutrient uptake → micronutrients,hormones (any),hormones,8,0,OsRab6a; OsZFP350; OsbZIP48; OsNAS3; OsCTZFP8
+auxin,hormones → auxin,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,8,0,OsRopGEF6; ARF8; Rcn1; OHK4; OsCAS
+salicylic acid,hormones → salicylic acid,metabolism (any),metabolism,8,0,OsSK4; OsPRMT5; OsVTE1; OsPAL1; OsAGD2
+toxic metals,abiotic stress → toxic metals,hormones (any),hormones,8,0,OsGrx_C7; OsHsfA4a; OsWRKY22; OsMTI-1b; OsbZIP48
+root,growth and development → root,disease resistance,biotic stress → disease resistance,8,0,OsDHSRP1; NBS-Str1; LP2; SHPR; CAL2
+growth and development (any),growth and development,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,8,0,OsNADH-GOGAT1; OsABCG3; OsdNK2; OsD-LDH; OsD-LDH2
+abscisic acid,hormones → abscisic acid,disease resistance,biotic stress → disease resistance,7,0,OsC3H10; OsGLN2; OsDHSRP1; HDA710; OsSWEET15
+senescence,growth and development → senescence,hormones (any),hormones,7,0,Ghd2; NOL; YPD1; TDC1; OsAPX4
+bacterial disease,biotic stress → disease resistance → bacterial disease,metabolism (any),metabolism,7,0,OsPAL1; PAL; OsWRKY67; OsGA20ox3; OsWRKY30
+salt,abiotic stress → salt,nutrient uptake (any),nutrient uptake,7,0,OsHAK2; OsPKG; OsbHLH148; OsROC1; OsNIN-like4
+salt,abiotic stress → salt,disease resistance,biotic stress → disease resistance,7,0,OsC3H10; OsDHSRP1; NBS-Str1; HDA710; OsSWEET15
+programmed cell death,growth and development → programmed cell death,hormones (any),hormones,7,0,OsNAC4; LEPTO1; XB15; OsNIN-like2; Glup3
+panicle and grain number,"seed, grain and yield → panicle and grain number",transport (any),transport,7,0,OPT; OsFWL6; OsPIN1a; OsMADS15; OsPIN5b
+gibberellin,hormones → gibberellin,metabolism (any),metabolism,7,0,DWT1; OsMPS; OHK4; OSH1; OsTAGG1
+flower and spikelet development,reproduction → flower and spikelet development,disease resistance,biotic stress → disease resistance,7,0,OsGLN2; OsJAZ6; ZFP15; SPH; KS2
+leaf shape,growth and development → leaf shape,hormones (any),hormones,7,0,OsAOS3; OsAOS4; CYP96B5; OsLG1; MKRN
+oxidative stress,abiotic stress → oxidative stress,transport (any),transport,7,0,OsTPC1; OsCLC1; OsZNL; OsPAR1; OsProT
+salt,abiotic stress → salt,transport (any),transport,7,0,OVP3; OsProT; OsNHX2; ORF11; OsNHX4
+cell division and cell cycle,growth and development → cell division and cell cycle,metabolism (any),metabolism,7,0,OsGT1; OsAUX1; OsCER1; OsIAA11; OSH1
+nitrogen,nutrient uptake → nitrogen,metabolism (any),metabolism,7,0,OsNADH-GOGAT1; OsNRT2.1; OsNRT2.2; EL5; OsATL14
+cell wall,metabolism → cell wall,hormones (any),hormones,7,0,OsWRKY102; SPH; OsTF1L; OsGLP1; RGP1
+cell biology (any),cell biology,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,7,0,Rcn1; COX11; OsACOS12; DAD-1; OsFH3
+reproduction (any),reproduction,transport (any),transport,7,0,OsCKT1; OsFWL6; OsPIN1a; OHK3; OsSUT3
+cell division and cell cycle,growth and development → cell division and cell cycle,hormones (any),hormones,7,0,OsSPL3; LEPTO1; OsSPL; MOC1; OsFD2
+seed setting,reproduction → seed setting,hormones (any),hormones,7,0,OsRA2; rFKBP75; SPH; OsREM20; Ghd7.1
+root hair,growth and development → root → root hair,disease resistance,biotic stress → disease resistance,6,0,OS-ACS5; OsGER4; OsSQD1; OsHrd1; OsDSR-1
+toxic metals,abiotic stress → toxic metals,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,6,0,OsGT1; OsABCB24; MIT; OsOASTL-A1; OsPIP2
+stomata,growth and development → stomata,metabolism (any),metabolism,6,0,OsMDHAR4; Amy1C; OsEPF2; OsMsr9; SSIIC
+"seed, grain and yield (any)","seed, grain and yield",metabolism (any),metabolism,6,0,OsGT1; OsFKI; Osmyb5; OsZF; SSIIC
+phosphate,nutrient uptake → phosphate,transport (any),transport,6,0,OsSPX-MFS2; OsMRP5; OsHAD1; OsPht1; OsSPX-MFS4
+programmed cell death,growth and development → programmed cell death,metabolism (any),metabolism,6,0,EL5; OsCER1; OsHsf23; SRT702; HSR201
+brassinosteroid,hormones → brassinosteroid,metabolism (any),metabolism,6,0,OsMPS; OHK4; OSH1; OsLAC; SLG
+root,growth and development → root,micronutrients,nutrient uptake → micronutrients,6,0,OsNRT2.4; OsNRT2.2; OsNIP1; OsPht1; ZFP252
+nitrogen,nutrient uptake → nitrogen,hormones (any),hormones,6,0,RDD1; OsOFP3; OsNLP1; OsWRKY74; OsCBL1
+panicle and grain number,"seed, grain and yield → panicle and grain number",disease resistance,biotic stress → disease resistance,6,0,LP2; OsRacD; OsGA20ox1; OsCYP19-4; OsDSR-1
+heat,abiotic stress → heat,metabolism (any),metabolism,6,0,OsNTL3; OsDHSRP1; OsNCED1; OsMDHAR4; Amy1C
+meristem,growth and development → meristem,disease resistance,biotic stress → disease resistance,6,0,OS-ACS5; Osg1; SHPR; OsHrd1; OsAGO1d
+growth and development (any),growth and development,transport (any),transport,6,0,OsNramp6; OsMATE2; OsMATE1; OsHAD1; OsSPX3
+growth and development (any),growth and development,disease resistance,biotic stress → disease resistance,6,0,HDA710; OsSWEET15; OsJAZ6; OsDRZ1; RC24
+grain quality,"seed, grain and yield → grain quality",chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,6,0,OsNADH-GOGAT1; OsGS1; OsARF12; OsPLC1; FGR1
+germination and dormancy,"seed, grain and yield → germination and dormancy",hormones (any),hormones,6,0,Os4BGlu14; OsZFP350; OsrbohD; MKRN; OsFBDUF48
+fungal disease,biotic stress → disease resistance → fungal disease,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,6,0,OsNAC6; OsTRX2; ARF8; OsDR8; OsAT1
+embryo and seed development,"seed, grain and yield → embryo and seed development",metabolism (any),metabolism,6,0,OsGCD1; OsAPL1; OsMet1-2; OsWRKY78; OsALDH7
+drought,abiotic stress → drought,transport (any),transport,6,0,OsPIP2; OsProT; OsPIP2; OsPIP2; OsPLC1
+yield,"seed, grain and yield → yield",disease resistance,biotic stress → disease resistance,6,0,YSA; OsGA20ox1; OsCYP19-4; Hwi1; GNP12
+abiotic stress (any),abiotic stress,transport (any),transport,5,0,OsPDR6; OsMATE1; OsBON1; OPT; OsPLGG2
+signalling (any),signalling,nutrient uptake (any),nutrient uptake,5,0,OsPKG; OsbHLH1; OsDof24; OsROC1; ZFP252
+biotic stress (any),biotic stress,metabolism (any),metabolism,5,0,OsHOX24; OsMDHAR4; OsWRKY55; OsMPH1; OsLOX10
+biotic stress (any),biotic stress,hormones (any),hormones,5,0,OsWOX13; OsSR45; Ghd2; OsHsfB4b; OsLOX10
+signalling (any),signalling,heading date,reproduction → heading date,5,0,OsGATA10; UBQ; OsFTIP6; OsCCT38; RCN3
+signalling (any),signalling,micronutrients,nutrient uptake → micronutrients,5,0,OsNRT2.2; CNGC; OsPht1; ZFP252; OsNHA1
+seed setting,reproduction → seed setting,disease resistance,biotic stress → disease resistance,5,0,OsC3H10; OsSWEET15; SPH; GNP12; TOND1
+cell biology (any),cell biology,transport (any),transport,5,0,OsTPC1; OsZNL; OsYSL13; OsPLDalpha4; OsABCG26
+root hair,growth and development → root → root hair,hormones (any),hormones,5,0,OsGL2; OsSPL3; OsRab6a; OsZFP350; DEP3
+ethylene,hormones → ethylene,abscisic acid,hormones → abscisic acid,5,0,OsWR1; AP59; OsEBP-89; OsBIERF4; OsEATB
+drought,abiotic stress → drought,abscisic acid,hormones → abscisic acid,5,0,OsWR1; AP59; OsEBP-89; OsBIERF4; OsLEA3-2
+seed setting,reproduction → seed setting,metabolism (any),metabolism,5,0,OsRAV11; OsTZF1; ONAC096; RF6; AL8
+disease resistance,biotic stress → disease resistance,transport (any),transport,5,0,OsNramp6; OsMATE1; OsMATE1; OsATM3; CDS1
+stomata,growth and development → stomata,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,5,0,OsVPE3; Rcn1; OsMsr9; SSIIC; OsABCG26
+cold,abiotic stress → cold,disease resistance,biotic stress → disease resistance,5,0,OsPPR676; OsGA20ox1; OsCYP19-4; OsAGO1d; ZFP245
+meristem,growth and development → meristem,transport (any),transport,5,0,OsATM3; GSL5; OsMADS15; Oshox4; OHK3
+cell elongation and expansion,growth and development → cell elongation and expansion,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,5,0,OsACOS12; OsPLC1; OsFH3; KAR; OsARF24
+phosphate,nutrient uptake → phosphate,hormones (any),hormones,5,0,OsWRKY10; OsWRKY21; Glup3; OsWRKY74; OsCBL1
+flower and spikelet development,reproduction → flower and spikelet development,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,5,0,OsRAV11; MIT; OsARF12; OsETTIN1; OsARF25
+flower and spikelet development,reproduction → flower and spikelet development,auxin,hormones → auxin,5,0,ASPR1; OsETT2; ARF6; OsCOI1b; OsARF25
+oxidative stress,abiotic stress → oxidative stress,disease resistance,biotic stress → disease resistance,5,0,HDA710; OsDRZ1; OsHrd1; CDSP32; ZFP245
+cell wall,metabolism → cell wall,disease resistance,biotic stress → disease resistance,5,0,SPH; CAL2; OsHrd1; OsThi9; bc15
+programmed cell death,growth and development → programmed cell death,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,5,0,OsVPE3; OsNBL3; COX11; OsACOS12; DAD-1
+gibberellin,hormones → gibberellin,disease resistance,biotic stress → disease resistance,5,0,OS-ACS5; OsGLN2; OsGA20ox1; OsKS1; KS2
+metabolism (any),metabolism,hormones (any),hormones,5,0,OsWRKY22; OsNLP1; OsACS6; OsWRKY74; MEG1
+light signalling and circadian clock,signalling → light signalling and circadian clock,hormones (any),hormones,5,0,OsAOS4; OsPIL12; OsbZIP48; OsCP9; FKF1
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,disease resistance,biotic stress → disease resistance,5,0,OsPPR676; YSA; OsGA20ox1; OsSQD1; CDSP32
+disease resistance,biotic stress → disease resistance,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,5,0,OsSK4; OsNBL3; OsLPXC; OsARF12; FGR1
+grain size,"seed, grain and yield → grain size",transport (any),transport,5,0,OsSUT4; OsMRP5; OsPIP1; OsPPKL2; OsPLC1
+grain size,"seed, grain and yield → grain size",chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,5,0,DNL-4; OsRAV11; OsARF12; OsECS; OsPLC1
+plant architecture,growth and development → plant architecture,metabolism (any),metabolism,4,0,OsIAA4; OSH6; OsMsr9; OsXylT
+heading date,reproduction → heading date,transport (any),transport,4,0,OsSUT4; OsMADS15; OsPLC1; OsNRT1.1A
+jasmonate,hormones → jasmonate,disease resistance,biotic stress → disease resistance,4,0,OsGER4; HDA710; OsJAZ6; OsBphi262
+abiotic stress (any),abiotic stress,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,4,0,MHZ4; PTOX1; OsD-LDH2; OsLLB
+grain quality,"seed, grain and yield → grain quality",transport (any),transport,4,0,OsCKT1; OsSUT4; OsPLC1; OsAUX5
+cytokinin,hormones → cytokinin,metabolism (any),metabolism,4,0,OsAAP5; OsMPS; OHK4; ONAC096
+light signalling and circadian clock,signalling → light signalling and circadian clock,metabolism (any),metabolism,4,0,LHCB; OsCAB1R; CAD8B; OsRNS4
+female organs and fertilization,reproduction → female organs and fertilization,hormones (any),hormones,4,0,ARF6; OsMADS22; OsNF-YB9; OsARF25
+jasmonate,hormones → jasmonate,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,4,0,OsSK4; OsNAC6; OsLPXC; OHK4
+embryo and seed development,"seed, grain and yield → embryo and seed development",hormones (any),hormones,4,0,EDR1; OsSLRL2; OsWRKY78; OsFBDUF48
+drought,abiotic stress → drought,nutrient uptake (any),nutrient uptake,4,0,OsDRZ1; OsbHLH148; OsNIN-like4; ZFP252
+sugar,metabolism → sugar,transport (any),transport,4,0,OsCKT1; OsSUT4; OsPIP1; OsTIP3
+plant architecture,growth and development → plant architecture,hormones (any),hormones,4,0,OsLG1; MOC1; DEP3; NAL3
+nutrient uptake (any),nutrient uptake,metabolism (any),metabolism,4,0,OsMTP9; OsYSL12; OsNAAT4; OsABCG25
+cold,abiotic stress → cold,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,4,0,OsMST7; OsFAD2; OsLPXC; OsCIA
+nitrogen,nutrient uptake → nitrogen,transport (any),transport,4,0,OsATL14; OsPTR9; OsNRT1.1A; OsNPF7.7
+root,growth and development → root,nutrient uptake (any),nutrient uptake,4,0,OsPht1; OsbHLH1; OsNIP3; ZFP252
+biotic stress (any),biotic stress,transport (any),transport,4,0,OsPDR6; OsMATE2; OsPIP2; OsRbohI
+reproduction (any),reproduction,abscisic acid,hormones → abscisic acid,4,0,AP59; OsEBP-89; TDD1; OsEATB
+salt,abiotic stress → salt,abscisic acid,hormones → abscisic acid,4,0,OsWR1; AP59; OsBIERF4; OsLEA3-2
+toxic metals,abiotic stress → toxic metals,nutrient uptake (any),nutrient uptake,4,0,OsNramp6; OsABCC7; OsNIP3; OsA3
+tillering,growth and development → tillering,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,4,0,Rcn1; MIT; PTOX1; OsZAS1c
+embryo and seed development,"seed, grain and yield → embryo and seed development",disease resistance,biotic stress → disease resistance,3,0,OsSWEET15; OsWRKY78; OsMADS13
+ethylene,hormones → ethylene,transport (any),transport,3,0,ERS2; OsPLDalpha4; OsEIN2
+female organs and fertilization,reproduction → female organs and fertilization,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsARF12; OsETTIN1; OsARF25
+fertility,reproduction → fertility,mitochondria and respiration,metabolism → mitochondria and respiration,3,0,YSA; mtRPL27a; OsRad51A2
+reproduction (any),reproduction,nutrient uptake (any),nutrient uptake,3,0,OsPKG; OsNADH-GOGAT2; ZFP252
+reproduction (any),reproduction,micronutrients,nutrient uptake → micronutrients,3,0,OsPHO1; OsCW-ZF3; ZFP252
+reproduction (any),reproduction,disease resistance,biotic stress → disease resistance,3,0,LP2; OsGA20ox1; MEG1
+protein trafficking and ER stress,cell biology → protein trafficking and ER stress,metabolism (any),metabolism,3,0,OsRopGEF6; OsPKIWI; OsMsr9
+root hair,growth and development → root → root hair,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,Rcn1; OsMsr9; STR1
+calcium signalling,signalling → calcium signalling,hormones (any),hormones,3,0,OsNAC4; OsCBL1; OsCBP
+auxin,hormones → auxin,transport (any),transport,3,0,ERS2; OsPIN5b; OsPIN1d
+"seed, grain and yield (any)","seed, grain and yield",transport (any),transport,3,0,OsBT1-2; OsHMA9; TOM3
+salt,abiotic stress → salt,flower and spikelet development,reproduction → flower and spikelet development,3,0,OsMFT2; OsJAZ9; OsJAZ7
+salt,abiotic stress → salt,micronutrients,nutrient uptake → micronutrients,3,0,OsHAK10; ZFP252; OsNHA1
+small RNAs,cell biology → small RNAs,metabolism (any),metabolism,3,0,OsSPX-MFS2; OsCUC3; OMTN3
+"seed, grain and yield (any)","seed, grain and yield",disease resistance,biotic stress → disease resistance,3,0,OsC3H10; OsKS1; MEG1
+"seed, grain and yield (any)","seed, grain and yield",chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsGT1; SSIIC; TOM2
+ethylene,hormones → ethylene,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,MHZ4; OHK4; OsCAS
+ethylene,hormones → ethylene,gibberellin,hormones → gibberellin,3,0,OsbZIP23; ETR3; ETR4
+autophagy and protein degradation,cell biology → autophagy and protein degradation,hormones (any),hormones,3,0,OsPUB3; OsCTZFP8; RIF2
+"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsACOS12; OsABCG9; OsABCG26
+signalling (any),signalling,auxin,hormones → auxin,3,0,OsARF11; OsCOI1b; HAZ1
+signalling (any),signalling,fungal disease,biotic stress → disease resistance → fungal disease,3,0,OsGLN2; OsMLP423; OsGF14d
+small RNAs,cell biology → small RNAs,hormones (any),hormones,3,0,OsSPL3; OsSCL6-IIa; OsEFH1
+vascular development,growth and development → vascular development,hormones (any),hormones,3,0,OsETT2; DEP3; OsNIP3
+disease resistance,biotic stress → disease resistance,nutrient uptake (any),nutrient uptake,3,0,OsNramp6; OsROC1; ZFP252
+disease resistance,biotic stress → disease resistance,micronutrients,nutrient uptake → micronutrients,3,0,OsNramp6; CDS1; ZFP252
+tillering,growth and development → tillering,transport (any),transport,3,0,OsMADS15; OsPIN5b; OsPIN1d
+disease resistance,biotic stress → disease resistance,toxic metals,abiotic stress → toxic metals,3,0,OsHPP04; OsDEF8; OsMATE1
+toxic metals,abiotic stress → toxic metals,disease resistance,biotic stress → disease resistance,3,0,NBS-Str1; CAL2; OsThi9
+strigolactone,hormones → strigolactone,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,PTOX1; OsZAS1c; STR1
+submergence,abiotic stress → submergence,metabolism (any),metabolism,3,0,OsRNAG; OsiSAP8; Adh1
+fertility,reproduction → fertility,transport (any),transport,3,0,OsPUP7; GSL5; OsABCG26
+cell biology (any),cell biology,disease resistance,biotic stress → disease resistance,3,0,Osg1; HDA710; bc15
+phosphate,nutrient uptake → phosphate,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsAPL1; OsARF12; OsZAS1c
+gibberellin,hormones → gibberellin,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsVPE3; Rcn1; OHK4
+germination and dormancy,"seed, grain and yield → germination and dormancy",chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsVPE3; OsGS1; OsECS
+grain quality,"seed, grain and yield → grain quality",disease resistance,biotic stress → disease resistance,3,0,OsGLN2; OsSWEET15; OsACS6
+cell elongation and expansion,growth and development → cell elongation and expansion,disease resistance,biotic stress → disease resistance,3,0,OsSLA1; OsIAA20; OsWRKY78
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,nutrient uptake (any),nutrient uptake,3,0,OsAAP6; OsMST4; ZFP252
+flower and spikelet development,reproduction → flower and spikelet development,transport (any),transport,3,0,OsCHX14; OsMADS15; Oshox4
+micronutrients,nutrient uptake → micronutrients,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,MIT; OsARF12; OsPIP2
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,mitochondria and respiration,metabolism → mitochondria and respiration,3,0,OsGR1; YSA; OsVIT1
+nitrogen,nutrient uptake → nitrogen,micronutrients,nutrient uptake → micronutrients,3,0,OsNRT2.4; OsNRT2.2; OsHAK10
+plant height,growth and development → plant height,auxin,hormones → auxin,3,0,HOX12; OsCOI1b; OsPIN1a
+plant height,growth and development → plant height,abscisic acid,hormones → abscisic acid,3,0,TDD1; OsEATB; Os11N3
+plant architecture,growth and development → plant architecture,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,ALDH2a; Rcn1; OsMsr9
+cell division and cell cycle,growth and development → cell division and cell cycle,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsGT1; COX11; OsACOS12
+cell elongation and expansion,growth and development → cell elongation and expansion,transport (any),transport,3,0,OsTPC1; OsATM3; OsPLC1
+jasmonate,hormones → jasmonate,transport (any),transport,3,0,OsCHX14; OsPLDalpha4; OsRbohI
+jasmonate,hormones → jasmonate,nutrient uptake (any),nutrient uptake,3,0,OsbHLH148; OsbHLH1; OsDof24
+leaf shape,growth and development → leaf shape,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,DNL-4; OsVTE1; NYC4
+leaf shape,growth and development → leaf shape,disease resistance,biotic stress → disease resistance,3,0,LP2; YSA; OsSLA1
+hormones (any),hormones,heading date,reproduction → heading date,3,0,OsGATA10; UBQ; OsCCT38
+insect resistance,biotic stress → insect resistance,hormones (any),hormones,3,0,OsAOS3; OsHI-XIP; BPH29
+metabolism (any),metabolism,transport (any),transport,3,0,OPT; OsHMA9; RLI
+lipids and fatty acids,metabolism → lipids and fatty acids,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsACOS12; OsWRI1a; KAR
+heat,abiotic stress → heat,hormones (any),hormones,3,0,OsHsfA4a; OsZFP350; ZFP177
+heading date,reproduction → heading date,flower and spikelet development,reproduction → flower and spikelet development,3,0,PHYC; OsMADS18; OsCO3
+heading date,reproduction → heading date,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsLFL1; OsPLC1; OsHAP5D
+growth and development (any),growth and development,nutrient uptake (any),nutrient uptake,3,0,OsNramp6; PEPC-1; OsDRZ1
+hormones (any),hormones,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,3,0,OsETTIN1; OsNAC42; KAR
+grain size,"seed, grain and yield → grain size",disease resistance,biotic stress → disease resistance,3,0,OsGA20ox1; OsCYP19-4; GNP12
+grain quality,"seed, grain and yield → grain quality",abscisic acid,hormones → abscisic acid,3,0,OsEBP-89; Os11N3; OsCCD1
+transport (any),transport,disease resistance,biotic stress → disease resistance,3,0,OsGER4; OsSWEET15; OsDSR-1
+vascular development,growth and development → vascular development,transport (any),transport,3,0,OsPIP1; OsPUP7; OsNIP3
+abiotic stress (any),abiotic stress,disease resistance,biotic stress → disease resistance,3,0,OsGER4; ZFP15; TOND1
+DNA repair and recombination,cell biology → DNA repair and recombination,metabolism (any),metabolism,2,0,OsTRBF1; OsTRBF3
+autophagy and protein degradation,cell biology → autophagy and protein degradation,metabolism (any),metabolism,2,0,EL5; OsRING-1
+abiotic stress (any),abiotic stress,cytokinin,hormones → cytokinin,2,0,OsSPO11-1; OsSAUR45
+auxin,hormones → auxin,cytokinin,hormones → cytokinin,2,0,OsSAUR45; OsCKX3
+abscisic acid,hormones → abscisic acid,nutrient uptake (any),nutrient uptake,2,0,OsbHLH1; ZFP252
+yield,"seed, grain and yield → yield",DNA repair and recombination,cell biology → DNA repair and recombination,2,0,OsSPL4; OsSPL9
+yield,"seed, grain and yield → yield",abscisic acid,hormones → abscisic acid,2,0,AP59; Os11N3
+transport (any),transport,heading date,reproduction → heading date,2,0,OsFTIP6; OsCCT38
+tillering,growth and development → tillering,disease resistance,biotic stress → disease resistance,2,0,OsGA20ox1; OsCYP19-4
+toxic metals,abiotic stress → toxic metals,micronutrients,nutrient uptake → micronutrients,2,0,OsNramp6; OsNIP1
+transport (any),transport,DNA repair and recombination,cell biology → DNA repair and recombination,2,0,OHK4; OsSPL9
+growth and development (any),growth and development,DNA repair and recombination,cell biology → DNA repair and recombination,2,0,XRCC3; OsSPL9
+gibberellin,hormones → gibberellin,flower and spikelet development,reproduction → flower and spikelet development,2,0,OsJAZ9; PHYC
+gibberellin,hormones → gibberellin,transport (any),transport,2,0,Oshox4; OHK3
+yield,"seed, grain and yield → yield",nutrient uptake (any),nutrient uptake,2,0,OsNADH-GOGAT2; SD8
+yield,"seed, grain and yield → yield",toxic metals,abiotic stress → toxic metals,2,0,OsFWL6; OsA2
+sugar,metabolism → sugar,heading date,reproduction → heading date,2,0,OsIDD2; OsCCT38
+sugar,metabolism → sugar,hormones (any),hormones,2,0,OsGrx_C7; Os11N3
+symbiosis and beneficial microbes,symbiosis and beneficial microbes,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,OsZAS1c; STR1
+symbiosis and beneficial microbes,symbiosis and beneficial microbes,metabolism (any),metabolism,2,0,OsPht1; OsPht1
+stomata,growth and development → stomata,hormones (any),hormones,2,0,OsTF1L; RL14
+growth and development (any),growth and development,flower and spikelet development,reproduction → flower and spikelet development,2,0,OsMFT2; RNRS2
+growth and development (any),growth and development,gibberellin,hormones → gibberellin,2,0,OsbZIP23; OsCBL1
+growth and development (any),growth and development,toxic metals,abiotic stress → toxic metals,2,0,OsMATE1; OsA2
+grain size,"seed, grain and yield → grain size",DNA repair and recombination,cell biology → DNA repair and recombination,2,0,OsSPL4; OsSPL9
+grain size,"seed, grain and yield → grain size",abscisic acid,hormones → abscisic acid,2,0,sh4; Os11N3
+sugar,metabolism → sugar,abscisic acid,hormones → abscisic acid,2,0,OsEATB; Os11N3
+amino acids,metabolism → amino acids,transport (any),transport,2,0,OsProT1; OsAUX5
+autophagy and protein degradation,cell biology → autophagy and protein degradation,disease resistance,biotic stress → disease resistance,2,0,SHPR; OsHrd1
+female organs and fertilization,reproduction → female organs and fertilization,auxin,hormones → auxin,2,0,ARF6; OsARF25
+drought,abiotic stress → drought,heading date,reproduction → heading date,2,0,OsFTL10; OsFTIP6
+drought,abiotic stress → drought,micronutrients,nutrient uptake → micronutrients,2,0,ZFP252; OsNHA1
+embryo and seed development,"seed, grain and yield → embryo and seed development",chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,OsAPL1; TWINKLE
+embryo and seed development,"seed, grain and yield → embryo and seed development",transport (any),transport,2,0,OsPGLCT; OPT
+senescence,growth and development → senescence,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,OsPAO; NYC4
+signalling (any),signalling,DNA repair and recombination,cell biology → DNA repair and recombination,2,0,OHK4; OsSPL9
+signalling (any),signalling,abscisic acid,hormones → abscisic acid,2,0,OsEBP-89; OsEATB
+signalling (any),signalling,ethylene,hormones → ethylene,2,0,OsPLDalpha5; OHK3
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,flower and spikelet development,reproduction → flower and spikelet development,2,0,PHYC; RNRS2
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,micronutrients,nutrient uptake → micronutrients,2,0,Z3; ZFP252
+heading date,reproduction → heading date,disease resistance,biotic stress → disease resistance,2,0,OsSWEET15; OsRacD
+seed setting,reproduction → seed setting,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,OsRAV11; ALT-2
+seed setting,reproduction → seed setting,nutrient uptake (any),nutrient uptake,2,0,PEPC-1; OsMST4
+drought,abiotic stress → drought,flower and spikelet development,reproduction → flower and spikelet development,2,0,OsJAZ9; OsJAZ7
+drought,abiotic stress → drought,gibberellin,hormones → gibberellin,2,0,OsbZIP23; ONAC022
+cytokinin,hormones → cytokinin,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,OHK4; OsABCG18
+salt,abiotic stress → salt,gibberellin,hormones → gibberellin,2,0,OsbZIP23; ONAC022
+root,growth and development → root,phosphate,nutrient uptake → phosphate,2,0,MYB61; OsPht1
+calcium signalling,signalling → calcium signalling,transport (any),transport,2,0,OsTPC1; CDS1
+bacterial disease,biotic stress → disease resistance → bacterial disease,abscisic acid,hormones → abscisic acid,2,0,AP59; Os11N3
+bacterial disease,biotic stress → disease resistance → bacterial disease,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,ARF8; OsAT1
+root hair,growth and development → root → root hair,nutrient uptake (any),nutrient uptake,2,0,OsABCC7; OsRNS1
+salicylic acid,hormones → salicylic acid,abscisic acid,hormones → abscisic acid,2,0,AP59; OsBIERF4
+salicylic acid,hormones → salicylic acid,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,OsSK4; OsVTE1
+insect resistance,biotic stress → insect resistance,disease resistance,biotic stress → disease resistance,2,0,OsBphi262; RC24
+insect resistance,biotic stress → insect resistance,metabolism (any),metabolism,2,0,OsLCB2a1; OsPAL6
+insect resistance,biotic stress → insect resistance,transport (any),transport,2,0,OsACBP5; OsPLDalpha4
+cytokinin,hormones → cytokinin,ethylene,hormones → ethylene,2,0,OsCKT1; OHK3
+cytokinin,hormones → cytokinin,transport (any),transport,2,0,OsCKT1; OHK3
+disease resistance,biotic stress → disease resistance,auxin,hormones → auxin,2,0,OsARF11; OsCOI1b
+root,growth and development → root,auxin,hormones → auxin,2,0,OsCOI1b; OsPIN1a
+root,growth and development → root,cytokinin,hormones → cytokinin,2,0,OsSAUR45; OsCKX3
+root,growth and development → root,ethylene,hormones → ethylene,2,0,OsCKT1; OHK3
+protein trafficking and ER stress,cell biology → protein trafficking and ER stress,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,OsRopGEF6; OsMsr9
+protein trafficking and ER stress,cell biology → protein trafficking and ER stress,hormones (any),hormones,2,0,Hd5; UGT2
+reproduction (any),reproduction,auxin,hormones → auxin,2,0,HAZ1; OsPIN1a
+reproduction (any),reproduction,ethylene,hormones → ethylene,2,0,OsCKT1; OHK3
+reproduction (any),reproduction,gibberellin,hormones → gibberellin,2,0,OsbZIP23; Oshox14
+plant height,growth and development → plant height,gibberellin,hormones → gibberellin,2,0,OsGA20ox3; Oshox14
+fertility,reproduction → fertility,DNA repair and recombination,cell biology → DNA repair and recombination,2,0,XRCC3; DMC1A
+fertility,reproduction → fertility,cytokinin,hormones → cytokinin,2,0,OsSPO11-1; OsPUP7
+"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",hormones (any),hormones,2,0,CYP96B5; Roc1
+"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",metabolism (any),metabolism,2,0,OsGL1-6; WSL1
+"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",transport (any),transport,2,0,OsPDR6; OsABCG26
+jasmonate,hormones → jasmonate,flower and spikelet development,reproduction → flower and spikelet development,2,0,OsJAZ9; OsJAZ7
+leaf shape,growth and development → leaf shape,micronutrients,nutrient uptake → micronutrients,2,0,Z3; SD8
+hormones (any),hormones,nutrient uptake (any),nutrient uptake,2,0,PEPC-1; OsROC1
+epigenetics and chromatin,cell biology → epigenetics and chromatin,metabolism (any),metabolism,2,0,OsMet1-2; HSR201
+cell division and cell cycle,growth and development → cell division and cell cycle,disease resistance,biotic stress → disease resistance,2,0,OsHrd1; NRTP1
+brassinosteroid,hormones → brassinosteroid,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,OHK4; OsARF12
+plant height,growth and development → plant height,nutrient uptake (any),nutrient uptake,2,0,OsPKG; SD8
+programmed cell death,growth and development → programmed cell death,transport (any),transport,2,0,OsTPC1; OsATM3
+phosphate,nutrient uptake → phosphate,micronutrients,nutrient uptake → micronutrients,2,0,OsPHO1; OsPht1
+plant architecture,growth and development → plant architecture,disease resistance,biotic stress → disease resistance,2,0,OsSLA1; OsIAA20
+plant height,growth and development → plant height,cytokinin,hormones → cytokinin,2,0,OsSAUR45; OsCKX3
+panicle and grain number,"seed, grain and yield → panicle and grain number",gibberellin,hormones → gibberellin,2,0,OsGA20ox3; Oshox14
+gibberellin,hormones → gibberellin,auxin,hormones → auxin,2,0,HOX12; HAZ1
+metabolism (any),metabolism,disease resistance,biotic stress → disease resistance,2,0,OsACS6; MEG1
+metabolism (any),metabolism,micronutrients,nutrient uptake → micronutrients,2,0,OsNIP1; OsHAK10
+metabolism (any),metabolism,nutrient uptake (any),nutrient uptake,2,0,OsHAK2; PEPC-1
+light signalling and circadian clock,signalling → light signalling and circadian clock,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,LHCB; OsCAB1R
+lipids and fatty acids,metabolism → lipids and fatty acids,hormones (any),hormones,2,0,L-2; OsTF1L
+oxidative stress,abiotic stress → oxidative stress,micronutrients,nutrient uptake → micronutrients,2,0,CDS1; ZFP252
+oxidative stress,abiotic stress → oxidative stress,nutrient uptake (any),nutrient uptake,2,0,OsDRZ1; ZFP252
+cell wall,metabolism → cell wall,phosphate,nutrient uptake → phosphate,2,0,MYB61; GSL5
+cell wall,metabolism → cell wall,transport (any),transport,2,0,OsPDR6; GSL5
+cell biology (any),cell biology,fungal disease,biotic stress → disease resistance → fungal disease,2,0,Osg1; OsMLP423
+cell biology (any),cell biology,micronutrients,nutrient uptake → micronutrients,2,0,Z3; ZFP252
+cell biology (any),cell biology,nutrient uptake (any),nutrient uptake,2,0,OsPKG; ZFP252
+panicle and grain number,"seed, grain and yield → panicle and grain number",DNA repair and recombination,cell biology → DNA repair and recombination,2,0,OsSPL4; OsSPL9
+flower and spikelet development,reproduction → flower and spikelet development,heading date,reproduction → heading date,2,0,PME42; RCN3
+fungal disease,biotic stress → disease resistance → fungal disease,abscisic acid,hormones → abscisic acid,2,0,AP59; OsBIERF4
+fungal disease,biotic stress → disease resistance → fungal disease,gibberellin,hormones → gibberellin,2,0,OsTPS19; OsGA20ox3
+female organs and fertilization,reproduction → female organs and fertilization,disease resistance,biotic stress → disease resistance,2,0,OsMADS13; OsARF25
+cell elongation and expansion,growth and development → cell elongation and expansion,abscisic acid,hormones → abscisic acid,2,0,sh4; OsEATB
+grain quality,"seed, grain and yield → grain quality",ethylene,hormones → ethylene,2,0,OsCKT1; OsACS6
+grain quality,"seed, grain and yield → grain quality",nutrient uptake (any),nutrient uptake,2,0,OsAAP6; OsMST4
+fungal disease,biotic stress → disease resistance → fungal disease,transport (any),transport,2,0,OsACBP5; OsEIN2
+germination and dormancy,"seed, grain and yield → germination and dormancy",flower and spikelet development,reproduction → flower and spikelet development,2,0,OsMFT2; OsMADS18
+germination and dormancy,"seed, grain and yield → germination and dormancy",transport (any),transport,2,0,OsATL14; ORF11
+panicle and grain number,"seed, grain and yield → panicle and grain number",abscisic acid,hormones → abscisic acid,2,0,sh4; OsEATB
+panicle and grain number,"seed, grain and yield → panicle and grain number",auxin,hormones → auxin,2,0,HOX12; OsPIN1a
+micronutrients,nutrient uptake → micronutrients,disease resistance,biotic stress → disease resistance,2,0,NBS-Str1; OsDSR-1
+mitochondria and respiration,metabolism → mitochondria and respiration,hormones (any),hormones,2,0,OsSPL3; RIF2
+nitrogen,nutrient uptake → nitrogen,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,2,0,OsNADH-GOGAT1; OsNAC42
+meristem,growth and development → meristem,flower and spikelet development,reproduction → flower and spikelet development,2,0,OsMADS21; OsMADS18
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,phosphate,nutrient uptake → phosphate,2,0,MYB61; NPP1
+auxin,hormones → auxin,disease resistance,biotic stress → disease resistance,2,0,OsGER4; OsIAA20
+vascular development,growth and development → vascular development,cytokinin,hormones → cytokinin,2,0,OsPUP7; OsCKX3
+vascular development,growth and development → vascular development,disease resistance,biotic stress → disease resistance,2,0,OsGER4; NBS-Str1
+abscisic acid,hormones → abscisic acid,flower and spikelet development,reproduction → flower and spikelet development,2,0,OsMFT2; OsJAZ9
+abscisic acid,hormones → abscisic acid,fungal disease,biotic stress → disease resistance → fungal disease,2,0,OsGLN2; OsMLP423
+abscisic acid,hormones → abscisic acid,gibberellin,hormones → gibberellin,2,0,OsbZIP23; ONAC022
+transport (any),transport,abscisic acid,hormones → abscisic acid,2,0,OsEATB; Os11N3
+vascular development,growth and development → vascular development,micronutrients,nutrient uptake → micronutrients,2,0,OsNIP1; OsPHO1
+virus disease,biotic stress → disease resistance → virus disease,hormones (any),hormones,2,0,OsSCL6-IIa; OsSCL6-IIc
+DNA repair and recombination,cell biology → DNA repair and recombination,hormones (any),hormones,1,0,OsSPL3
+tillering,growth and development → tillering,cytokinin,hormones → cytokinin,1,0,OsCKX3
+tillering,growth and development → tillering,"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",1,0,OsZIP4
+toxic metals,abiotic stress → toxic metals,auxin,hormones → auxin,1,0,ASPR2
+sugar,metabolism → sugar,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ9
+growth and development (any),growth and development,abscisic acid,hormones → abscisic acid,1,0,OsLEA3-2
+gibberellin,hormones → gibberellin,ethylene,hormones → ethylene,1,0,OHK3
+gibberellin,hormones → gibberellin,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGLN2
+gibberellin,hormones → gibberellin,jasmonate,hormones → jasmonate,1,0,OsWRKY24
+gibberellin,hormones → gibberellin,nutrient uptake (any),nutrient uptake,1,0,OsPKG
+abscisic acid,hormones → abscisic acid,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OHK4
+DNA repair and recombination,cell biology → DNA repair and recombination,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,OsRad51A2
+RNA processing and editing,cell biology → RNA processing and editing,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,1,0,OsNBL3
+yield,"seed, grain and yield → yield",micronutrients,nutrient uptake → micronutrients,1,0,SD8
+yield,"seed, grain and yield → yield",mitochondria and respiration,metabolism → mitochondria and respiration,1,0,YSA
+yield,"seed, grain and yield → yield",phosphate,nutrient uptake → phosphate,1,0,MYB61
+sugar,metabolism → sugar,gibberellin,hormones → gibberellin,1,0,OsbZIP23
+micronutrients,nutrient uptake → micronutrients,ethylene,hormones → ethylene,1,0,OsNAS3
+micronutrients,nutrient uptake → micronutrients,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ9
+micronutrients,nutrient uptake → micronutrients,gibberellin,hormones → gibberellin,1,0,OsCBL1
+micronutrients,nutrient uptake → micronutrients,heading date,reproduction → heading date,1,0,OsCCT38
+micronutrients,nutrient uptake → micronutrients,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,OsVIT1
+nitrogen,nutrient uptake → nitrogen,disease resistance,biotic stress → disease resistance,1,0,TOND1
+meristem,growth and development → meristem,fungal disease,biotic stress → disease resistance → fungal disease,1,0,Osg1
+meristem,growth and development → meristem,phosphate,nutrient uptake → phosphate,1,0,GSL5
+metabolism (any),metabolism,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OsSPL9
+metabolism (any),metabolism,auxin,hormones → auxin,1,0,HAZ1
+transport (any),transport,toxic metals,abiotic stress → toxic metals,1,0,OsA2
+vascular development,growth and development → vascular development,auxin,hormones → auxin,1,0,OsETT2
+vascular development,growth and development → vascular development,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,1,0,AL1
+vascular development,growth and development → vascular development,"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",1,0,OsZIP4
+vascular development,growth and development → vascular development,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGER4
+transport (any),transport,gibberellin,hormones → gibberellin,1,0,OsCBL1
+germination and dormancy,"seed, grain and yield → germination and dormancy",heading date,reproduction → heading date,1,0,OsMFT2
+female organs and fertilization,reproduction → female organs and fertilization,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsMADS21
+female organs and fertilization,reproduction → female organs and fertilization,metabolism (any),metabolism,1,0,OsARF17
+panicle and grain number,"seed, grain and yield → panicle and grain number",cell wall,metabolism → cell wall,1,0,OsINV2
+nitrogen,nutrient uptake → nitrogen,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ9
+nitrogen,nutrient uptake → nitrogen,gibberellin,hormones → gibberellin,1,0,OsCBL1
+nitrogen,nutrient uptake → nitrogen,phosphate,nutrient uptake → phosphate,1,0,MYB61
+nitrogen,nutrient uptake → nitrogen,toxic metals,abiotic stress → toxic metals,1,0,OsA2
+nutrient uptake (any),nutrient uptake,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,1,0,OsABCG25
+nutrient uptake (any),nutrient uptake,hormones (any),hormones,1,0,OsGME1
+nutrient uptake (any),nutrient uptake,transport (any),transport,1,0,OsYSL12
+oxidative stress,abiotic stress → oxidative stress,abscisic acid,hormones → abscisic acid,1,0,OsWR1
+oxidative stress,abiotic stress → oxidative stress,brassinosteroid,hormones → brassinosteroid,1,0,OsG6PDH5
+oxidative stress,abiotic stress → oxidative stress,cytokinin,hormones → cytokinin,1,0,OsLDC-like1
+micronutrients,nutrient uptake → micronutrients,auxin,hormones → auxin,1,0,ASPR2
+micronutrients,nutrient uptake → micronutrients,"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",1,0,OsZIP4
+cell biology (any),cell biology,flower and spikelet development,reproduction → flower and spikelet development,1,0,RNRS2
+oxidative stress,abiotic stress → oxidative stress,toxic metals,abiotic stress → toxic metals,1,0,OsMT1d
+fertility,reproduction → fertility,phosphate,nutrient uptake → phosphate,1,0,GSL5
+flavonoids and secondary metabolites,metabolism → flavonoids and secondary metabolites,hormones (any),hormones,1,0,RUGT-5
+flower and spikelet development,reproduction → flower and spikelet development,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OsSPL4
+flower and spikelet development,reproduction → flower and spikelet development,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGLN2
+fungal disease,biotic stress → disease resistance → fungal disease,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OsSPL4
+cold,abiotic stress → cold,abscisic acid,hormones → abscisic acid,1,0,AP59
+cold,abiotic stress → cold,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ7
+cell division and cell cycle,growth and development → cell division and cell cycle,transport (any),transport,1,0,OsATM3
+cell elongation and expansion,growth and development → cell elongation and expansion,brassinosteroid,hormones → brassinosteroid,1,0,OsbHLH153
+cell elongation and expansion,growth and development → cell elongation and expansion,heading date,reproduction → heading date,1,0,UBQ
+cell elongation and expansion,growth and development → cell elongation and expansion,jasmonate,hormones → jasmonate,1,0,OsWRKY24
+grain quality,"seed, grain and yield → grain quality",fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGLN2
+fungal disease,biotic stress → disease resistance → fungal disease,micronutrients,nutrient uptake → micronutrients,1,0,CNGC
+germination and dormancy,"seed, grain and yield → germination and dormancy",abscisic acid,hormones → abscisic acid,1,0,OsEBP-89
+light signalling and circadian clock,signalling → light signalling and circadian clock,insect resistance,biotic stress → insect resistance,1,0,OsAOS4
+light signalling and circadian clock,signalling → light signalling and circadian clock,transport (any),transport,1,0,OsZNL
+lipids and fatty acids,metabolism → lipids and fatty acids,disease resistance,biotic stress → disease resistance,1,0,PIOX
+panicle and grain number,"seed, grain and yield → panicle and grain number",heading date,reproduction → heading date,1,0,RCN3
+panicle and grain number,"seed, grain and yield → panicle and grain number",micronutrients,nutrient uptake → micronutrients,1,0,OsPHO1
+panicle and grain number,"seed, grain and yield → panicle and grain number",nutrient uptake (any),nutrient uptake,1,0,OsNADH-GOGAT2
+panicle and grain number,"seed, grain and yield → panicle and grain number",toxic metals,abiotic stress → toxic metals,1,0,OsFWL6
+phosphate,nutrient uptake → phosphate,disease resistance,biotic stress → disease resistance,1,0,OsSQD1
+phosphate,nutrient uptake → phosphate,flower and spikelet development,reproduction → flower and spikelet development,1,0,PHYC
+phosphate,nutrient uptake → phosphate,gibberellin,hormones → gibberellin,1,0,OsCBL1
+oxidative stress,abiotic stress → oxidative stress,ethylene,hormones → ethylene,1,0,OsPLDalpha5
+oxidative stress,abiotic stress → oxidative stress,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsMLP423
+oxidative stress,abiotic stress → oxidative stress,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,OsGR1
+cell wall,metabolism → cell wall,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,1,0,Rcn1
+cell wall,metabolism → cell wall,heading date,reproduction → heading date,1,0,OsIDD2
+cell biology (any),cell biology,cytokinin,hormones → cytokinin,1,0,OsCKX3
+programmed cell death,growth and development → programmed cell death,disease resistance,biotic stress → disease resistance,1,0,OsAGO1d
+plant architecture,growth and development → plant architecture,auxin,hormones → auxin,1,0,OsARF11
+plant architecture,growth and development → plant architecture,brassinosteroid,hormones → brassinosteroid,1,0,OsbHLH153
+plant architecture,growth and development → plant architecture,epigenetics and chromatin,cell biology → epigenetics and chromatin,1,0,SDG725
+plant architecture,growth and development → plant architecture,transport (any),transport,1,0,OsPIN5b
+plant height,growth and development → plant height,cell wall,metabolism → cell wall,1,0,OsINV2
+panicle and grain number,"seed, grain and yield → panicle and grain number",ethylene,hormones → ethylene,1,0,OHK3
+panicle and grain number,"seed, grain and yield → panicle and grain number",flower and spikelet development,reproduction → flower and spikelet development,1,0,OsMADS18
+panicle and grain number,"seed, grain and yield → panicle and grain number",fungal disease,biotic stress → disease resistance → fungal disease,1,0,RGN1a
+gibberellin,hormones → gibberellin,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OHK4
+gibberellin,hormones → gibberellin,abscisic acid,hormones → abscisic acid,1,0,OsEATB
+metabolism (any),metabolism,brassinosteroid,hormones → brassinosteroid,1,0,OsG6PDH5
+metabolism (any),metabolism,"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",1,0,OsZIP4
+metabolism (any),metabolism,ethylene,hormones → ethylene,1,0,OsACS6
+leaf shape,growth and development → leaf shape,nutrient uptake (any),nutrient uptake,1,0,SD8
+light signalling and circadian clock,signalling → light signalling and circadian clock,disease resistance,biotic stress → disease resistance,1,0,LP2
+leaf shape,growth and development → leaf shape,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,YSA
+hormones (any),hormones,transport (any),transport,1,0,OsMST
+epigenetics and chromatin,cell biology → epigenetics and chromatin,auxin,hormones → auxin,1,0,OsIAA2
+epigenetics and chromatin,cell biology → epigenetics and chromatin,hormones (any),hormones,1,0,OsIAA2
+epigenetics and chromatin,cell biology → epigenetics and chromatin,micronutrients,nutrient uptake → micronutrients,1,0,OsCW-ZF3
+ethylene,hormones → ethylene,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OHK4
+cell biology (any),cell biology,phosphate,nutrient uptake → phosphate,1,0,MYB61
+cell division and cell cycle,growth and development → cell division and cell cycle,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OsSPL4
+cell division and cell cycle,growth and development → cell division and cell cycle,cytokinin,hormones → cytokinin,1,0,OsCKX3
+brassinosteroid,hormones → brassinosteroid,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OHK4
+brassinosteroid,hormones → brassinosteroid,auxin,hormones → auxin,1,0,OsARF11
+brassinosteroid,hormones → brassinosteroid,disease resistance,biotic stress → disease resistance,1,0,OsSLA1
+brassinosteroid,hormones → brassinosteroid,epigenetics and chromatin,cell biology → epigenetics and chromatin,1,0,SDG725
+calcium signalling,signalling → calcium signalling,disease resistance,biotic stress → disease resistance,1,0,OsDSR-1
+calcium signalling,signalling → calcium signalling,gibberellin,hormones → gibberellin,1,0,OsCBL1
+plant height,growth and development → plant height,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,YSA
+fertility,reproduction → fertility,auxin,hormones → auxin,1,0,OsCOI1b
+fertility,reproduction → fertility,ethylene,hormones → ethylene,1,0,OsACS6
+fertility,reproduction → fertility,fungal disease,biotic stress → disease resistance → fungal disease,1,0,Osg1
+fertility,reproduction → fertility,gibberellin,hormones → gibberellin,1,0,OsGA20ox3
+fertility,reproduction → fertility,heading date,reproduction → heading date,1,0,OsGATA10
+meristem,growth and development → meristem,abscisic acid,hormones → abscisic acid,1,0,OsEBP-89
+meristem,growth and development → meristem,auxin,hormones → auxin,1,0,OsETT2
+meristem,growth and development → meristem,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,1,0,OsACOS12
+meristem,growth and development → meristem,"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",1,0,OsZIP4
+meristem,growth and development → meristem,ethylene,hormones → ethylene,1,0,OHK3
+jasmonate,hormones → jasmonate,ethylene,hormones → ethylene,1,0,OsPLDalpha5
+jasmonate,hormones → jasmonate,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGER4
+leaf shape,growth and development → leaf shape,auxin,hormones → auxin,1,0,OsCOI1b
+leaf shape,growth and development → leaf shape,cytokinin,hormones → cytokinin,1,0,OsCKX3
+leaf shape,growth and development → leaf shape,insect resistance,biotic stress → insect resistance,1,0,OsAOS4
+leaf shape,growth and development → leaf shape,jasmonate,hormones → jasmonate,1,0,OsWRKY24
+disease resistance,biotic stress → disease resistance,cell wall,metabolism → cell wall,1,0,OsDEF8
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,abscisic acid,hormones → abscisic acid,1,0,OsCCD1
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,cell wall,metabolism → cell wall,1,0,OsINV2
+reproduction (any),reproduction,toxic metals,abiotic stress → toxic metals,1,0,OsFWL6
+root,growth and development → root,abscisic acid,hormones → abscisic acid,1,0,OsEBP-89
+root,growth and development → root,cell wall,metabolism → cell wall,1,0,OsINV2
+root,growth and development → root,"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",1,0,OsZIP4
+root,growth and development → root,epigenetics and chromatin,cell biology → epigenetics and chromatin,1,0,SDG725
+root,growth and development → root,insect resistance,biotic stress → insect resistance,1,0,OsAOS4
+protein trafficking and ER stress,cell biology → protein trafficking and ER stress,gibberellin,hormones → gibberellin,1,0,OsbZIP23
+reproduction (any),reproduction,cell wall,metabolism → cell wall,1,0,OsINV2
+reproduction (any),reproduction,"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",1,0,OsZIP4
+plant height,growth and development → plant height,epigenetics and chromatin,cell biology → epigenetics and chromatin,1,0,SDG725
+plant height,growth and development → plant height,ethylene,hormones → ethylene,1,0,OHK3
+plant height,growth and development → plant height,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsMADS18
+plant height,growth and development → plant height,micronutrients,nutrient uptake → micronutrients,1,0,SD8
+cell biology (any),cell biology,abscisic acid,hormones → abscisic acid,1,0,sh4
+cell biology (any),cell biology,auxin,hormones → auxin,1,0,OsETT2
+auxin,hormones → auxin,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGER4
+bacterial disease,biotic stress → disease resistance → bacterial disease,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ7
+bacterial disease,biotic stress → disease resistance → bacterial disease,gibberellin,hormones → gibberellin,1,0,OsGA20ox3
+root hair,growth and development → root → root hair,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ9
+root hair,growth and development → root → root hair,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGER4
+root hair,growth and development → root → root hair,phosphate,nutrient uptake → phosphate,1,0,OsRNS1
+reproduction (any),reproduction,phosphate,nutrient uptake → phosphate,1,0,MYB61
+insect resistance,biotic stress → insect resistance,ethylene,hormones → ethylene,1,0,OsPLDalpha5
+insect resistance,biotic stress → insect resistance,fungal disease,biotic stress → disease resistance → fungal disease,1,0,RC24
+insect resistance,biotic stress → insect resistance,toxic metals,abiotic stress → toxic metals,1,0,OsHPP04
+jasmonate,hormones → jasmonate,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OHK4
+jasmonate,hormones → jasmonate,auxin,hormones → auxin,1,0,OsCOI1b
+cytokinin,hormones → cytokinin,disease resistance,biotic stress → disease resistance,1,0,OsGA20ox1
+disease resistance,biotic stress → disease resistance,brassinosteroid,hormones → brassinosteroid,1,0,OsG6PDH5
+cold,abiotic stress → cold,micronutrients,nutrient uptake → micronutrients,1,0,CDS1
+cold,abiotic stress → cold,nutrient uptake (any),nutrient uptake,1,0,OsbHLH1
+cold,abiotic stress → cold,transport (any),transport,1,0,CDS1
+cytokinin,hormones → cytokinin,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OHK4
+ethylene,hormones → ethylene,flower and spikelet development,reproduction → flower and spikelet development,1,0,PHYC
+salicylic acid,hormones → salicylic acid,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,OsHIR3
+salt,abiotic stress → salt,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsMLP423
+salt,abiotic stress → salt,heading date,reproduction → heading date,1,0,OsMFT2
+salt,abiotic stress → salt,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,OsGR1
+seed setting,reproduction → seed setting,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OsSPL9
+root,growth and development → root,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,OsGR1
+root hair,growth and development → root → root hair,abscisic acid,hormones → abscisic acid,1,0,OsWR1
+root hair,growth and development → root → root hair,ethylene,hormones → ethylene,1,0,OsARD4
+calcium signalling,signalling → calcium signalling,metabolism (any),metabolism,1,0,OsERF48
+calcium signalling,signalling → calcium signalling,micronutrients,nutrient uptake → micronutrients,1,0,CDS1
+calcium signalling,signalling → calcium signalling,nutrient uptake (any),nutrient uptake,1,0,OsA3
+heat,abiotic stress → heat,disease resistance,biotic stress → disease resistance,1,0,OsDHSRP1
+heat,abiotic stress → heat,transport (any),transport,1,0,OsDof27
+hormones (any),hormones,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OsSPL9
+hormones (any),hormones,disease resistance,biotic stress → disease resistance,1,0,OsPAL2
+hormones (any),hormones,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsMADS18
+growth and development (any),growth and development,cytokinin,hormones → cytokinin,1,0,OsSPO11-1
+signalling (any),signalling,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ9
+seed setting,reproduction → seed setting,abscisic acid,hormones → abscisic acid,1,0,sh4
+seed setting,reproduction → seed setting,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsSh1
+seed setting,reproduction → seed setting,fungal disease,biotic stress → disease resistance → fungal disease,1,0,RGN1a
+"seed, grain and yield (any)","seed, grain and yield",auxin,hormones → auxin,1,0,OsIAA2
+"seed, grain and yield (any)","seed, grain and yield",flower and spikelet development,reproduction → flower and spikelet development,1,0,OsSh1
+"seed, grain and yield (any)","seed, grain and yield",mitochondria and respiration,metabolism → mitochondria and respiration,1,0,OsVIT1
+drought,abiotic stress → drought,flavonoids and secondary metabolites,metabolism → flavonoids and secondary metabolites,1,0,UGT703A1
+drought,abiotic stress → drought,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsMLP423
+cold,abiotic stress → cold,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGF14d
+small RNAs,cell biology → small RNAs,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OsSPL4
+small RNAs,cell biology → small RNAs,transport (any),transport,1,0,OsSPX-MFS2
+stomata,growth and development → stomata,cell wall,metabolism → cell wall,1,0,OsINV2
+stomata,growth and development → stomata,disease resistance,biotic stress → disease resistance,1,0,OsGA20ox1
+senescence,growth and development → senescence,auxin,hormones → auxin,1,0,OsCOI1b
+senescence,growth and development → senescence,disease resistance,biotic stress → disease resistance,1,0,Osl2
+senescence,growth and development → senescence,nutrient uptake (any),nutrient uptake,1,0,OsDof24
+senescence,growth and development → senescence,toxic metals,abiotic stress → toxic metals,1,0,OsMT1d
+signalling (any),signalling,cytokinin,hormones → cytokinin,1,0,OsSAUR45
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,ethylene,hormones → ethylene,1,0,OsCKT1
+chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,heading date,reproduction → heading date,1,0,OsCCT38
+grain quality,"seed, grain and yield → grain quality",cell wall,metabolism → cell wall,1,0,OsINV2
+jasmonate,hormones → jasmonate,brassinosteroid,hormones → brassinosteroid,1,0,OsG6PDH5
+heading date,reproduction → heading date,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,mtRPL27a
+heading date,reproduction → heading date,phosphate,nutrient uptake → phosphate,1,0,Hd6
+heat,abiotic stress → heat,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,1,0,DAD-1
+signalling (any),signalling,phosphate,nutrient uptake → phosphate,1,0,MYB61
+signalling (any),signalling,toxic metals,abiotic stress → toxic metals,1,0,OsHPP04
+bacterial disease,biotic stress → disease resistance → bacterial disease,transport (any),transport,1,0,OsBON1
+biotic stress (any),biotic stress,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsSh1
+biotic stress (any),biotic stress,gibberellin,hormones → gibberellin,1,0,OsbZIP23
+biotic stress (any),biotic stress,heading date,reproduction → heading date,1,0,OsFTIP6
+abscisic acid,hormones → abscisic acid,transport (any),transport,1,0,OsTIP3
+amino acids,metabolism → amino acids,disease resistance,biotic stress → disease resistance,1,0,Osl2
+amino acids,metabolism → amino acids,hormones (any),hormones,1,0,TAM1
+amino acids,metabolism → amino acids,nutrient uptake (any),nutrient uptake,1,0,OsAAP6
+autophagy and protein degradation,cell biology → autophagy and protein degradation,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ9
+embryo and seed development,"seed, grain and yield → embryo and seed development",micronutrients,nutrient uptake → micronutrients,1,0,OsPHO1
+embryo and seed development,"seed, grain and yield → embryo and seed development",nutrient uptake (any),nutrient uptake,1,0,OsMST4
+"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",abscisic acid,hormones → abscisic acid,1,0,OsWR1
+"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",auxin,hormones → auxin,1,0,Roc1
+disease resistance,biotic stress → disease resistance,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsMFT2
+grain size,"seed, grain and yield → grain size",brassinosteroid,hormones → brassinosteroid,1,0,OsPPKL3
+grain size,"seed, grain and yield → grain size",cell wall,metabolism → cell wall,1,0,OsINV2
+grain size,"seed, grain and yield → grain size",cytokinin,hormones → cytokinin,1,0,OsCKX3
+grain size,"seed, grain and yield → grain size",jasmonate,hormones → jasmonate,1,0,OsWRKY24
+grain size,"seed, grain and yield → grain size",micronutrients,nutrient uptake → micronutrients,1,0,OsPHO1
+stomata,growth and development → stomata,transport (any),transport,1,0,OsABCG26
+strigolactone,hormones → strigolactone,metabolism (any),metabolism,1,0,PTOX1
+submergence,abiotic stress → submergence,abscisic acid,hormones → abscisic acid,1,0,OsEBP-89
+submergence,abiotic stress → submergence,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,1,0,ALDH2a
+submergence,abiotic stress → submergence,disease resistance,biotic stress → disease resistance,1,0,OS-ACS5
+submergence,abiotic stress → submergence,hormones (any),hormones,1,0,OSISAP1
+sugar,metabolism → sugar,cell wall,metabolism → cell wall,1,0,OsINV2
+sugar,metabolism → sugar,chloroplast and photosynthesis,metabolism → chloroplast and photosynthesis,1,0,OsMST7
+sugar,metabolism → sugar,disease resistance,biotic stress → disease resistance,1,0,OsSWEET15
+sugar,metabolism → sugar,ethylene,hormones → ethylene,1,0,OsCKT1
+signalling (any),signalling,gibberellin,hormones → gibberellin,1,0,OsbZIP23
+symbiosis and beneficial microbes,symbiosis and beneficial microbes,disease resistance,biotic stress → disease resistance,1,0,NBS-LRR
+symbiosis and beneficial microbes,symbiosis and beneficial microbes,hormones (any),hormones,1,0,OsCBP
+symbiosis and beneficial microbes,symbiosis and beneficial microbes,micronutrients,nutrient uptake → micronutrients,1,0,OsPht1
+symbiosis and beneficial microbes,symbiosis and beneficial microbes,nutrient uptake (any),nutrient uptake,1,0,OsPht1
+symbiosis and beneficial microbes,symbiosis and beneficial microbes,phosphate,nutrient uptake → phosphate,1,0,OsPht1
+symbiosis and beneficial microbes,symbiosis and beneficial microbes,transport (any),transport,1,0,OsPht1
+tillering,growth and development → tillering,abscisic acid,hormones → abscisic acid,1,0,OsEATB
+tillering,growth and development → tillering,auxin,hormones → auxin,1,0,OsIAA17q5
+tillering,growth and development → tillering,cell wall,metabolism → cell wall,1,0,OsINV2
+stomata,growth and development → stomata,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ9
+growth and development (any),growth and development,ethylene,hormones → ethylene,1,0,OsNAS3
+growth and development (any),growth and development,fungal disease,biotic stress → disease resistance → fungal disease,1,0,RC24
+growth and development (any),growth and development,heading date,reproduction → heading date,1,0,OsMFT2
+growth and development (any),growth and development,micronutrients,nutrient uptake → micronutrients,1,0,OsNramp6
+heading date,reproduction → heading date,auxin,hormones → auxin,1,0,HOX12
+grain size,"seed, grain and yield → grain size",auxin,hormones → auxin,1,0,OsCOI1b
+abiotic stress (any),abiotic stress,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGER4
+UV and high light,abiotic stress → UV and high light,hormones (any),hormones,1,0,YPD1
+abiotic stress (any),abiotic stress,micronutrients,nutrient uptake → micronutrients,1,0,SD8
+abiotic stress (any),abiotic stress,nutrient uptake (any),nutrient uptake,1,0,SD8
+RNA processing and editing,cell biology → RNA processing and editing,hormones (any),hormones,1,0,OsSPL3
+abiotic stress (any),abiotic stress,ethylene,hormones → ethylene,1,0,OsNAS3
+autophagy and protein degradation,cell biology → autophagy and protein degradation,micronutrients,nutrient uptake → micronutrients,1,0,OsNIP1
+auxin,hormones → auxin,DNA repair and recombination,cell biology → DNA repair and recombination,1,0,OHK4
+auxin,hormones → auxin,abscisic acid,hormones → abscisic acid,1,0,TDD1
+auxin,hormones → auxin,brassinosteroid,hormones → brassinosteroid,1,0,OsbHLH153
+abiotic stress (any),abiotic stress,flower and spikelet development,reproduction → flower and spikelet development,1,0,PHYC
+abscisic acid,hormones → abscisic acid,micronutrients,nutrient uptake → micronutrients,1,0,ZFP252
+yield,"seed, grain and yield → yield",brassinosteroid,hormones → brassinosteroid,1,0,OsPPKL3
+yield,"seed, grain and yield → yield",cell wall,metabolism → cell wall,1,0,OsINV2
+transport (any),transport,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,OsVIT1
+transport (any),transport,phosphate,nutrient uptake → phosphate,1,0,MYB61
+disease resistance,biotic stress → disease resistance,gibberellin,hormones → gibberellin,1,0,CIGR2
+disease resistance,biotic stress → disease resistance,heading date,reproduction → heading date,1,0,OsMFT2
+abscisic acid,hormones → abscisic acid,heading date,reproduction → heading date,1,0,OsMFT2
+abscisic acid,hormones → abscisic acid,jasmonate,hormones → jasmonate,1,0,OsWRKY24
+abiotic stress (any),abiotic stress,heading date,reproduction → heading date,1,0,OsCCT38
+transport (any),transport,auxin,hormones → auxin,1,0,HAZ1
+transport (any),transport,brassinosteroid,hormones → brassinosteroid,1,0,OsG6PDH5
+transport (any),transport,"epidermis, cuticle and wax","growth and development → epidermis, cuticle and wax",1,0,OsZIP4
+transport (any),transport,flower and spikelet development,reproduction → flower and spikelet development,1,0,OsJAZ9
+transport (any),transport,fungal disease,biotic stress → disease resistance → fungal disease,1,0,OsGER4
+yield,"seed, grain and yield → yield",ethylene,hormones → ethylene,1,0,OsARD4
+yield,"seed, grain and yield → yield",gibberellin,hormones → gibberellin,1,0,OsbZIP23
+vascular development,growth and development → vascular development,nutrient uptake (any),nutrient uptake,1,0,OsABCC7
+virus disease,biotic stress → disease resistance → virus disease,metabolism (any),metabolism,1,0,OsARF17
+virus disease,biotic stress → disease resistance → virus disease,mitochondria and respiration,metabolism → mitochondria and respiration,1,0,OsHIR3
+virus disease,biotic stress → disease resistance → virus disease,transport (any),transport,1,0,OsACBP5

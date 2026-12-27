@@ -1,0 +1,13 @@
+rice_master 2026-11-30   pid 223783   started 2026-12-07 17:23   updated 11:30:56
+pipeline options: --llm-model qwen2.5:14b
+
+  #   stage         state     time              log
+  1   pipeline      skipped                     logs/1_pipeline.log
+  2   contribution  skipped                     logs/2_contribution.log
+  3   ensemble      skipped                     logs/3_ensemble.log
+  4   layer2        skipped                     logs/4_layer2.log
+  5   final         done      0h 02m            logs/5_final.log
+  6   omicscheck    done      17h 59m           logs/6_omicscheck.log
+  7   figures       done      0h 03m            logs/7_figures.log
+  8   examples      done      0h 01m            logs/8_examples.log
+  9   sourcedata    done      0h 00m            logs/9_sourcedata.log

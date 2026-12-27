@@ -1,0 +1,37 @@
+2026-11-30 12:45:30: step train, no message for 40 min, CPU 14.0 cores busy, this run uses 3.7 GB, 28.5 GB free of 33.7 GB
+
+--- thread MainThread (the pipeline itself)
+  File "/home/duke/rice_pipeline/rice_pipeline.py", line 8829, in <module>
+    sys.exit(main())
+  File "/home/duke/rice_pipeline/rice_pipeline.py", line 8806, in main
+    runners[step](args)
+  File "/home/duke/rice_pipeline/rice_pipeline.py", line 2266, in run_train
+    final = ExpressionHead(args).fit(features[chosen][rows], Y)  # refit on every measured gene
+  File "/home/duke/rice_pipeline/rice_pipeline.py", line 2144, in fit
+    self.mlp.fit(self.scaler.fit_transform(X), target.ravel() if target.shape[1] == 1 else target)
+  File "/home/duke/miniconda3/envs/rice/lib/python3.12/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/home/duke/miniconda3/envs/rice/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py", line 853, in fit
+    return self._fit(X, y, sample_weight=sample_weight, incremental=False)
+  File "/home/duke/miniconda3/envs/rice/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py", line 512, in _fit
+    self._fit_stochastic(
+  File "/home/duke/miniconda3/envs/rice/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py", line 725, in _fit_stochastic
+    batch_loss, coef_grads, intercept_grads = self._backprop(
+  File "/home/duke/miniconda3/envs/rice/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py", line 351, in _backprop
+    loss = LOSS_FUNCTIONS[loss_func_name](y, activations[-1], sample_weight)
+  File "/home/duke/miniconda3/envs/rice/lib/python3.12/site-packages/sklearn/neural_network/_base.py", line 188, in squared_loss
+    0.5 * np.average((y_true - y_pred) ** 2, weights=sample_weight, axis=0).mean()
+
+--- thread status heartbeat
+  File "/home/duke/miniconda3/envs/rice/lib/python3.12/threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+  File "/home/duke/miniconda3/envs/rice/lib/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "/home/duke/miniconda3/envs/rice/lib/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/duke/rice_pipeline/rice_pipeline.py", line 449, in _beat
+    self.check_health()
+  File "/home/duke/rice_pipeline/rice_pipeline.py", line 482, in check_health
+    f"{_gb(mem.get('total'))}\n\n" + _stack_dump(), encoding="utf-8")
+  File "/home/duke/rice_pipeline/rice_pipeline.py", line 401, in _stack_dump
+    out.append("".join(traceback.format_stack(frames[tid])))

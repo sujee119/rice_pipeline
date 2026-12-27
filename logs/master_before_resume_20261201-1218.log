@@ -1,0 +1,16 @@
+nohup: ignoring input
+rice_master 2026-11-30  2026-11-30 11:17  in /home/duke/rice_pipeline
+python: conda env rice   R: conda env renv   pipeline options: --llm-model qwen2.5:14b
+stage 1 starts at the pipeline's train step
+categories: 77 in data/function_categories.tsv (with groups and parents)
+second-layer rules: 183 in data/layer2_rules.tsv
+  rice_layer2 2026-11-20 with rice_pipeline 2026-11-13f
+  data/layer2_rules.tsv: 183 rules; usable 59 pair + 124 single for 56 targets (categories: data/function_categories.tsv, 77)
+  Whether each category gets a first-layer score (25+ known genes) shows only after rice_ensemble.py.
+input check -> logs/0_check.log;  free disk: 267G
+[11:17] stage 1/9 pipeline ...   (log: logs/1_pipeline.log)
+[02:30] stage 1 pipeline: done after 15h 13m
+[02:30] stage 2/9 contribution ...   (log: logs/2_contribution.log)
+[04:13] stage 2 contribution: done after 1h 42m
+[04:13] stage 3/9 ensemble ...   (log: logs/3_ensemble.log)
+[12:08] stopped

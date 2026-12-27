@@ -1,0 +1,19 @@
+{
+  "download": 0.0,
+  "integrate": 9.4,
+  "bed": 4.2,
+  "embed": 5.1,
+  "train": 6141.0,
+  "llm-labels": 4.7,
+  "labels": 2.8,
+  "motifs": 0.4,
+  "proteins": 0.0,
+  "blast": 25.1,
+  "protein-embed": 0.4,
+  "ppi": 142.2,
+  "coexp": 622.5,
+  "function": 13576.8,
+  "cards": 33570.3,
+  "report": 130.6,
+  "export": 582.5
+}

@@ -1,0 +1,26 @@
+﻿Column,Meaning
+MSU_ID,MSU locus
+Symbol,"gene symbol from funRiceGenes (first one), if any"
+Annotation,MSU annotation of the locus
+Status,"studied (papers link it to a function), studied (no category matched), not studied, or transposon-related"
+Known_functions,"what papers already say, as general -> specific (studied genes)"
+Best_guess,"the predicted function, general -> specific (rules 3 and 4)"
+Best_guess_category,"the same, as the category's name in the categories file (CSV only, for joining tables)"
+Best_guess_level,"specific, general (fallback, rule 4), or specific (no clear signal)"
+Probability,first-layer probability of the best guess (calibrated on studied genes)
+Precision_in_testing,share of studied genes scoring at least as high that were truly known
+Lift_vs_chance,Probability / share of studied genes known for the category (1 = chance)
+Confidence,"High (>= 0.7), Call (>= 0.5), Best guess, General only, No clear signal, Not predicted"
+Runner_up,the next specific category and its probability
+Layer2,"not needed (no near-tie), consulted: same order, or consulted: changed the order"
+Other_calls,"every other call (probability >= the call line), general -> specific (probability)"
+Main_data_type,for calls: the data type that weighs most in the first layer's formula
+Evidence,"the facts behind the best guess: known genes among its co-expression partners, STRING partners, BLAST relatives, shared domains, promoter motifs and TF sites, nearby studied genes, expression"
+Model_test,"how well the best-guess category is predicted in testing (cross-validation of the first layer): AUROC, AUPRC and AUPRC of a random ranking"
+Caution,"reasons to be careful, if any"
+Abstract,all of the above in a few sentences
+Rule 1,the first layer decides; a call is a probability >= 0.5 (High >= 0.7)
+Rule 2,layer 2 only breaks near-ties (top categories within 0.05 in probability)
+Rule 3,the best guess is specific; one step narrower when that keeps >= 80% of the probability
+Rule 4,general only when the specific is very weak (probability < 0.05 or < 2.0 x chance) and the general one is not; otherwise 'No clear signal'
+Rule 5,"names general -> specific, without '(any)'"

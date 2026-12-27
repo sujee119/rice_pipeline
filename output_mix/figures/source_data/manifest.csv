@@ -1,0 +1,97 @@
+"Figure","Title","Panel","What","File","Rows","Columns"
+"FigD1_genome_overview","Figure D1: genome overview - known and predicted genes","a","genes in each group (Kind = colour of the bar)","FigD1_genome_overview__01_a.csv",8,3
+"FigD1_genome_overview","Figure D1: genome overview - known and predicted genes","b","unstudied predicted genes by the number of categories predicted for them","FigD1_genome_overview__02_b.csv",4,2
+"FigD1_genome_overview","Figure D1: genome overview - known and predicted genes","c","every call: gene, category and its probability","FigD1_genome_overview__03_c.csv",43908,3
+"FigD5_co_predicted_categories","Figure D5: categories predicted together","a","for every pair of categories: Jaccard overlap (J) and number of shared predicted genes","FigD5_co_predicted_categories__01_a.csv",2500,4
+"FigD6_literature_timeline","Figure D6: literature timeline of the studied genes","a-b","studied genes per first-paper year and cumulative %; time-split year 2018","FigD6_literature_timeline__01_a_b.csv",36,3
+"FigD7_calls_on_chromosomes","Figure D7: predicted genes along the chromosomes","a","every predicted unstudied gene: position and best call","FigD7_calls_on_chromosomes__01_a.csv",29486,6
+"FigD7_calls_on_chromosomes","Figure D7: predicted genes along the chromosomes","a (chromosomes)","chromosome lengths (Mb)","FigD7_calls_on_chromosomes__02_a_chromosomes_.csv",12,2
+"FigD8_examples_p1","Figure D8: example genes per category (learned and predicted)","table","the example genes on this page","FigD8_examples_p1__01_table.csv",34,5
+"FigD8_examples_p2","Figure D8: example genes per category (learned and predicted)","table","the example genes on this page","FigD8_examples_p2__01_table.csv",31,5
+"FigD8_examples_p3","Figure D8: example genes per category (learned and predicted)","table","the example genes on this page","FigD8_examples_p3__01_table.csv",31,5
+"FigD8_examples_p4","Figure D8: example genes per category (learned and predicted)","table","the example genes on this page","FigD8_examples_p4__01_table.csv",30,5
+"FigD8_examples_p5","Figure D8: example genes per category (learned and predicted)","table","the example genes on this page","FigD8_examples_p5__01_table.csv",33,5
+"FigD8_examples_p6","Figure D8: example genes per category (learned and predicted)","table","the example genes on this page","FigD8_examples_p6__01_table.csv",36,5
+"FigD8_examples_p7","Figure D8: example genes per category (learned and predicted)","table","the example genes on this page","FigD8_examples_p7__01_table.csv",32,5
+"FigD8_examples_p8","Figure D8: example genes per category (learned and predicted)","table","the example genes on this page","FigD8_examples_p8__01_table.csv",33,5
+"FigD8_examples_p9","Figure D8: example genes per category (learned and predicted)","table","the example genes on this page","FigD8_examples_p9__01_table.csv",14,5
+"Fig4_strict_tests","Figure 4: strict tests (new genes, later papers)","a-b","every category in each test","Fig4_strict_tests__01_a_b.csv",226,5
+"FigS2_expression_model","Figure S2: expression model (OGR vs k-mer baseline)","a","held-out genes: measured vs predicted mean expression","FigS2_expression_model__01_a.csv",16348,3
+"FigS2_expression_model","Figure S2: expression model (OGR vs k-mer baseline)","b","Pearson r per condition","FigS2_expression_model__02_b.csv",2364,7
+"FigS3_kegg_from_neighbours","Figure S3: KEGG pathways predicted from neighbours","a","new gene-pathway predictions and their precision in testing","FigS3_kegg_from_neighbours__01_a.csv",68443,4
+"FigS3_kegg_from_neighbours","Figure S3: KEGG pathways predicted from neighbours","b","pathways with the most confident new genes","FigS3_kegg_from_neighbours__02_b.csv",20,3
+"FigS4_tissue_modules","Figure S4: tissue co-expression modules","a","modules per tissue","FigS4_tissue_modules__01_a.csv",134,5
+"FigS4_tissue_modules","Figure S4: tissue co-expression modules","b","module correlation in its own tissue and in the other tissues","FigS4_tissue_modules__02_b.csv",803,4
+"FigS4_tissue_modules","Figure S4: tissue co-expression modules","c","modules per tissue and what they show","FigS4_tissue_modules__03_c.csv",24,3
+"FigE5_consensus_rules","Figure E5: single models, consensus rules and the ensemble on the known genes","a","precision and recall of each model, each consensus rule and the ensemble, all categories pooled","FigE5_consensus_rules__01_a.csv",9,8
+"FigE5_consensus_rules","Figure E5: single models, consensus rules and the ensemble on the known genes","b","the same per category","FigE5_consensus_rules__02_b.csv",684,9
+"FigD2_known_vs_predicted_p1","Figure D2: known vs predicted genes per category","a","known genes (left of 0 in the plot) and newly predicted genes (right) per category","FigD2_known_vs_predicted_p1__01_a.csv",220,3
+"FigD3_hard_categories_p1","Figure D3: which categories are hard","a-c","accuracy (AUPRC / random, AUROC), known genes, mean data coverage and status per category","FigD3_hard_categories_p1__01_a_c.csv",44,7
+"FigD3_hard_categories_p1","Figure D3: which categories are hard","d","% of the known genes that have each kind of data","FigD3_hard_categories_p1__02_d.csv",176,3
+"FigD4_category_sizes_p1","Figure D4: categories and the known-gene limit","a","known genes per category","FigD4_category_sizes_p1__01_a.csv",44,5
+"Fig2_accuracy_per_category_p1","Figure 2: accuracy per function category","d","calibration: stated probability against the share truly known, cross-fitted","Fig2_accuracy_per_category_p1__01_d.csv",33,8
+"Fig2_accuracy_per_category_p1","Figure 2: accuracy per function category","a-c","accuracy per category with 95% bootstrap intervals (lo, hi) and the share known (random)","Fig2_accuracy_per_category_p1__02_a_c.csv",44,11
+"Fig3_data_types_p1","Figure 3: data types - accuracy alone, contribution to learning and to prediction","a","model trained on one data type alone (Best = outlined)","Fig3_data_types_p1__01_a.csv",572,4
+"Fig3_data_types_p1","Figure 3: data types - accuracy alone, contribution to learning and to prediction","b-c","contribution of each data type to learning and to prediction","Fig3_data_types_p1__02_b_c.csv",528,9
+"Fig3_data_types_p1","Figure 3: data types - accuracy alone, contribution to learning and to prediction","d","median AUPRC / random over categories","Fig3_data_types_p1__03_d.csv",13,2
+"Fig3_data_types_p1","Figure 3: data types - accuracy alone, contribution to learning and to prediction","e-f","median shares over categories","Fig3_data_types_p1__04_e_f.csv",12,3
+"Fig5_scores_to_calls_p1","Figure 5: from scores to confident calls","a","precision-recall curves of the example categories (k = genes called; up to 400 points per curve)","Fig5_scores_to_calls_p1__01_a.csv",2400,5
+"Fig5_scores_to_calls_p1","Figure 5: from scores to confident calls","a (call points)","where the calls stop at each threshold","Fig5_scores_to_calls_p1__02_a_call_points_.csv",12,4
+"Fig5_scores_to_calls_p1","Figure 5: from scores to confident calls","b","unstudied genes called per category and precision band","Fig5_scores_to_calls_p1__03_b.csv",88,3
+"Fig5_scores_to_calls_p1","Figure 5: from scores to confident calls","c","recall at the call thresholds","Fig5_scores_to_calls_p1__04_c.csv",88,3
+"FigS1_label_quality_p1","Figure S1: label quality (keyword rules vs language model)","a","studied genes labelled per category, by who found them","FigS1_label_quality_p1__01_a.csv",132,3
+"FigS1_label_quality_p1","Figure S1: label quality (keyword rules vs language model)","b","agreement of keyword rules and language model per category","FigS1_label_quality_p1__02_b.csv",88,3
+"FigS5_calls_by_data_type_p1","Figure S5: which data type drove each confident call","a","confident calls per category and main data type","FigS5_calls_by_data_type_p1__01_a.csv",37,3
+"FigE1_upgraded_model_p1","Figure E1: upgraded model - every model and the ensemble","a","cross-validated accuracy of every model, per category","FigE1_upgraded_model_p1__01_a.csv",220,8
+"FigE1_upgraded_model_p1","Figure E1: upgraded model - every model and the ensemble","b","AUPRC of the ensemble minus that of the trees, per category","FigE1_upgraded_model_p1__02_b.csv",44,4
+"FigE1_upgraded_model_p1","Figure E1: upgraded model - every model and the ensemble","c","median AUPRC / random over the categories, per test and model","FigE1_upgraded_model_p1__03_c.csv",15,3
+"FigE2_unified_formula_p1","Figure E2: the unified formula of each category","a","unified formula: weight of each data type (Percent = % of the summed weights)","FigE2_unified_formula_p1__01_a.csv",528,6
+"FigE2_unified_formula_p1","Figure E2: the unified formula of each category","b","learned weight of each model in the ensemble (Percent = % of the summed weights)","FigE2_unified_formula_p1__02_b.csv",176,4
+"FigE3_ensemble_calls_p1","Figure E3: ensemble calls, model agreement, network weights","a","new genes called by the ensemble per category, by how many of the 4 models also call them on their own","FigE3_ensemble_calls_p1__01_a.csv",220,3
+"FigE3_ensemble_calls_p1","Figure E3: ensemble calls, model agreement, network weights","a (pipeline)","the pipeline's own new calls per category (the | marks)","FigE3_ensemble_calls_p1__02_a_pipeline_.csv",44,2
+"FigE3_ensemble_calls_p1","Figure E3: ensemble calls, model agreement, network weights","b","network model: weight of each data type in %","FigE3_ensemble_calls_p1__03_b.csv",528,3
+"FigE4_model_agreement_p1","Figure E4: agreement between the models (each predicting alone)","a","unstudied gene x category calls made by exactly this set of models (each model alone, probability >= 0.5)","FigE4_model_agreement_p1__01_a.csv",15,3
+"FigE4_model_agreement_p1","Figure E4: agreement between the models (each predicting alone)","b","Cohen's kappa between the models' calls, all categories pooled","FigE4_model_agreement_p1__02_b.csv",25,3
+"FigE4_model_agreement_p1","Figure E4: agreement between the models (each predicting alone)","c","new genes called per category, each model alone","FigE4_model_agreement_p1__03_c.csv",220,3
+"FigE4_model_agreement_p1","Figure E4: agreement between the models (each predicting alone)","d","Cohen's kappa per category, for every pair of models","FigE4_model_agreement_p1__04_d.csv",264,3
+"FigE6_gnn_reliance_p1","Figure E6: what the graph neural network relies on","a","AUPRC lost per category when one input of the GNN is scrambled among the held-out genes","FigE6_gnn_reliance_p1__01_a.csv",792,5
+"FigE6_gnn_reliance_p1","Figure E6: what the graph neural network relies on","b","mean over the categories","FigE6_gnn_reliance_p1__02_b.csv",18,4
+"FigL1_second_layer_gain_p1","Figure L1: second layer - what your rules add to each target","a","cross-validated AUPRC of each target with rules, first and second layer","FigL1_second_layer_gain_p1__01_a.csv",70,5
+"FigL1_second_layer_gain_p1","Figure L1: second layer - what your rules add to each target","b","AUPRC gain of the second layer with its 95% bootstrap interval, and whether it was kept","FigL1_second_layer_gain_p1__02_b.csv",35,15
+"FigL1_second_layer_gain_p1","Figure L1: second layer - what your rules add to each target","c","new-gene calls added (+) and dropped (-) by the second layer, kept targets","FigL1_second_layer_gain_p1__03_c.csv",6,3
+"FigL2_second_layer_weights_p1","Figure L2: second layer - how much each target relies on your rules","a","% of the second layer's weights per kind of input, per target","FigL2_second_layer_weights_p1__01_a.csv",93,3
+"FigL2_second_layer_weights_p1","Figure L2: second layer - how much each target relies on your rules","b","every input's learned weight (mean and SD over the 5 folds) and its %","FigL2_second_layer_weights_p1__02_b.csv",192,7
+"FigD2_known_vs_predicted_p2","Figure D2: known vs predicted genes per category","a","known genes (left of 0 in the plot) and newly predicted genes (right) per category","FigD2_known_vs_predicted_p2__01_a.csv",165,3
+"FigD3_hard_categories_p2","Figure D3: which categories are hard","a-c","accuracy (AUPRC / random, AUROC), known genes, mean data coverage and status per category","FigD3_hard_categories_p2__01_a_c.csv",32,7
+"FigD3_hard_categories_p2","Figure D3: which categories are hard","d","% of the known genes that have each kind of data","FigD3_hard_categories_p2__02_d.csv",128,3
+"FigD4_category_sizes_p2","Figure D4: categories and the known-gene limit","a","known genes per category","FigD4_category_sizes_p2__01_a.csv",33,5
+"Fig2_accuracy_per_category_p2","Figure 2: accuracy per function category","a-c","accuracy per category with 95% bootstrap intervals (lo, hi) and the share known (random)","Fig2_accuracy_per_category_p2__01_a_c.csv",32,11
+"Fig3_data_types_p2","Figure 3: data types - accuracy alone, contribution to learning and to prediction","a","model trained on one data type alone (Best = outlined)","Fig3_data_types_p2__01_a.csv",416,4
+"Fig3_data_types_p2","Figure 3: data types - accuracy alone, contribution to learning and to prediction","b-c","contribution of each data type to learning and to prediction","Fig3_data_types_p2__02_b_c.csv",384,9
+"Fig3_data_types_p2","Figure 3: data types - accuracy alone, contribution to learning and to prediction","d","median AUPRC / random over categories","Fig3_data_types_p2__03_d.csv",13,2
+"Fig3_data_types_p2","Figure 3: data types - accuracy alone, contribution to learning and to prediction","e-f","median shares over categories","Fig3_data_types_p2__04_e_f.csv",12,3
+"Fig5_scores_to_calls_p2","Figure 5: from scores to confident calls","a","precision-recall curves of the example categories (k = genes called; up to 400 points per curve)","Fig5_scores_to_calls_p2__01_a.csv",2400,5
+"Fig5_scores_to_calls_p2","Figure 5: from scores to confident calls","a (call points)","where the calls stop at each threshold","Fig5_scores_to_calls_p2__02_a_call_points_.csv",9,4
+"Fig5_scores_to_calls_p2","Figure 5: from scores to confident calls","b","unstudied genes called per category and precision band","Fig5_scores_to_calls_p2__03_b.csv",64,3
+"Fig5_scores_to_calls_p2","Figure 5: from scores to confident calls","c","recall at the call thresholds","Fig5_scores_to_calls_p2__04_c.csv",64,3
+"FigS1_label_quality_p2","Figure S1: label quality (keyword rules vs language model)","a","studied genes labelled per category, by who found them","FigS1_label_quality_p2__01_a.csv",99,3
+"FigS1_label_quality_p2","Figure S1: label quality (keyword rules vs language model)","b","agreement of keyword rules and language model per category","FigS1_label_quality_p2__02_b.csv",66,3
+"FigS5_calls_by_data_type_p2","Figure S5: which data type drove each confident call","a","confident calls per category and main data type","FigS5_calls_by_data_type_p2__01_a.csv",29,3
+"FigE1_upgraded_model_p2","Figure E1: upgraded model - every model and the ensemble","a","cross-validated accuracy of every model, per category","FigE1_upgraded_model_p2__01_a.csv",160,8
+"FigE1_upgraded_model_p2","Figure E1: upgraded model - every model and the ensemble","b","AUPRC of the ensemble minus that of the trees, per category","FigE1_upgraded_model_p2__02_b.csv",32,4
+"FigE1_upgraded_model_p2","Figure E1: upgraded model - every model and the ensemble","c","median AUPRC / random over the categories, per test and model","FigE1_upgraded_model_p2__03_c.csv",15,3
+"FigE2_unified_formula_p2","Figure E2: the unified formula of each category","a","unified formula: weight of each data type (Percent = % of the summed weights)","FigE2_unified_formula_p2__01_a.csv",384,6
+"FigE2_unified_formula_p2","Figure E2: the unified formula of each category","b","learned weight of each model in the ensemble (Percent = % of the summed weights)","FigE2_unified_formula_p2__02_b.csv",128,4
+"FigE3_ensemble_calls_p2","Figure E3: ensemble calls, model agreement, network weights","a","new genes called by the ensemble per category, by how many of the 4 models also call them on their own","FigE3_ensemble_calls_p2__01_a.csv",160,3
+"FigE3_ensemble_calls_p2","Figure E3: ensemble calls, model agreement, network weights","a (pipeline)","the pipeline's own new calls per category (the | marks)","FigE3_ensemble_calls_p2__02_a_pipeline_.csv",32,2
+"FigE3_ensemble_calls_p2","Figure E3: ensemble calls, model agreement, network weights","b","network model: weight of each data type in %","FigE3_ensemble_calls_p2__03_b.csv",384,3
+"FigE4_model_agreement_p2","Figure E4: agreement between the models (each predicting alone)","a","unstudied gene x category calls made by exactly this set of models (each model alone, probability >= 0.5)","FigE4_model_agreement_p2__01_a.csv",15,3
+"FigE4_model_agreement_p2","Figure E4: agreement between the models (each predicting alone)","b","Cohen's kappa between the models' calls, all categories pooled","FigE4_model_agreement_p2__02_b.csv",25,3
+"FigE4_model_agreement_p2","Figure E4: agreement between the models (each predicting alone)","c","new genes called per category, each model alone","FigE4_model_agreement_p2__03_c.csv",160,3
+"FigE4_model_agreement_p2","Figure E4: agreement between the models (each predicting alone)","d","Cohen's kappa per category, for every pair of models","FigE4_model_agreement_p2__04_d.csv",192,3
+"FigE6_gnn_reliance_p2","Figure E6: what the graph neural network relies on","a","AUPRC lost per category when one input of the GNN is scrambled among the held-out genes","FigE6_gnn_reliance_p2__01_a.csv",576,5
+"FigE6_gnn_reliance_p2","Figure E6: what the graph neural network relies on","b","mean over the categories","FigE6_gnn_reliance_p2__02_b.csv",18,4
+"FigL1_second_layer_gain_p2","Figure L1: second layer - what your rules add to each target","a","cross-validated AUPRC of each target with rules, first and second layer","FigL1_second_layer_gain_p2__01_a.csv",42,5
+"FigL1_second_layer_gain_p2","Figure L1: second layer - what your rules add to each target","b","AUPRC gain of the second layer with its 95% bootstrap interval, and whether it was kept","FigL1_second_layer_gain_p2__02_b.csv",21,15
+"FigL2_second_layer_weights_p2","Figure L2: second layer - how much each target relies on your rules","a","% of the second layer's weights per kind of input, per target","FigL2_second_layer_weights_p2__01_a.csv",55,3
+"FigL2_second_layer_weights_p2","Figure L2: second layer - how much each target relies on your rules","b","every input's learned weight (mean and SD over the 5 folds) and its %","FigL2_second_layer_weights_p2__02_b.csv",111,7

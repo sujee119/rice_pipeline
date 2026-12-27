@@ -1,0 +1,38 @@
+"Category","Main","Freq"
+"Embryo and Seed Development","BLAST relatives",20
+"Fertility","BLAST relatives",2
+"Growth and Development (Any)","BLAST relatives",608
+"Tillering","BLAST relatives",3
+"Growth and Development (Any)","chromosome region",522
+"Embryo and Seed Development","co-expression",31
+"Fertility","co-expression",62
+"Fungal Disease","co-expression",4
+"Growth and Development (Any)","co-expression",2151
+"Seed, Grain and Yield (Any)","co-expression",6
+"Tillering","co-expression",4
+"Growth and Development (Any)","gene/protein structure",74
+"Growth and Development (Any)","GO slim + KEGG",15
+"Growth and Development (Any)","known TF binding sites",91
+"Growth and Development (Any)","none",7
+"Growth and Development (Any)","OGR DNA embedding",464
+"Fungal Disease","promoter motifs",1
+"Growth and Development (Any)","promoter motifs",1791
+"Tillering","promoter motifs",1
+"Disease Resistance","protein domains",25
+"Embryo and Seed Development","protein domains",1
+"Fungal Disease","protein domains",24
+"Growth and Development (Any)","protein domains",1638
+"Tillering","protein domains",28
+"Embryo and Seed Development","protein embedding",1
+"Growth and Development (Any)","protein embedding",609
+"Tillering","protein embedding",1
+"Growth and Development (Any)","STRING links",17
+"Abiotic Stress (Any)","tissue co-expression",32
+"Disease Resistance","tissue co-expression",27
+"Embryo and Seed Development","tissue co-expression",102
+"Fertility","tissue co-expression",58
+"Fungal Disease","tissue co-expression",176
+"Growth and Development (Any)","tissue co-expression",11702
+"Reproduction (Any)","tissue co-expression",6
+"Seed, Grain and Yield (Any)","tissue co-expression",307
+"Tillering","tissue co-expression",12

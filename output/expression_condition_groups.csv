@@ -1,0 +1,58 @@
+﻿Type,Name,Samples,Mean_untreated_samples_compared,Example_experiments,Sample_groups
+tissue,Aleurone,4,,"SRX330497, SRX332134, SRX332135, SRX332136",
+tissue,Anther,48,,"SRX738069, SRR24639537, SRR24639534, SRR24639535, SRR24639539, SRR24639536",
+tissue,Leaf,133,,"DRX000663, DRX017635, DRX017636, DRX017637, DRX017638, DRX017639",
+tissue,Panicle,34,,"DRX000665, DRX000667, SRX477951, SRR11176816, SRR11176818, SRR11176819",
+tissue,Root,182,,"DRX000669, DRX002019, DRX002020, DRX002024, DRX002026, DRX012208",
+tissue,Seed,39,,"DRX000671, SRX732153, SRX732285, SRX732286, SRX732287, SRX732290",
+tissue,Seedling,9,,"SRR19600045, SRR19600046, SRR19600048, SRR19600050, SRR19600043, SRR19600049",
+tissue,Shoot,132,,"DRX000673, DRX012214, DRX012215, DRX012216, DRX012217, DRX012218",
+treatment,abscisic acid (Aleurone),1,1.0,SRX332134,Seed_aleurone_ABA_4h
+treatment,abscisic acid (Root),4,8.0,"DRR006635, DRR006717, DRR006633, DRR006715",Root_ABA_12h_WT; Root_ABA_3h_WT
+treatment,abscisic acid (Shoot),2,7.0,"DRR006639, DRR006721",Shoot_ABA_3h_WT
+treatment,abscisic acid + gibberellin (Aleurone),1,1.0,SRX332136,Seed_aleurone_ABA&GA_4h
+treatment,bacterial infection (Leaf),30,3.0,"SRX978709, SRX978710, SRX978711, SRX978700, SRX978701, SRX978702",Leaf_B8-12; Leaf_BLS256; Leaf_BLS279; Leaf_BXOR1; Leaf_CFBP2286; Leaf_CFBP7331 ...
+treatment,bacterial infection + fungal infection (Leaf),6,4.0,"SRX997484, SRX997485, SRX997480, SRX997481, SRX997482, SRX997483",Leaf_PXO99A_BLS256 Tal11b; Leaf_PXO99A_BLS256 Tal2a; Leaf_PXO99A_dTal280
+treatment,cadmium (Root),4,3.0,"DRX012210, DRX012211, DRX012221, DRX012222",Root_Cd_1h; Root_Cd_24h
+treatment,cadmium (Shoot),6,3.0,"DRX012216, DRX012217, DRX012224, DRX012218, DRX012219, DRX012225",Shoot_Cd_1h; Shoot_Cd_24h
+treatment,cold (Leaf),3,3.0,"SRR18827798, SRR18827800, SRR18827799",Leaf_cold_24h_WT
+treatment,cold (Root),5,5.0,"DRR006678, DRR006557, SRR26500623, SRR26500624, SRR26500622",Root_cold_6h_WT; Root_cold_24h_WT
+treatment,cold (Shoot),5,4.6,"DRR006561, DRR006684, SRR11213684, SRR11213682, SRR11213683",Shoot_cold_6h_WT; Shoot_cold_24h_WT
+treatment,cold bootingstage (Anther),3,3.0,"SRR29550614, SRR29550615, SRR29550613",Anther_cold_bootingstage_WT
+treatment,cold dseedling (Leaf),3,3.0,"SRR25884996, SRR25884995, SRR25884981",Leaf_cold_8dseedling_WT
+treatment,cold hrootsonly (Root),3,3.0,"SRR26500611, SRR26500612, SRR26500610",Root_cold_24hrootsonly_WT
+treatment,cold lowtemperature (Anther),6,3.0,"SRR24639532, SRR24639531, SRR24639533, SRR24639529, SRR24639528, SRR24639530",Anther_cold_lowtemperature_WT; Anther_cold_lowtemperature_ago1d
+treatment,drought (Leaf),15,2.6,"SRX844803, SRX844804, SRX844813, SRX844814, SRX844621, SRX844622",Leaf_Osbhlh148-DR; Leaf_Oshsfa2e-DR; Leaf_WT-DR_SRP052306; Leaf_drought_day5_WT; Leaf_drought_drought_WT; Leaf_drought_longday_WT
+treatment,drought (Panicle),4,4.0,"SRR11176818, SRR11176819, SRR11176817, SRR11176820",Panicle_drought_reproductivestage_WT
+treatment,drought (Root),14,3.7,"SRR5134066, SRR5134065, SRR5134067, SRR5134068, DRR006573, DRR006690",Root_drought_2d_WT; Root_drought_3d_WT; Root_drought_12h_WT; Root_drought_3h_WT; Root_drought_waterstress_zone1_WT; Root_drought_waterstress_zone2_WT ...
+treatment,drought (Seed),3,3.0,"SRR12073958, SRR12073957, SRR12073959",Seed_heat+drought_earlygrainfilling_WT
+treatment,drought (Seedling),3,3.0,"SRR19600043, SRR19600044, SRR19600042",Seedling_drought_drought_WT
+treatment,drought (Shoot),15,4.6,"DRR006710, DRR006577, DRR006711, DRR006694, DRR006751, DRR006750",Shoot_drought_12h_WT; Shoot_drought_3h_WT; Shoot_drought_severe_WT; Shoot_drought_24h_WT; Shoot_drought_6h_WT
+treatment,flood (Root),4,8.0,"DRR006672, DRR006548, DRR006669, DRR006545",Root_flood_12h_WT; Root_flood_1h_WT
+treatment,flood (Shoot),2,7.0,"DRR006552, DRR006673",Shoot_flood_3h_WT
+treatment,gibberellin (Aleurone),1,1.0,SRX332135,Seed_aleurone_GA_4h
+treatment,heat (Leaf),4,4.0,"SRR33313502, SRR33313518, SRR33313513, SRR33313511",Leaf_heat_30min_WT
+treatment,heat (Shoot),12,3.0,"SRR22854097, SRR22854098, SRR22854099, SRR22854094, SRR22854096, SRR22854095",Shoot_heat_30min_WT; Shoot_heat_60min_WT; Shoot_heat_24h_WT; Shoot_heat_6h_WT
+treatment,heat acute (Root),3,3.0,"SRR33246126, SRR33246134, SRR33246135",Root_heat_acute_WT
+treatment,heat flowering (Anther),3,3.0,"SRR32128835, SRR32128836, SRR32128832",Anther_heat_flowering_WT
+treatment,heat heat (Panicle),2,2.0,"SRR19600038, SRR19600039",Panicle_heat_heat_WT
+treatment,heat heat (Seedling),3,3.0,"SRR19600045, SRR19600046, SRR19600047",Seedling_heat_heat_WT
+treatment,heat mmyoungpanicle (Panicle),3,3.0,"SRR21377693, SRR21377694, SRR21377696",Panicle_heat_2mmyoungpanicle_WT
+treatment,hypoxia (Seed),3,3.0,"SRR7059295, SRR7059296, SRR7059300",Seed_hypoxia_6h_WT
+treatment,induced osh1 (Leaf),8,2.0,"DRX017635, DRX017643, DRX017638, DRX017646, DRX017636, DRX017644",Leaf_35S:OSH1_-GR+DEX; Leaf_35S:OSH1_-GR+DEX_24h; Leaf_35S:OSH1_-GR+DEX_3h; Leaf_35S:OSH1_-GR+DEX_6h
+treatment,jasmonate (Root),4,8.0,"DRR006583, DRR006647, DRR006645, DRR006581",Root_JA_12h_WT; Root_JA_3h_WT
+treatment,oscmt3a mutant (Seed),3,3.0,"SRX732287, SRX732290, SRX732292",Seed_oscmt3a_mutant
+treatment,osmotic (Root),4,8.0,"DRR006595, DRR006705, DRR006702, DRR006592",Root_osmotic_12h_WT; Root_osmotic_1h_WT
+treatment,phosphate resupply (Root),11,2.8,"SRX374435, SRX374436, SRX335924, SRX335925, SRX335926, SRX335933",Root_21d-Pi&3d+Pi; Root_21d+1hRe; Root_21d+24hRe; Root_21d+6hRe
+treatment,phosphate resupply (Shoot),9,3.0,"SRX335987, SRX335988, SRX335989, SRX335996, SRX335997, SRX335998",Shoot_21d+1hRe; Shoot_21d+24hRe; Shoot_21d+6hRe
+treatment,phosphate starvation (Root),39,2.8,"SRX335915, SRX335916, SRX335917, SRX335954, SRX335955, SRX335956",Root_1h-Pi; Root_24h-Pi; Root_6h-Pi; Root_-Pi_0day; Root_-Pi_22day; Root_3d-Pi ...
+treatment,phosphate starvation (Shoot),27,3.0,"SRX335978, SRX335979, SRX335980, SRX336017, SRX336018, SRX336019",Shoot_1h-Pi; Shoot_24h-Pi; Shoot_6h-Pi; Shoot_3d-Pi; Shoot_7d-Pi; Shoot_21d+1h-Pi ...
+treatment,pi9 (Leaf),1,2.0,SRX235863,Leaf_T6-Pi9-R
+treatment,pizt-11 (Leaf),1,2.0,SRX235862,Leaf_T6-PiZt-11-R
+treatment,resistant vs susceptible reaction (Leaf),2,1.0,"SRX235858, SRX235860",Leaf_T2-PiZt-11-R; Leaf_T4-PiZt-11-R
+treatment,salt (Leaf),6,3.0,"SRR26772170, SRR26772171, SRR26772172, SRR26772169, SRR26772168, SRR26772167",Leaf_salt_12h_WT; Leaf_salt_24h_WT
+treatment,salt (Root),18,4.5,"SRR19786654, SRR19786646, SRR19786662, SRR19786658, SRR19786642, SRR19786650",Root_salt_1h_WT; Root_salt_1h_aoc; Root_salt_6h_WT; Root_salt_6h_aoc; Root_salt_72h_WT; Root_salt_72h_aoc
+treatment,salt (Shoot),6,3.0,"SRR8848643, SRR8848651, SRR8848652, SRR8848648, SRR8848647, SRR8848649",Shoot_salt_24h_WT; Shoot_salt_6h_WT
+treatment,salt germination (Seed),3,3.0,"SRR21416602, SRR21416601, SRR21416603",Seed_salt_germination_WT
+treatment,spin1i-1 (Leaf),1,2.0,SRX235864,Leaf_T6-Spin1i-1-R
+treatment,submergence (Leaf),5,3.0,"SRR15328210, SRR15328211, SRR15328221, SRR15328222, SRR15328223",Leaf_submergence_1d_WT; Leaf_submergence_3d_WT

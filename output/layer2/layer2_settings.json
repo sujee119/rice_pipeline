@@ -1,0 +1,17 @@
+{
+ "version": "2026-11-20",
+ "rules": "data/layer2_rules.tsv",
+ "min_gain": 0.005,
+ "min_support": 0.95,
+ "boot": 1000,
+ "seed": 0,
+ "folds": "the first layer's folds (ensemble_folds.csv)",
+ "call_precision": 0.5,
+ "hierarchy": true,
+ "targets": 56,
+ "kept": [
+  "drought",
+  "flower and spikelet development",
+  "yield"
+ ]
+}

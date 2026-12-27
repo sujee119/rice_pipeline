@@ -1,0 +1,7 @@
+__pycache__/
+*:Zone.Identifier
+~$*
+*.docx
+figure_renumbering_spec.md
+manuscript_figures/supplementary_legends.tsv
+manuscript_figures/tables/

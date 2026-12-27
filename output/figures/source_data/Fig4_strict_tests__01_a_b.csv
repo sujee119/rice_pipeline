@@ -1,0 +1,227 @@
+"Category","Kind","Test","AUROC","AUPRC_vs_random"
+"abiotic stress (any)","Cross-validation","5-fold cross-validation",0.5204,1.08
+"abiotic stress (any)","No known relative","cross-validation, genes without a known relative",0.5481,1.11
+"abiotic stress (any)","Time split","papers up to 2018 -> genes first published after 2018",0.5116,1.05
+"drought","Cross-validation","5-fold cross-validation",0.5154,1.06
+"drought","No known relative","cross-validation, genes without a known relative",0.5138,1.06
+"drought","Time split","papers up to 2018 -> genes first published after 2018",0.5053,1.17
+"salt","Cross-validation","5-fold cross-validation",0.496,0.98
+"salt","No known relative","cross-validation, genes without a known relative",0.5049,1
+"salt","Time split","papers up to 2018 -> genes first published after 2018",0.5184,1.05
+"cold","Cross-validation","5-fold cross-validation",0.5747,1.38
+"cold","No known relative","cross-validation, genes without a known relative",0.499,1.06
+"cold","Time split","papers up to 2018 -> genes first published after 2018",0.583,1.49
+"heat","Cross-validation","5-fold cross-validation",0.5803,1.49
+"heat","No known relative","cross-validation, genes without a known relative",0.4977,1
+"heat","Time split","papers up to 2018 -> genes first published after 2018",0.5662,2.61
+"submergence","Cross-validation","5-fold cross-validation",0.8002,12.42
+"submergence","No known relative","cross-validation, genes without a known relative",0.7706,12.98
+"submergence","Time split","papers up to 2018 -> genes first published after 2018",0.6,25.29
+"oxidative stress","Cross-validation","5-fold cross-validation",0.4945,1.03
+"oxidative stress","No known relative","cross-validation, genes without a known relative",0.4591,0.93
+"oxidative stress","Time split","papers up to 2018 -> genes first published after 2018",0.4547,0.93
+"toxic metals","Cross-validation","5-fold cross-validation",0.7054,2.51
+"toxic metals","No known relative","cross-validation, genes without a known relative",0.5876,1.44
+"toxic metals","Time split","papers up to 2018 -> genes first published after 2018",0.6161,2.21
+"UV and high light","Cross-validation","5-fold cross-validation",0.688,3.12
+"UV and high light","No known relative","cross-validation, genes without a known relative",0.6464,3.82
+"biotic stress (any)","Cross-validation","5-fold cross-validation",0.5168,1.06
+"biotic stress (any)","No known relative","cross-validation, genes without a known relative",0.5009,1.03
+"biotic stress (any)","Time split","papers up to 2018 -> genes first published after 2018",0.497,1.06
+"disease resistance","Cross-validation","5-fold cross-validation",0.5673,1.38
+"disease resistance","No known relative","cross-validation, genes without a known relative",0.5108,1.03
+"disease resistance","Time split","papers up to 2018 -> genes first published after 2018",0.5621,1.52
+"fungal disease","Cross-validation","5-fold cross-validation",0.596,1.8
+"fungal disease","No known relative","cross-validation, genes without a known relative",0.5587,1.41
+"fungal disease","Time split","papers up to 2018 -> genes first published after 2018",0.6161,1.6
+"bacterial disease","Cross-validation","5-fold cross-validation",0.5945,1.85
+"bacterial disease","No known relative","cross-validation, genes without a known relative",0.5057,1.6
+"bacterial disease","Time split","papers up to 2018 -> genes first published after 2018",0.6551,2.26
+"virus disease","Cross-validation","5-fold cross-validation",0.5389,3.9
+"virus disease","No known relative","cross-validation, genes without a known relative",0.3024,0.74
+"insect resistance","Cross-validation","5-fold cross-validation",0.6981,2.55
+"insect resistance","No known relative","cross-validation, genes without a known relative",0.6061,1.49
+"insect resistance","Time split","papers up to 2018 -> genes first published after 2018",0.6853,2.57
+"symbiosis and beneficial microbes","Cross-validation","5-fold cross-validation",0.8453,20.29
+"symbiosis and beneficial microbes","No known relative","cross-validation, genes without a known relative",0.7235,2.41
+"symbiosis and beneficial microbes","Time split","papers up to 2018 -> genes first published after 2018",0.8177,8.4
+"growth and development (any)","Cross-validation","5-fold cross-validation",0.5298,1.11
+"growth and development (any)","No known relative","cross-validation, genes without a known relative",0.4945,1.03
+"growth and development (any)","Time split","papers up to 2018 -> genes first published after 2018",0.5016,1.05
+"plant height","Cross-validation","5-fold cross-validation",0.5604,1.25
+"plant height","No known relative","cross-validation, genes without a known relative",0.5675,1.23
+"plant height","Time split","papers up to 2018 -> genes first published after 2018",0.531,1.2
+"tillering","Cross-validation","5-fold cross-validation",0.593,2.56
+"tillering","No known relative","cross-validation, genes without a known relative",0.5167,1.19
+"tillering","Time split","papers up to 2018 -> genes first published after 2018",0.5872,1.89
+"plant architecture","Cross-validation","5-fold cross-validation",0.6025,1.71
+"plant architecture","No known relative","cross-validation, genes without a known relative",0.5548,1.26
+"plant architecture","Time split","papers up to 2018 -> genes first published after 2018",0.573,1.54
+"leaf shape","Cross-validation","5-fold cross-validation",0.5399,1.13
+"leaf shape","No known relative","cross-validation, genes without a known relative",0.5185,1.04
+"leaf shape","Time split","papers up to 2018 -> genes first published after 2018",0.5838,1.89
+"senescence","Cross-validation","5-fold cross-validation",0.5757,1.64
+"senescence","No known relative","cross-validation, genes without a known relative",0.5114,1.15
+"senescence","Time split","papers up to 2018 -> genes first published after 2018",0.5632,1.17
+"root","Cross-validation","5-fold cross-validation",0.5314,1.18
+"root","No known relative","cross-validation, genes without a known relative",0.4821,1.07
+"root","Time split","papers up to 2018 -> genes first published after 2018",0.5326,1.23
+"root hair","Cross-validation","5-fold cross-validation",0.5779,1.57
+"root hair","No known relative","cross-validation, genes without a known relative",0.5362,1.34
+"root hair","Time split","papers up to 2018 -> genes first published after 2018",0.5208,1.11
+"meristem","Cross-validation","5-fold cross-validation",0.6295,1.7
+"meristem","No known relative","cross-validation, genes without a known relative",0.5486,1.32
+"meristem","Time split","papers up to 2018 -> genes first published after 2018",0.5724,1.43
+"cell division and cell cycle","Cross-validation","5-fold cross-validation",0.5139,1.17
+"cell division and cell cycle","No known relative","cross-validation, genes without a known relative",0.4891,1.07
+"cell division and cell cycle","Time split","papers up to 2018 -> genes first published after 2018",0.5273,1.53
+"cell elongation and expansion","Cross-validation","5-fold cross-validation",0.5221,1.15
+"cell elongation and expansion","No known relative","cross-validation, genes without a known relative",0.4995,1.08
+"cell elongation and expansion","Time split","papers up to 2018 -> genes first published after 2018",0.5184,1.16
+"vascular development","Cross-validation","5-fold cross-validation",0.6711,2.47
+"vascular development","No known relative","cross-validation, genes without a known relative",0.5339,1.1
+"vascular development","Time split","papers up to 2018 -> genes first published after 2018",0.6724,1.82
+"stomata","Cross-validation","5-fold cross-validation",0.5106,1.27
+"stomata","No known relative","cross-validation, genes without a known relative",0.4162,0.85
+"stomata","Time split","papers up to 2018 -> genes first published after 2018",0.561,2.51
+"epidermis, cuticle and wax","Cross-validation","5-fold cross-validation",0.6706,4.04
+"epidermis, cuticle and wax","No known relative","cross-validation, genes without a known relative",0.5,1.46
+"epidermis, cuticle and wax","Time split","papers up to 2018 -> genes first published after 2018",0.5182,1.23
+"programmed cell death","Cross-validation","5-fold cross-validation",0.5231,1.17
+"programmed cell death","No known relative","cross-validation, genes without a known relative",0.5254,1.33
+"programmed cell death","Time split","papers up to 2018 -> genes first published after 2018",0.4915,1.05
+"reproduction (any)","Cross-validation","5-fold cross-validation",0.5613,1.25
+"reproduction (any)","No known relative","cross-validation, genes without a known relative",0.5402,1.2
+"reproduction (any)","Time split","papers up to 2018 -> genes first published after 2018",0.5607,1.19
+"heading date","Cross-validation","5-fold cross-validation",0.6958,2.58
+"heading date","No known relative","cross-validation, genes without a known relative",0.5803,1.39
+"heading date","Time split","papers up to 2018 -> genes first published after 2018",0.6792,3.15
+"flower and spikelet development","Cross-validation","5-fold cross-validation",0.666,2.93
+"flower and spikelet development","No known relative","cross-validation, genes without a known relative",0.5606,1.81
+"flower and spikelet development","Time split","papers up to 2018 -> genes first published after 2018",0.5307,1.16
+"fertility","Cross-validation","5-fold cross-validation",0.6413,2.23
+"fertility","No known relative","cross-validation, genes without a known relative",0.5798,1.8
+"fertility","Time split","papers up to 2018 -> genes first published after 2018",0.6241,3.04
+"female organs and fertilization","Cross-validation","5-fold cross-validation",0.7676,12.05
+"female organs and fertilization","No known relative","cross-validation, genes without a known relative",0.6531,1.47
+"female organs and fertilization","Time split","papers up to 2018 -> genes first published after 2018",0.457,1
+"seed setting","Cross-validation","5-fold cross-validation",0.4966,1
+"seed setting","No known relative","cross-validation, genes without a known relative",0.4968,1.01
+"seed setting","Time split","papers up to 2018 -> genes first published after 2018",0.4573,1.17
+"seed, grain and yield (any)","Cross-validation","5-fold cross-validation",0.5329,1.14
+"seed, grain and yield (any)","No known relative","cross-validation, genes without a known relative",0.5093,1.11
+"seed, grain and yield (any)","Time split","papers up to 2018 -> genes first published after 2018",0.5032,1.09
+"yield","Cross-validation","5-fold cross-validation",0.5148,1.12
+"yield","No known relative","cross-validation, genes without a known relative",0.5383,1.24
+"yield","Time split","papers up to 2018 -> genes first published after 2018",0.4879,1.04
+"panicle and grain number","Cross-validation","5-fold cross-validation",0.5929,1.51
+"panicle and grain number","No known relative","cross-validation, genes without a known relative",0.5486,1.36
+"panicle and grain number","Time split","papers up to 2018 -> genes first published after 2018",0.5381,1.19
+"grain size","Cross-validation","5-fold cross-validation",0.5472,1.17
+"grain size","No known relative","cross-validation, genes without a known relative",0.5143,1.12
+"grain size","Time split","papers up to 2018 -> genes first published after 2018",0.5419,1.17
+"grain quality","Cross-validation","5-fold cross-validation",0.559,1.48
+"grain quality","No known relative","cross-validation, genes without a known relative",0.4967,1.08
+"grain quality","Time split","papers up to 2018 -> genes first published after 2018",0.5619,1.38
+"embryo and seed development","Cross-validation","5-fold cross-validation",0.6292,5.61
+"embryo and seed development","No known relative","cross-validation, genes without a known relative",0.5283,1.91
+"embryo and seed development","Time split","papers up to 2018 -> genes first published after 2018",0.6001,6.42
+"germination and dormancy","Cross-validation","5-fold cross-validation",0.5608,1.36
+"germination and dormancy","No known relative","cross-validation, genes without a known relative",0.5623,1.56
+"germination and dormancy","Time split","papers up to 2018 -> genes first published after 2018",0.5251,1.23
+"hormones (any)","Cross-validation","5-fold cross-validation",0.5419,1.16
+"hormones (any)","No known relative","cross-validation, genes without a known relative",0.5266,1.12
+"hormones (any)","Time split","papers up to 2018 -> genes first published after 2018",0.538,1.21
+"signalling (any)","Cross-validation","5-fold cross-validation",0.5015,1.04
+"signalling (any)","No known relative","cross-validation, genes without a known relative",0.4963,1
+"signalling (any)","Time split","papers up to 2018 -> genes first published after 2018",0.503,1.03
+"auxin","Cross-validation","5-fold cross-validation",0.6983,3.91
+"auxin","No known relative","cross-validation, genes without a known relative",0.5988,1.75
+"auxin","Time split","papers up to 2018 -> genes first published after 2018",0.6419,4.55
+"gibberellin","Cross-validation","5-fold cross-validation",0.6345,1.78
+"gibberellin","No known relative","cross-validation, genes without a known relative",0.5946,1.39
+"gibberellin","Time split","papers up to 2018 -> genes first published after 2018",0.6347,3.09
+"brassinosteroid","Cross-validation","5-fold cross-validation",0.6675,4.45
+"brassinosteroid","No known relative","cross-validation, genes without a known relative",0.4953,1.03
+"brassinosteroid","Time split","papers up to 2018 -> genes first published after 2018",0.636,6.13
+"abscisic acid","Cross-validation","5-fold cross-validation",0.516,1.19
+"abscisic acid","No known relative","cross-validation, genes without a known relative",0.4614,0.92
+"abscisic acid","Time split","papers up to 2018 -> genes first published after 2018",0.5207,1.9
+"jasmonate","Cross-validation","5-fold cross-validation",0.6043,1.45
+"jasmonate","No known relative","cross-validation, genes without a known relative",0.5497,1.24
+"jasmonate","Time split","papers up to 2018 -> genes first published after 2018",0.5924,1.56
+"salicylic acid","Cross-validation","5-fold cross-validation",0.6091,1.75
+"salicylic acid","No known relative","cross-validation, genes without a known relative",0.4927,1.16
+"salicylic acid","Time split","papers up to 2018 -> genes first published after 2018",0.5681,1.49
+"ethylene","Cross-validation","5-fold cross-validation",0.6989,3.56
+"ethylene","No known relative","cross-validation, genes without a known relative",0.583,1.62
+"ethylene","Time split","papers up to 2018 -> genes first published after 2018",0.6016,2.85
+"cytokinin","Cross-validation","5-fold cross-validation",0.6012,6.82
+"cytokinin","No known relative","cross-validation, genes without a known relative",0.4844,2.45
+"cytokinin","Time split","papers up to 2018 -> genes first published after 2018",0.4457,12.94
+"strigolactone","Cross-validation","5-fold cross-validation",0.5559,1.91
+"strigolactone","No known relative","cross-validation, genes without a known relative",0.5169,2.56
+"strigolactone","Time split","papers up to 2018 -> genes first published after 2018",0.7171,2.59
+"calcium signalling","Cross-validation","5-fold cross-validation",0.6884,8.18
+"calcium signalling","No known relative","cross-validation, genes without a known relative",0.5067,1.36
+"calcium signalling","Time split","papers up to 2018 -> genes first published after 2018",0.6408,23.75
+"light signalling and circadian clock","Cross-validation","5-fold cross-validation",0.7427,4.86
+"light signalling and circadian clock","No known relative","cross-validation, genes without a known relative",0.6884,3.35
+"light signalling and circadian clock","Time split","papers up to 2018 -> genes first published after 2018",0.4804,1.19
+"transport (any)","Cross-validation","5-fold cross-validation",0.6785,2.37
+"transport (any)","No known relative","cross-validation, genes without a known relative",0.5853,1.37
+"transport (any)","Time split","papers up to 2018 -> genes first published after 2018",0.6624,2.98
+"metabolism (any)","Cross-validation","5-fold cross-validation",0.5033,1.06
+"metabolism (any)","No known relative","cross-validation, genes without a known relative",0.4584,0.93
+"metabolism (any)","Time split","papers up to 2018 -> genes first published after 2018",0.4602,0.99
+"chloroplast and photosynthesis","Cross-validation","5-fold cross-validation",0.5628,1.24
+"chloroplast and photosynthesis","No known relative","cross-validation, genes without a known relative",0.5399,1.16
+"chloroplast and photosynthesis","Time split","papers up to 2018 -> genes first published after 2018",0.5276,1.29
+"mitochondria and respiration","Cross-validation","5-fold cross-validation",0.7692,7.89
+"mitochondria and respiration","No known relative","cross-validation, genes without a known relative",0.696,4.73
+"mitochondria and respiration","Time split","papers up to 2018 -> genes first published after 2018",0.7614,6.77
+"sugar","Cross-validation","5-fold cross-validation",0.5895,1.55
+"sugar","No known relative","cross-validation, genes without a known relative",0.4989,1.11
+"sugar","Time split","papers up to 2018 -> genes first published after 2018",0.5981,1.35
+"cell wall","Cross-validation","5-fold cross-validation",0.6518,2.05
+"cell wall","No known relative","cross-validation, genes without a known relative",0.586,1.28
+"cell wall","Time split","papers up to 2018 -> genes first published after 2018",0.6266,1.58
+"lipids and fatty acids","Cross-validation","5-fold cross-validation",0.775,7.87
+"lipids and fatty acids","No known relative","cross-validation, genes without a known relative",0.6386,1.81
+"lipids and fatty acids","Time split","papers up to 2018 -> genes first published after 2018",0.7897,4.9
+"flavonoids and secondary metabolites","Cross-validation","5-fold cross-validation",0.7695,11.65
+"flavonoids and secondary metabolites","No known relative","cross-validation, genes without a known relative",0.6057,6.13
+"flavonoids and secondary metabolites","Time split","papers up to 2018 -> genes first published after 2018",0.6047,2.8
+"nutrient uptake (any)","Cross-validation","5-fold cross-validation",0.6564,2.04
+"nutrient uptake (any)","No known relative","cross-validation, genes without a known relative",0.5004,1.04
+"nutrient uptake (any)","Time split","papers up to 2018 -> genes first published after 2018",0.6352,3.34
+"nitrogen","Cross-validation","5-fold cross-validation",0.7132,4.14
+"nitrogen","No known relative","cross-validation, genes without a known relative",0.5554,1.19
+"nitrogen","Time split","papers up to 2018 -> genes first published after 2018",0.6927,5.28
+"phosphate","Cross-validation","5-fold cross-validation",0.7082,7
+"phosphate","No known relative","cross-validation, genes without a known relative",0.4888,3.24
+"phosphate","Time split","papers up to 2018 -> genes first published after 2018",0.5698,6.5
+"micronutrients","Cross-validation","5-fold cross-validation",0.7097,3.41
+"micronutrients","No known relative","cross-validation, genes without a known relative",0.5278,1.08
+"micronutrients","Time split","papers up to 2018 -> genes first published after 2018",0.7023,6.19
+"cell biology (any)","Cross-validation","5-fold cross-validation",0.5065,1.03
+"cell biology (any)","No known relative","cross-validation, genes without a known relative",0.4758,0.93
+"cell biology (any)","Time split","papers up to 2018 -> genes first published after 2018",0.491,0.98
+"autophagy and protein degradation","Cross-validation","5-fold cross-validation",0.6488,2.84
+"autophagy and protein degradation","No known relative","cross-validation, genes without a known relative",0.557,2.77
+"autophagy and protein degradation","Time split","papers up to 2018 -> genes first published after 2018",0.6022,4.3
+"protein trafficking and ER stress","Cross-validation","5-fold cross-validation",0.565,1.24
+"protein trafficking and ER stress","No known relative","cross-validation, genes without a known relative",0.5637,1.25
+"protein trafficking and ER stress","Time split","papers up to 2018 -> genes first published after 2018",0.4851,0.98
+"epigenetics and chromatin","Cross-validation","5-fold cross-validation",0.6973,2.92
+"epigenetics and chromatin","No known relative","cross-validation, genes without a known relative",0.5975,1.67
+"epigenetics and chromatin","Time split","papers up to 2018 -> genes first published after 2018",0.6801,2.13
+"small RNAs","Cross-validation","5-fold cross-validation",0.542,1.28
+"small RNAs","No known relative","cross-validation, genes without a known relative",0.4956,1.07
+"small RNAs","Time split","papers up to 2018 -> genes first published after 2018",0.6432,3.3
+"RNA processing and editing","Cross-validation","5-fold cross-validation",0.6405,2.5
+"RNA processing and editing","No known relative","cross-validation, genes without a known relative",0.541,1.3
+"RNA processing and editing","Time split","papers up to 2018 -> genes first published after 2018",0.6137,2.04
+"DNA repair and recombination","Cross-validation","5-fold cross-validation",0.74,8.97
+"DNA repair and recombination","No known relative","cross-validation, genes without a known relative",0.6334,5.01
+"DNA repair and recombination","Time split","papers up to 2018 -> genes first published after 2018",0.7044,3.19

@@ -1,0 +1,8 @@
+{
+  "model": "esm2_t33_650M_UR50D",
+  "n_genes": 55983,
+  "gene_ids_sha1": "95e438a9b20ef8d009576a9e51b312f37f518b12",
+  "proteins_sha1": "45af471fe25715152fc97238b916e5bdb85b01e0",
+  "dim": 1280,
+  "dtype": "bf16"
+}

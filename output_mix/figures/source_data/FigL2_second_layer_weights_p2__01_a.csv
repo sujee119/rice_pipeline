@@ -1,0 +1,56 @@
+"Category","Kind","Percent"
+"Abscisic Acid","both high (pair rule)",0.1
+"Auxin","both high (pair rule)",6.2
+"Brassinosteroid","both high (pair rule)",7
+"Cell Wall","both high (pair rule)",0
+"Cytokinin","both high (pair rule)",0
+"Gibberellin","both high (pair rule)",0.8
+"Hormones (Any)","both high (pair rule)",0
+"Metabolism (Any)","both high (pair rule)",0
+"Micronutrients","both high (pair rule)",10.8
+"Nitrogen","both high (pair rule)",16
+"Phosphate","both high (pair rule)",0
+"Sugar","both high (pair rule)",5.8
+"Transport (Any)","both high (pair rule)",2.6
+"Abscisic Acid","category score",58.4
+"Autophagy and Protein Degradation","category score",23.4
+"Auxin","category score",24.6
+"Brassinosteroid","category score",22.6
+"Cell Wall","category score",12.3
+"Chloroplast and Photosynthesis","category score",7.2
+"Cytokinin","category score",38.8
+"DNA Repair and Recombination","category score",27.2
+"Ethylene","category score",20.9
+"Gibberellin","category score",29.9
+"Hormones (Any)","category score",10.9
+"Jasmonate","category score",2.1
+"Metabolism (Any)","category score",7.3
+"Micronutrients","category score",11.3
+"Mitochondria and Respiration","category score",23.6
+"Nitrogen","category score",4.4
+"Nutrient Uptake (Any)","category score",6.5
+"Phosphate","category score",27.4
+"Signalling (Any)","category score",2.6
+"Sugar","category score",54.5
+"Transport (Any)","category score",23
+"Abscisic Acid","own score",41.4
+"Autophagy and Protein Degradation","own score",76.6
+"Auxin","own score",69.2
+"Brassinosteroid","own score",70.4
+"Cell Wall","own score",87.7
+"Chloroplast and Photosynthesis","own score",92.8
+"Cytokinin","own score",61.2
+"DNA Repair and Recombination","own score",72.8
+"Ethylene","own score",79.1
+"Gibberellin","own score",69.3
+"Hormones (Any)","own score",89.1
+"Jasmonate","own score",97.9
+"Metabolism (Any)","own score",92.7
+"Micronutrients","own score",77.9
+"Mitochondria and Respiration","own score",76.4
+"Nitrogen","own score",79.6
+"Nutrient Uptake (Any)","own score",93.5
+"Phosphate","own score",72.5
+"Signalling (Any)","own score",97.4
+"Sugar","own score",39.7
+"Transport (Any)","own score",74.4
