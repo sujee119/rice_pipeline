@@ -1,4 +1,0 @@
-window,interval,category,ricepilaf_genes,our_bed_genes,our_non_te,only_in_ricepilaf,only_in_ours,calls_p50,calls_p70
-Sub1,Chr09:5900000-6900000,submergence,137,137,70,0,0,0,0
-Xa21,Chr11:20300000-21300000,disease resistance,149,149,108,0,0,5,4
-TMS5,Chr02:5900000-6900000,fertility,148,148,127,0,0,2,1
