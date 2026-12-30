@@ -1,23 +1,54 @@
 # Rice gene function prediction
 
 Predicts functions for the 55,986 rice (MSU7) gene loci from co-expression, protein, promoter,
-network and DNA-embedding evidence. This repository holds the pipeline code and the files it
-generated. Third-party data are not copied here; download them from the links below.
+network and DNA-embedding evidence.
 
-## Contents
+**This repository holds the analysis code and its configuration files only.** No data files are
+distributed here. The generated data are archived at Zenodo, and third-party inputs are linked
+below and must be downloaded from their original sources.
+
+## Results
+
+All generated data files are deposited at Zenodo under CC BY 4.0:
+
+**https://doi.org/10.5281/zenodo.25706675**
+
+The main result is the complete prediction table for all 55,986 loci — a best guess per locus with
+a calibrated probability, its supporting evidence and a short summary:
+
+| File | What it is |
+|---|---|
+| `final_predictions_all_genes.csv` | **complete predictions for all 55,986 loci** |
+| `final_predictions_all_genes.xlsx` | the same table as a workbook |
+| `final_calls.csv` | the confident calls only |
+| `final_calibration.csv` | per-category calibration and reliability |
+| `function_labels.csv` | the label set of characterized genes, by category |
+| `function_categories.tsv` | the 77 function categories |
+| `function_contribution.csv` | learning share of each evidence type, per category |
+| `function_validation.csv` | accuracy of each category under the three tests |
+| `expression_tpm.csv.gz` | gene × sample TPM matrix from the compendium |
+| `sample_metadata.csv` | the RNA-seq samples, with accessions and QC outcome |
+| `coexpression_modules.csv`, `gene_modules.csv.gz` | tissue co-expression modules |
+| `rice_gene_master_table.csv.gz` | every gene with all computed evidence |
+
+See `README.md` inside the deposit for the complete file list.
+
+## Contents of this repository
 
 | Path | What it is |
 |---|---|
-| `rice_pipeline.py`, `rice_ensemble.py`, `rice_layer2.py`, `rice_final.py`, `rice_omics_check.py`, ... | pipeline stages |
-| `rice_master.sh`, `setup_env.sh` | run all stages; build the environment |
+| `rice_pipeline.py`, `rice_ensemble.py`, `rice_layer2.py`, `rice_final.py`, `rice_contribution.py`, `rice_omics_check.py`, `rice_post_analysis.py`, `rice_source_data.py`, `rice_examples_excel.py`, `rice_clean.py` | pipeline stages |
+| `rice_master.sh` | runs all stages |
+| `setup_env.sh` | builds the conda environment |
+| `resume_cpu.sh`, `safe_stop_1230.sh`, `inspect_files.py` | run helpers |
 | `README_master.txt`, `README_v2.txt` | how to run, and what each stage writes |
-| `data/` | sample sheet, conditions, function categories, layer 2 rules, gene coordinates, and `reads.csv.gz` (expression matrix quantified here from public reads) |
-| `features/`, `ogr_embeddings/` | computed features |
-| `output/` | results; start with `output/final/`. `output/full/README.csv` describes the full lists |
-| `output_mix/` | the four-model-mix view of the results (mostly links into `output/`) |
-| `manuscript_figures/` | main and supplementary figures |
-| `ricepilaf_data/` | comparison tables made against RicePilaf |
-| `gene_module_galaxy_map.html` | interactive module map (download, then open in a browser) |
+| `data/` | configuration: sample sheet (`metadata.csv`), conditions, function categories, layer 2 rules |
+| `keywords.xlsx` | keyword rules used to read the literature |
+| `figures/pipeline_diagram.svg` | overview of the pipeline |
+| `master_pipeline_args.txt`, `master_status.txt`, `master.log` | the arguments and log of the published run |
+
+Running the pipeline writes `features/`, `output/` and `output_mix/`. Those directories are not in
+this repository; the archived copies of what they contained are at the Zenodo DOI above.
 
 ## Data to download
 
@@ -27,7 +58,7 @@ File names and locations the pipeline expects are listed at the top of `rice_pip
 |---|---|---|
 | MSU Rice Genome Annotation Project, release 7 | genome, gene models, locus information, GO slim | https://rice.uga.edu/download_osa1r7.shtml |
 | RAP-DB (IRGSP-1.0) | proteins, annotation, RAP-MSU ID table | https://rapdb.dna.naro.go.jp/download/irgsp1.html |
-| funRiceGenes | characterised genes, families, keywords, papers | https://github.com/funRiceGenes/funRiceGenes.github.io |
+| funRiceGenes | characterized genes, families, keywords, papers | https://github.com/funRiceGenes/funRiceGenes.github.io |
 | STRING 12.5, taxon 39947 | protein links | https://stringdb-downloads.org/download/protein.links.detailed.v12.5/39947.protein.links.detailed.v12.5.txt.gz |
 | | aliases | https://stringdb-downloads.org/download/protein.aliases.v12.5/39947.protein.aliases.v12.5.txt.gz |
 | | sequences | https://stringdb-downloads.org/download/protein.sequences.v12.5/39947.protein.sequences.v12.5.fa.gz |
@@ -42,15 +73,18 @@ File names and locations the pipeline expects are listed at the top of `rice_pip
 | RicePilaf | interval comparison | https://github.com/bioinfodlsu/rice-pilaf |
 | NCBI SRA, DDBJ | raw RNA-seq reads; accessions are in `data/metadata.csv` | https://www.ncbi.nlm.nih.gov/sra, https://www.ddbj.nig.ac.jp/ |
 
+KEGG does not permit bulk redistribution of its data, so KEGG-derived features are released as a
+script that rebuilds them, not as files.
+
 ## Not included
 
+- **All data files.** They are at the Zenodo DOI above, not in this repository.
 - **Figure-making scripts.** Stage 7 (`figures`) of `rice_master.sh` needs `rice_figures.R`, so the
   master script's file check will stop without it.
-- **Generated files over GitHub's 100 MB limit:** `ogr_embeddings/embeddings.npy` (439 MB) and
-  `features/esm/embeddings.npy` (287 MB). The `embed` and `protein-embed` steps rebuild them.
-- **Output tables that only reformat source databases** (papers and abstracts, keywords, UniProt, KEGG
-  links). The pipeline rebuilds them.
-- The manuscript and its supplemental text and tables.
+- **The manuscript** and its supplemental text and tables.
 - Caches, backups and temporary files.
 
-Unpack the `.csv.gz` files in `data/` and `output/` with `gunzip` before running the pipeline.
+## Licence
+
+Code in this repository is released under the MIT licence (see `LICENSE`). The deposited data are
+released under CC BY 4.0, except where a source licence restricts redistribution.
