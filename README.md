@@ -42,9 +42,11 @@ See `README.md` inside the deposit for the complete file list.
 | `setup_env.sh` | builds the conda environment |
 | `resume_cpu.sh`, `safe_stop_1230.sh`, `inspect_files.py` | run helpers |
 | `README_master.txt`, `README_v2.txt` | how to run, and what each stage writes |
-| `data/` | configuration: sample sheet (`metadata.csv`), conditions, function categories, layer 2 rules |
+| `data/` | configuration: sample sheet (`metadata.csv`), `conditions.tsv`, `function_categories.tsv` (with the dated copy of the previous version) and `layer2_rules.tsv` |
 | `keywords.xlsx` | keyword rules used to read the literature |
 | `figures/pipeline_diagram.svg` | overview of the pipeline |
+| `gene_module_galaxy_map.html` | interactive map of the co-expression modules (download, then open in a browser) |
+| `conditions_to_check.tsv`, `ricepilaf_intervals.txt` | the treatment conditions and the RicePilaf intervals used for comparison |
 | `master_pipeline_args.txt`, `master_status.txt`, `master.log` | the arguments and log of the published run |
 
 Running the pipeline writes `features/`, `output/` and `output_mix/`. Those directories are not in
