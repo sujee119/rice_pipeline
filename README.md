@@ -3,9 +3,25 @@
 Predicts functions for the 55,986 rice (MSU7) gene loci from co-expression, protein, promoter,
 network and DNA-embedding evidence.
 
-**This repository holds the analysis code and its configuration files only.** No data files are
-distributed here. The generated data are archived at Zenodo, and third-party inputs are linked
-below and must be downloaded from their original sources.
+**This repository holds the analysis code, its configuration files, and the figures, tables and
+per-panel source data of the manuscript** (in `submission/`). The bulk generated data are archived
+at Zenodo, and third-party inputs are linked below and must be downloaded from their original
+sources.
+
+## Manuscript figures, tables and source data
+
+`submission/` holds what accompanies the paper:
+
+| Path | Contents |
+|---|---|
+| `submission/main/` | the six manuscript figures as vector PDFs (Figs 2 and 4 run to two pages) |
+| `submission/supplementary/figures_pdf/` | the 25 supplementary figures as vector PDFs, 45 files with page suffixes |
+| `submission/supplementary/figures_tiff/` | the same figures as 600-dpi LZW TIFFs |
+| `submission/supplementary/tables/` | Supplementary Tables S1-S8 as CSV |
+| `submission/supplementary/source_data/` | 96 CSVs, one per figure panel, with `source_data_index.csv` mapping each to its figure and panel |
+
+Figure and table numbering matches the manuscript. The manuscript itself is not in this
+repository.
 
 ## Results
 
@@ -80,7 +96,8 @@ script that rebuilds them, not as files.
 
 ## Not included
 
-- **All data files.** They are at the Zenodo DOI above, not in this repository.
+- **The bulk data files.** They are at the Zenodo DOI above, not in this repository. The figures,
+  supplementary tables and per-panel source data are here, under `submission/`.
 - **Figure-making scripts.** Stage 7 (`figures`) of `rice_master.sh` needs `rice_figures.R`, so the
   master script's file check will stop without it.
 - **The manuscript** and its supplemental text and tables.

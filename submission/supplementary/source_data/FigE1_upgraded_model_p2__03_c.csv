@@ -1,0 +1,16 @@
+"Kind","Model","AUPRC_vs_random"
+"Cross-validation","ensemble",6.21
+"No known relative","ensemble",2.97
+"Time split","ensemble",4.105
+"Cross-validation","formula",4.95
+"No known relative","formula",2.265
+"Time split","formula",3.575
+"Cross-validation","gnn",3.27
+"No known relative","gnn",2.595
+"Time split","gnn",2.62
+"Cross-validation","network",5.775
+"No known relative","network",2.57
+"Time split","network",3.96
+"Cross-validation","trees",2.405
+"No known relative","trees",1.275
+"Time split","trees",2.695

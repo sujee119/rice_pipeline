@@ -1,0 +1,161 @@
+"Category","Model","Known_genes_tested","Share_known","AUROC","AUPRC","AUPRC_vs_random","Precision_top10"
+"Signalling (Any)","trees",1162,0.2643,0.5032,0.2727,1.03,0.3
+"Signalling (Any)","formula",1162,0.2643,0.7,0.452,1.71,0.8
+"Signalling (Any)","network",1162,0.2643,0.7083,0.4681,1.77,1
+"Signalling (Any)","gnn",1162,0.2643,0.6807,0.4348,1.65,0.5
+"Signalling (Any)","ensemble",1162,0.2643,0.7178,0.4764,1.8,0.9
+"Hormones (Any)","trees",1479,0.3364,0.5568,0.3874,1.15,0.5
+"Hormones (Any)","formula",1479,0.3364,0.7358,0.6151,1.83,0.9
+"Hormones (Any)","network",1479,0.3364,0.7454,0.6223,1.85,0.9
+"Hormones (Any)","gnn",1479,0.3364,0.6771,0.5132,1.53,0.8
+"Hormones (Any)","ensemble",1479,0.3364,0.7493,0.629,1.87,0.8
+"Cell Biology (Any)","trees",756,0.1719,0.4819,0.1621,0.94,0.1
+"Cell Biology (Any)","formula",756,0.1719,0.6682,0.3217,1.87,0.5
+"Cell Biology (Any)","network",756,0.1719,0.676,0.3247,1.89,0.6
+"Cell Biology (Any)","gnn",756,0.1719,0.6378,0.2753,1.6,0.4
+"Cell Biology (Any)","ensemble",756,0.1719,0.6815,0.335,1.95,0.6
+"Metabolism (Any)","trees",1299,0.2954,0.5799,0.3901,1.32,0.9
+"Metabolism (Any)","formula",1299,0.2954,0.7546,0.5964,2.02,0.9
+"Metabolism (Any)","network",1299,0.2954,0.7532,0.6123,2.07,1
+"Metabolism (Any)","gnn",1299,0.2954,0.7057,0.5295,1.79,0.7
+"Metabolism (Any)","ensemble",1299,0.2954,0.7618,0.6136,2.08,0.9
+"Protein Trafficking and ER Stress","trees",89,0.0202,0.5668,0.0266,1.31,0
+"Protein Trafficking and ER Stress","formula",89,0.0202,0.6863,0.0864,4.27,0.4
+"Protein Trafficking and ER Stress","network",89,0.0202,0.6332,0.0471,2.33,0
+"Protein Trafficking and ER Stress","gnn",89,0.0202,0.7078,0.05,2.47,0
+"Protein Trafficking and ER Stress","ensemble",89,0.0202,0.7324,0.0684,3.38,0.1
+"Salicylic Acid","trees",174,0.0396,0.5902,0.0686,1.73,0.3
+"Salicylic Acid","formula",174,0.0396,0.6929,0.1431,3.62,0.4
+"Salicylic Acid","network",174,0.0396,0.7165,0.1465,3.7,0.4
+"Salicylic Acid","gnn",174,0.0396,0.672,0.0966,2.44,0.2
+"Salicylic Acid","ensemble",174,0.0396,0.7244,0.1453,3.67,0.2
+"Chloroplast and Photosynthesis","trees",664,0.151,0.5517,0.1884,1.25,0.4
+"Chloroplast and Photosynthesis","formula",664,0.151,0.8001,0.5462,3.62,0.9
+"Chloroplast and Photosynthesis","network",664,0.151,0.7955,0.5479,3.63,1
+"Chloroplast and Photosynthesis","gnn",664,0.151,0.7747,0.4794,3.17,0.7
+"Chloroplast and Photosynthesis","ensemble",664,0.151,0.8063,0.5573,3.69,0.9
+"Light Signalling and Circadian Clock","trees",64,0.0146,0.666,0.0491,3.38,0.2
+"Light Signalling and Circadian Clock","formula",64,0.0146,0.5752,0.0292,2.01,0.2
+"Light Signalling and Circadian Clock","network",64,0.0146,0.6066,0.0493,3.39,0.1
+"Light Signalling and Circadian Clock","gnn",64,0.0146,0.6369,0.031,2.13,0
+"Light Signalling and Circadian Clock","ensemble",64,0.0146,0.6549,0.0543,3.73,0.1
+"Abscisic Acid","trees",347,0.0789,0.5493,0.0992,1.26,0.1
+"Abscisic Acid","formula",347,0.0789,0.7281,0.2756,3.49,0.7
+"Abscisic Acid","network",347,0.0789,0.7391,0.3066,3.88,0.8
+"Abscisic Acid","gnn",347,0.0789,0.7292,0.259,3.28,0.8
+"Abscisic Acid","ensemble",347,0.0789,0.7576,0.3196,4.05,0.8
+"Transport (Any)","trees",533,0.1212,0.6806,0.3346,2.76,0.8
+"Transport (Any)","formula",533,0.1212,0.7827,0.5009,4.13,0.8
+"Transport (Any)","network",533,0.1212,0.7757,0.5103,4.21,0.9
+"Transport (Any)","gnn",533,0.1212,0.7615,0.4758,3.93,0.9
+"Transport (Any)","ensemble",533,0.1212,0.7885,0.5145,4.24,0.9
+"Nutrient Uptake (Any)","trees",478,0.1087,0.6518,0.2554,2.35,0.7
+"Nutrient Uptake (Any)","formula",478,0.1087,0.7735,0.452,4.16,1
+"Nutrient Uptake (Any)","network",478,0.1087,0.7797,0.4906,4.51,0.9
+"Nutrient Uptake (Any)","gnn",478,0.1087,0.7309,0.3484,3.21,0.5
+"Nutrient Uptake (Any)","ensemble",478,0.1087,0.787,0.4926,4.53,0.9
+"Gibberellin","trees",204,0.0464,0.6059,0.0688,1.48,0.1
+"Gibberellin","formula",204,0.0464,0.7055,0.1703,3.67,0.4
+"Gibberellin","network",204,0.0464,0.7161,0.2127,4.58,0.8
+"Gibberellin","gnn",204,0.0464,0.6696,0.1125,2.42,0.4
+"Gibberellin","ensemble",204,0.0464,0.7344,0.2146,4.63,0.8
+"Jasmonate","trees",296,0.0673,0.6161,0.1117,1.66,0.1
+"Jasmonate","formula",296,0.0673,0.755,0.2661,3.95,0.7
+"Jasmonate","network",296,0.0673,0.774,0.3095,4.6,0.6
+"Jasmonate","gnn",296,0.0673,0.7465,0.218,3.24,0.3
+"Jasmonate","ensemble",296,0.0673,0.7842,0.314,4.66,0.7
+"Sugar","trees",107,0.0243,0.5823,0.0441,1.81,0.1
+"Sugar","formula",107,0.0243,0.6418,0.1161,4.77,0.5
+"Sugar","network",107,0.0243,0.7093,0.1342,5.51,0.7
+"Sugar","gnn",107,0.0243,0.7079,0.0727,2.99,0.1
+"Sugar","ensemble",107,0.0243,0.7278,0.1373,5.64,0.5
+"Cell Wall","trees",220,0.05,0.6809,0.1368,2.73,0.4
+"Cell Wall","formula",220,0.05,0.7843,0.2566,5.13,0.7
+"Cell Wall","network",220,0.05,0.7845,0.2694,5.38,0.6
+"Cell Wall","gnn",220,0.05,0.7467,0.209,4.18,0.5
+"Cell Wall","ensemble",220,0.05,0.7968,0.2864,5.72,0.8
+"Epigenetics and Chromatin","trees",87,0.0198,0.6231,0.0481,2.43,0.1
+"Epigenetics and Chromatin","formula",87,0.0198,0.6878,0.1106,5.59,0.4
+"Epigenetics and Chromatin","network",87,0.0198,0.6502,0.1195,6.04,0.5
+"Epigenetics and Chromatin","gnn",87,0.0198,0.7019,0.0656,3.32,0
+"Epigenetics and Chromatin","ensemble",87,0.0198,0.6789,0.1219,6.16,0.5
+"RNA Processing and Editing","trees",62,0.0141,0.6564,0.0336,2.38,0
+"RNA Processing and Editing","formula",62,0.0141,0.6367,0.1037,7.35,0.4
+"RNA Processing and Editing","network",62,0.0141,0.6766,0.0681,4.83,0.1
+"RNA Processing and Editing","gnn",62,0.0141,0.6908,0.107,7.59,0.3
+"RNA Processing and Editing","ensemble",62,0.0141,0.6977,0.0883,6.26,0.2
+"Auxin","trees",241,0.0548,0.698,0.2239,4.09,0.9
+"Auxin","formula",241,0.0548,0.7632,0.3398,6.2,0.9
+"Auxin","network",241,0.0548,0.7912,0.3669,6.69,0.7
+"Auxin","gnn",241,0.0548,0.7367,0.1684,3.07,0.2
+"Auxin","ensemble",241,0.0548,0.7934,0.3652,6.66,0.8
+"Small RNAs","trees",75,0.0171,0.5642,0.0275,1.61,0
+"Small RNAs","formula",75,0.0171,0.6471,0.0592,3.47,0.3
+"Small RNAs","network",75,0.0171,0.6774,0.1432,8.4,0.6
+"Small RNAs","gnn",75,0.0171,0.7035,0.0688,4.04,0.1
+"Small RNAs","ensemble",75,0.0171,0.686,0.1497,8.78,0.6
+"Ethylene","trees",160,0.0364,0.7191,0.2177,5.98,0.7
+"Ethylene","formula",160,0.0364,0.7695,0.3024,8.31,1
+"Ethylene","network",160,0.0364,0.7506,0.3144,8.64,1
+"Ethylene","gnn",160,0.0364,0.7373,0.1386,3.81,0.4
+"Ethylene","ensemble",160,0.0364,0.7754,0.3477,9.56,1
+"Brassinosteroid","trees",138,0.0314,0.6344,0.1654,5.27,0.5
+"Brassinosteroid","formula",138,0.0314,0.7929,0.2678,8.53,0.8
+"Brassinosteroid","network",138,0.0314,0.8058,0.3295,10.5,1
+"Brassinosteroid","gnn",138,0.0314,0.79,0.1369,4.36,0.1
+"Brassinosteroid","ensemble",138,0.0314,0.8275,0.316,10.07,0.9
+"Nitrogen","trees",146,0.0332,0.7751,0.257,7.74,0.7
+"Nitrogen","formula",146,0.0332,0.7845,0.2408,7.25,0.4
+"Nitrogen","network",146,0.0332,0.784,0.3325,10.01,0.6
+"Nitrogen","gnn",146,0.0332,0.7423,0.1707,5.14,0.5
+"Nitrogen","ensemble",146,0.0332,0.8077,0.3352,10.09,0.6
+"Mitochondria and Respiration","trees",102,0.0232,0.7845,0.1789,7.71,0.4
+"Mitochondria and Respiration","formula",102,0.0232,0.8089,0.2434,10.49,0.6
+"Mitochondria and Respiration","network",102,0.0232,0.7868,0.1922,8.28,0.4
+"Mitochondria and Respiration","gnn",102,0.0232,0.7627,0.1178,5.08,0.1
+"Mitochondria and Respiration","ensemble",102,0.0232,0.8162,0.2381,10.26,0.5
+"Micronutrients","trees",187,0.0425,0.7443,0.3212,7.55,0.9
+"Micronutrients","formula",187,0.0425,0.7711,0.3673,8.64,0.9
+"Micronutrients","network",187,0.0425,0.8125,0.4493,10.56,1
+"Micronutrients","gnn",187,0.0425,0.7628,0.2575,6.05,0.7
+"Micronutrients","ensemble",187,0.0425,0.805,0.4446,10.45,1
+"Cytokinin","trees",83,0.0189,0.6573,0.0879,4.65,0.2
+"Cytokinin","formula",83,0.0189,0.6767,0.1058,5.61,0.4
+"Cytokinin","network",83,0.0189,0.6805,0.1924,10.19,0.7
+"Cytokinin","gnn",83,0.0189,0.6594,0.0615,3.26,0.2
+"Cytokinin","ensemble",83,0.0189,0.7027,0.2052,10.87,0.7
+"Autophagy and Protein Degradation","trees",79,0.018,0.6069,0.041,2.28,0.1
+"Autophagy and Protein Degradation","formula",79,0.018,0.7137,0.1487,8.28,0.6
+"Autophagy and Protein Degradation","network",79,0.018,0.7385,0.1959,10.91,0.7
+"Autophagy and Protein Degradation","gnn",79,0.018,0.6961,0.0416,2.31,0
+"Autophagy and Protein Degradation","ensemble",79,0.018,0.735,0.2052,11.42,0.7
+"Phosphate","trees",150,0.0341,0.7219,0.2656,7.79,0.7
+"Phosphate","formula",150,0.0341,0.7392,0.3081,9.03,1
+"Phosphate","network",150,0.0341,0.7923,0.4065,11.91,0.8
+"Phosphate","gnn",150,0.0341,0.7139,0.2082,6.1,0.8
+"Phosphate","ensemble",150,0.0341,0.7895,0.3976,11.65,0.8
+"Lipids and Fatty Acids","trees",43,0.0098,0.8012,0.0812,8.3,0.1
+"Lipids and Fatty Acids","formula",43,0.0098,0.7988,0.1475,15.08,0.3
+"Lipids and Fatty Acids","network",43,0.0098,0.769,0.097,9.91,0
+"Lipids and Fatty Acids","gnn",43,0.0098,0.8217,0.0799,8.17,0.2
+"Lipids and Fatty Acids","ensemble",43,0.0098,0.8245,0.1581,16.16,0.3
+"DNA Repair and Recombination","trees",59,0.0134,0.7792,0.0988,7.36,0.1
+"DNA Repair and Recombination","formula",59,0.0134,0.8186,0.1215,9.06,0.3
+"DNA Repair and Recombination","network",59,0.0134,0.8306,0.2325,17.33,0.4
+"DNA Repair and Recombination","gnn",59,0.0134,0.865,0.2042,15.22,0.3
+"DNA Repair and Recombination","ensemble",59,0.0134,0.8632,0.2288,17.05,0.3
+"Calcium Signalling","trees",56,0.0127,0.7343,0.0927,7.28,0.1
+"Calcium Signalling","formula",56,0.0127,0.7229,0.1958,15.37,0.5
+"Calcium Signalling","network",56,0.0127,0.8053,0.215,16.88,0.4
+"Calcium Signalling","gnn",56,0.0127,0.7745,0.0941,7.39,0.4
+"Calcium Signalling","ensemble",56,0.0127,0.8305,0.2216,17.4,0.5
+"Flavonoids and Secondary Metabolites","trees",43,0.0098,0.8204,0.1115,11.41,0.2
+"Flavonoids and Secondary Metabolites","formula",43,0.0098,0.7724,0.1621,16.57,0.3
+"Flavonoids and Secondary Metabolites","network",43,0.0098,0.8067,0.164,16.77,0.3
+"Flavonoids and Secondary Metabolites","gnn",43,0.0098,0.8153,0.1687,17.25,0.3
+"Flavonoids and Secondary Metabolites","ensemble",43,0.0098,0.836,0.1885,19.28,0.4
+"Strigolactone","trees",26,0.0059,0.5697,0.0073,1.24,0
+"Strigolactone","formula",26,0.0059,0.6094,0.0098,1.66,0
+"Strigolactone","network",26,0.0059,0.7682,0.1564,26.45,0.4
+"Strigolactone","gnn",26,0.0059,0.6561,0.0136,2.29,0
+"Strigolactone","ensemble",26,0.0059,0.7543,0.1167,19.74,0.4

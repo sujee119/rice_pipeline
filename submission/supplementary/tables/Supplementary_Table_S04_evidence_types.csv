@@ -1,0 +1,13 @@
+﻿Group,Evidence type,Source,What is measured,Loci covered
+Expression,Co-expression,This compendium,50 closest partners by Pearson r across all samples,"55,801"
+Expression,Tissue co-expression,"This compendium, 6 tissues with ≥ 20 samples","Partners and Louvain modules within each tissue, batch means removed","43,926"
+Network,STRING links,"STRING v12.5, 5 channels(Szklarczyk et al., 2025)",Protein association partners with combined score ≥ 0.3,"26,958"
+Promoter,Promoter motifs,"JASPAR 2026 plants, 927 motifs(Ovek Baydar et al., 2026)","Sites from −3,000 to +200 bp of the TSS at P ≤ 10⁻⁴","55,986†"
+Promoter,Known TF binding sites,"PlantTFDB v5.0, 259 rice TF motifs(Jin et al., 2017)",Sites of characterized rice transcription factors,"55,985†"
+Promoter,DNA embedding,"OneGenome-Rice (OGR)(Qian et al., 2026)",32-kb window centered on the TSS,"55,986"
+Sequence,Protein domains,"UniProt Pfam domains and families(Paysan-Lafosse et al., 2025)",Families shared with known genes,"24,437"
+Sequence,Protein relatives,"DIAMOND against MSU7 proteins(Buchfink et al., 2015)",Relatives with ≥ 30% identity over ≥ 50% of both proteins,"37,618"
+Sequence,Protein embedding,"ESM-2, 650M parameters(Lin et al., 2023)",Mean of the last-layer embedding,"55,983"
+Sequence,Gene and protein structure,MSU7 gene models,"Length, exons, hydropathy, transmembrane helices, signal peptide, short motifs","55,986†"
+Annotation,GO slim and KEGG,"MSU GO slim from Arabidopsis homologs; KEGG(Kanehisa et al., 2025)",Annotation terms,"55,986†"
+Position,Chromosome region,MSU7 coordinates,Known genes within 100 kb,"55,986†"

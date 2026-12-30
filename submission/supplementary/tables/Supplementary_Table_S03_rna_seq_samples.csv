@@ -1,0 +1,592 @@
+﻿Accession,Study / source,Experiment name,Sample group,Batch,Variety,Tissue,Development stage,Treatment,Layout,Read length (bp),Spot number,Mapping rate
+SRX330497,v1,Seed_aleurone_Mock_4h,Seed_aleurone_Mock_4h,Aleurone | mature seed | 50 bp | single,Nipponbare,Aleurone,mature seed,ABA_0uM&GA_0uM,single,50,37488762,87.52%
+SRX332134,v1,Seed_aleurone_ABA_4h,Seed_aleurone_ABA_4h,Aleurone | mature seed | 50 bp | single,Nipponbare,Aleurone,mature seed,ABA_20uM,single,50,39794659,86.80%
+SRX332135,v1,Seed_aleurone_GA_4h,Seed_aleurone_GA_4h,Aleurone | mature seed | 50 bp | single,Nipponbare,Aleurone,mature seed,GA_1uM,single,50,40148770,90.47%
+SRX332136,v1,Seed_aleurone_ABA&GA_4h,Seed_aleurone_ABA&GA_4h,Aleurone | mature seed | 50 bp | single,Nipponbare,Aleurone,mature seed,ABA_20uM&GA_2uM,single,50,40341591,90.27%
+SRX738069,v1,Anther_Normal,Anther_Normal,Anther | before flowering | 198 bp | pair,Nipponbare,Anther,before flowering,Normal,pair,198,52176682,87.79%
+DRX000661,v1,Callus_Normal,Callus_Normal,Callus | N6D medium | 76 bp | single,Nipponbare,Callus,N6D medium,Normal,single,76,20410166,10.99%
+DRX000663,v1,Leaf_Normal,Leaf_Normal,Leaf | 7 days before heading to 7 days after flowering | 76 bp | single,Nipponbare,Leaf,7 days before heading to 7 days after flowering,Normal,single,76,21067867,11.56%
+DRX017635,v1,Leaf_35S:OSH1_-GR+DEX_r1,Leaf_35S:OSH1_-GR+DEX,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,35S:OSH1_-GR+DEX,single,50,35891977,75.52%
+DRX017636,v1,Leaf_35S:OSH1_-GR+DEX_3h_r1,Leaf_35S:OSH1_-GR+DEX_3h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,35S:OSH1_-GR+DEX,single,50,30784280,77.48%
+DRX017637,v1,Leaf_35S:OSH1_-GR+DEX_6h_r1,Leaf_35S:OSH1_-GR+DEX_6h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,35S:OSH1_-GR+DEX,single,50,30564075,77.47%
+DRX017638,v1,Leaf_35S:OSH1_-GR+DEX_24h_r1,Leaf_35S:OSH1_-GR+DEX_24h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,35S:OSH1_-GR+DEX,single,50,26425861,77.78%
+DRX017639,v1,Leaf_WT-DEX_r1,Leaf_WT-DEX,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,WT-DEX,single,50,22145016,78.32%
+DRX017640,v1,Leaf_WT-DEX_3h_r1,Leaf_WT-DEX_3h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,WT-DEX,single,50,26537395,76.48%
+DRX017641,v1,Leaf_WT-DEX_6h_r1,Leaf_WT-DEX_6h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,WT-DEX,single,50,22917817,78.05%
+DRX017642,v1,Leaf_WT-DEX_24h_r1,Leaf_WT-DEX_24h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,WT-DEX,single,50,23652193,79.69%
+DRX017643,v1,Leaf_35S:OSH1_-GR+DEX_r2,Leaf_35S:OSH1_-GR+DEX,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,35S:OSH1_-GR+DEX,single,50,21060818,78.24%
+DRX017644,v1,Leaf_35S:OSH1_-GR+DEX_3h_r2,Leaf_35S:OSH1_-GR+DEX_3h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,35S:OSH1_-GR+DEX,single,50,19364596,78.77%
+DRX017645,v1,Leaf_35S:OSH1_-GR+DEX_6h_r2,Leaf_35S:OSH1_-GR+DEX_6h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,35S:OSH1_-GR+DEX,single,50,30123344,78.24%
+DRX017646,v1,Leaf_35S:OSH1_-GR+DEX_24h_r2,Leaf_35S:OSH1_-GR+DEX_24h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,35S:OSH1_-GR+DEX,single,50,21924877,77.77%
+DRX017647,v1,Leaf_WT-DEX_r2,Leaf_WT-DEX,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,WT-DEX,single,50,21525685,79.03%
+DRX017648,v1,Leaf_WT-DEX_3h_r2,Leaf_WT-DEX_3h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,WT-DEX,single,50,20716359,79.25%
+DRX017649,v1,Leaf_WT-DEX_6h_r2,Leaf_WT-DEX_6h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,WT-DEX,single,50,21116500,79.84%
+DRX017650,v1,Leaf_WT-DEX_24h_r2,Leaf_WT-DEX_24h,Leaf | 21 days seedling | 50 bp | single,Nipponbare,Leaf,21 days seedling,WT-DEX,single,50,20862164,79.56%
+SRX235856,v1,Leaf_WT2007,Leaf_WT2007,Leaf | 21 days after transplanting | 50 bp | single,Nipponbare,Leaf,21 days after transplanting,WT2007,single,50,44281619,74.61%
+SRX235857,v1,Leaf_WT2011,Leaf_WT2011,Leaf | 21 days after transplanting | 50 bp | single,Nipponbare,Leaf,21 days after transplanting,WT2011,single,50,34193121,74.66%
+SRX235858,v1,Leaf_T2-PiZt-11-R,Leaf_T2-PiZt-11-R,Leaf | 21 days after transplanting | 50 bp | single,Nipponbare,Leaf,21 days after transplanting,T2-PiZt-11-R,single,50,42794180,73.88%
+SRX235859,v1,Leaf_T2-PiZt-11-S,Leaf_T2-PiZt-11-S,Leaf | 21 days after transplanting | 50 bp | single,Nipponbare,Leaf,21 days after transplanting,T2-PiZt-11-S,single,50,43422343,74.53%
+SRX235860,v1,Leaf_T4-PiZt-11-R,Leaf_T4-PiZt-11-R,Leaf | 21 days after transplanting | 50 bp | single,Nipponbare,Leaf,21 days after transplanting,T4-PiZt-11-R,single,50,46752024,85.60%
+SRX235861,v1,Leaf_T4-PiZt-11-S,Leaf_T4-PiZt-11-S,Leaf | 21 days after transplanting | 50 bp | single,Nipponbare,Leaf,21 days after transplanting,T4-PiZt-11-S,single,50,31817472,87.12%
+SRX235862,v1,Leaf_T6-PiZt-11-R,Leaf_T6-PiZt-11-R,Leaf | 21 days after transplanting | 50 bp | single,Nipponbare,Leaf,21 days after transplanting,T6-PiZt-11-R,single,50,46751232,86.76%
+SRX235863,v1,Leaf_T6-Pi9-R,Leaf_T6-Pi9-R,Leaf | 21 days after transplanting | 50 bp | single,Nipponbare,Leaf,21 days after transplanting,T6-Pi9-R,single,50,39079853,86.75%
+SRX235864,v1,Leaf_T6-Spin1i-1-R,Leaf_T6-Spin1i-1-R,Leaf | 21 days after transplanting | 50 bp | single,Nipponbare,Leaf,21 days after transplanting,T6-Spin1i-1-R,single,50,42393737,86.63%
+SRX477950,v1,Leaf,Leaf,Leaf | 200 bp | pair,Nipponbare,Leaf,,Normal,pair,200,122287753,78.70%
+SRX844799,v1,Leaf_WT-DR_SRP052309_r1,,,Nipponbare,Leaf,45 days old plant,WT-DR,single,50,14664192,86.80%
+SRX844800,v1,Leaf_WT-DR_SRP052309_r2,,,Nipponbare,Leaf,45 days old plant,WT-DR,single,50,16490701,87.55%
+SRX844801,v1,Leaf_WT-WW_SRP052309_r1,,,Nipponbare,Leaf,45 days old plant,WT-WW,single,50,14302686,88.19%
+SRX844802,v1,Leaf_WT-WW_SRP052309_r2,,,Nipponbare,Leaf,45 days old plant,WT-WW,single,50,14857078,88.22%
+SRX844803,v1,Leaf_Osbhlh148-DR_r1,Leaf_Osbhlh148-DR,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,Osbhlh148-DR,single,50,7472493,88.39%
+SRX844804,v1,Leaf_Osbhlh148-DR_r2,Leaf_Osbhlh148-DR,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,Osbhlh148-DR,single,50,15306887,88.14%
+SRX844805,v1,Leaf_Osbhlh148-WW_r1,Leaf_Osbhlh148-WW,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,Osbhlh148-WW,single,50,10314448,88.52%
+SRX844806,v1,Leaf_Osbhlh148-WW_r2,Leaf_Osbhlh148-WW,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,Osbhlh148-WW,single,50,16720812,88.78%
+SRX844809,v1,Leaf_WT-DR_SRP052310_r1,,,Nipponbare,Leaf,45 days old plant,WT-DR,single,50,14664192,86.80%
+SRX844810,v1,Leaf_WT-DR_SRP052310_r2,,,Nipponbare,Leaf,45 days old plant,WT-DR,single,50,16490701,87.55%
+SRX844811,v1,Leaf_WT-WW_SRP052310_r1,,,Nipponbare,Leaf,45 days old plant,WT-WW,single,50,14302686,88.19%
+SRX844812,v1,Leaf_WT-WW_SRP052310_r2,,,Nipponbare,Leaf,45 days old plant,WT-WW,single,50,14857078,88.22%
+SRX844813,v1,Leaf_Oshsfa2e-DR_r1,Leaf_Oshsfa2e-DR,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,Oshsfa2e-DR,single,50,14518524,88.12%
+SRX844814,v1,Leaf_Oshsfa2e-DR_r2,Leaf_Oshsfa2e-DR,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,Oshsfa2e-DR,single,50,13533227,88.07%
+SRX844815,v1,Leaf_Oshsfa2e-WW_r1,Leaf_Oshsfa2e-WW,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,Oshsfa2e-WW,single,50,14038610,87.89%
+SRX844816,v1,Leaf_Oshsfa2e-WW_r2,Leaf_Oshsfa2e-WW,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,Oshsfa2e-WW,single,50,15285775,87.76%
+SRX978700,v1,Leaf_BLS256_r1,Leaf_BLS256,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,BLS256,single,101,24830499,85.36%
+SRX978701,v1,Leaf_BLS256_r2,Leaf_BLS256,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,BLS256,single,101,4883837,86.45%
+SRX978702,v1,Leaf_BLS256_r3,Leaf_BLS256,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,BLS256,single,101,20256732,84.55%
+SRX978703,v1,Leaf_BLS279_r1,Leaf_BLS279,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,BLS279,single,101,38356009,85.17%
+SRX978704,v1,Leaf_BLS279_r2,Leaf_BLS279,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,BLS279,single,101,11492519,86.05%
+SRX978705,v1,Leaf_BLS279_r3,Leaf_BLS279,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,BLS279,single,101,25969301,85.97%
+SRX978706,v1,Leaf_CFBP2286_r1,Leaf_CFBP2286,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP2286,single,101,14383864,85.28%
+SRX978707,v1,Leaf_CFBP2286_r2,Leaf_CFBP2286,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP2286,single,101,8414545,85.91%
+SRX978708,v1,Leaf_CFBP2286_r3,Leaf_CFBP2286,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP2286,single,101,14580446,86.14%
+SRX978709,v1,Leaf_B8-12_r1,Leaf_B8-12,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,B8-12,single,101,24524435,84.97%
+SRX978710,v1,Leaf_B8-12_r2,Leaf_B8-12,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,B8-12,single,101,77899480,86.46%
+SRX978711,v1,Leaf_B8-12_r3,Leaf_B8-12,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,B8-12,single,101,72385539,85.71%
+SRX978712,v1,Leaf_L8_r1,Leaf_L8,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,L8,single,101,20753094,85.54%
+SRX978713,v1,Leaf_L8_r2,Leaf_L8,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,L8,single,101,9404286,86.18%
+SRX978714,v1,Leaf_L8_r3,Leaf_L8,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,L8,single,101,35221892,86.27%
+SRX978715,v1,Leaf_RS105_r1,Leaf_RS105,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,RS105,single,101,42745641,84.93%
+SRX978716,v1,Leaf_RS105_r2,Leaf_RS105,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,RS105,single,101,21223770,86.63%
+SRX978717,v1,Leaf_RS105_r3,Leaf_RS105,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,RS105,single,101,23224262,86.22%
+SRX978718,v1,Leaf_BXOR1_r1,Leaf_BXOR1,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,BXOR1,single,101,17698741,84.09%
+SRX978719,v1,Leaf_BXOR1_r2,Leaf_BXOR1,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,BXOR1,single,101,20817030,85.90%
+SRX978720,v1,Leaf_BXOR1_r3,Leaf_BXOR1,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,BXOR1,single,101,5247090,84.32%
+SRX978721,v1,Leaf_CFBP7331_r1,Leaf_CFBP7331,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP7331,single,101,11473000,81.31%
+SRX978722,v1,Leaf_CFBP7331_r2,Leaf_CFBP7331,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP7331,single,101,7052129,85.67%
+SRX978723,v1,Leaf_CFBP7331_r3,Leaf_CFBP7331,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP7331,single,101,94865601,83.60%
+SRX978724,v1,Leaf_CFBP7341_r1,Leaf_CFBP7341,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP7341,single,101,40501929,85.14%
+SRX978725,v1,Leaf_CFBP7341_r2,Leaf_CFBP7341,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP7341,single,101,14856022,85.02%
+SRX978726,v1,Leaf_CFBP7341_r3,Leaf_CFBP7341,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP7341,single,101,24561309,84.90%
+SRX978727,v1,Leaf_CFBP7342_r3,Leaf_CFBP7342,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP7342,single,101,34534609,85.59%
+SRX978728,v1,Leaf_CFBP7342_r4,Leaf_CFBP7342,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP7342,single,101,34509407,86.03%
+SRX978729,v1,Leaf_CFBP7342_r5,Leaf_CFBP7342,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,CFBP7342,single,101,18518013,85.34%
+SRX978730,v1,Leaf_Mock,Leaf_Mock,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,Mock,single,101,26656102,85.07%
+SRX978731,v1,Leaf_Mock,Leaf_Mock,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,Mock,single,101,11353463,85.98%
+SRX978732,v1,Leaf_Mock,Leaf_Mock,Leaf | 16 days seedling | 101 bp | single,Nipponbare,Leaf,16 days seedling,Mock,single,101,21537709,86.42%
+SRX997480,v1,Leaf_PXO99A_BLS256 Tal2a_r1,Leaf_PXO99A_BLS256 Tal2a,Leaf | 28 days seedling | 101 bp | single,Nipponbare,Leaf,28 days seedling,PXO99A_BLS256 Tal2a,single,101,15760262,85.98%
+SRX997481,v1,Leaf_PXO99A_BLS256 Tal2a_r2,Leaf_PXO99A_BLS256 Tal2a,Leaf | 28 days seedling | 101 bp | single,Nipponbare,Leaf,28 days seedling,PXO99A_BLS256 Tal2a,single,101,14874216,86.44%
+SRX997482,v1,Leaf_PXO99A_dTal280_r1,Leaf_PXO99A_dTal280,Leaf | 28 days seedling | 101 bp | single,Nipponbare,Leaf,28 days seedling,PXO99A_dTal280,single,101,29595813,84.51%
+SRX997483,v1,Leaf_PXO99A_dTal280_r2,Leaf_PXO99A_dTal280,Leaf | 28 days seedling | 101 bp | single,Nipponbare,Leaf,28 days seedling,PXO99A_dTal280,single,101,74088605,85.51%
+SRX997484,v1,Leaf_PXO99A_BLS256 Tal11b_r1,Leaf_PXO99A_BLS256 Tal11b,Leaf | 28 days seedling | 101 bp | single,Nipponbare,Leaf,28 days seedling,PXO99A_BLS256 Tal11b,single,101,18174050,85.92%
+SRX997485,v1,Leaf_PXO99A_BLS256 Tal11b_r2,Leaf_PXO99A_BLS256 Tal11b,Leaf | 28 days seedling | 101 bp | single,Nipponbare,Leaf,28 days seedling,PXO99A_BLS256 Tal11b,single,101,26288154,87.16%
+SRX844621,v1,Leaf_WT-DR_SRP052306_r1,Leaf_WT-DR_SRP052306,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,WT-DR,single,50,14664192,86.80%
+SRX844622,v1,Leaf_WT-DR_SRP052306_r2,Leaf_WT-DR_SRP052306,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,WT-DR,single,50,16490701,87.55%
+SRX844623,v1,Leaf_WT-WW_SRP052306_r1,Leaf_WT-WW_SRP052306,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,WT-WW,single,50,14302686,88.19%
+SRX844624,v1,Leaf_WT-WW_SRP052306_r2,Leaf_WT-WW_SRP052306,Leaf | 45 days old plant | 50 bp | single,Nipponbare,Leaf,45 days old plant,WT-WW,single,50,14857078,88.22%
+DRX000665,v1,Panicle_Normal,Panicle_Normal,Panicle | 7 days before heading | 76 bp | single,Nipponbare,Panicle,7 days before heading,Normal,single,76,20635029,11.75%
+DRX000667,v1,Panicle_Normal,Panicle_Normal,Panicle | 7 days after flowering | 76 bp | single,Nipponbare,Panicle,7 days after flowering,Normal,single,76,21536116,26.51%
+SRX477951,v1,Panicle,Panicle,Panicle | 200 bp | pair,Nipponbare,Panicle,,Normal,pair,200,207489217,86.36%
+SRX738075,v1,Pistil_Normal,Pistil_Normal,Pistil | before flowering | 198 bp | pair,Nipponbare,Pistil,before flowering,Normal,pair,198,51635150,64.24%
+DRX000669,v1,Root_Normal,Root_Normal,Root | 7 days seedling | 76 bp | single,Nipponbare,Root,7 days seedling,Normal,single,76,21005165,9.58%
+DRX002019,v1,Root_-Pi_0day_r1,Root_-Pi_0day,Root | 14 days seedling | 76 bp | single,Nipponbare,Root,14 days seedling,Pi-_0mM,single,76,5320625,76.80%
+DRX002020,v1,Root_-Pi_0day_r2,Root_-Pi_0day,Root | 14 days seedling | 76 bp | single,Nipponbare,Root,14 days seedling,Pi-_0mM,single,76,6605880,78.86%
+DRX002024,v1,Root_-Pi_22day_r1,Root_-Pi_22day,Root | 14 days seedling | 76 bp | single,Nipponbare,Root,14 days seedling,Pi-_0.00323mM,single,76,7236902,74.27%
+DRX002026,v1,Root_-Pi_22day_r2,Root_-Pi_22day,Root | 14 days seedling | 76 bp | single,Nipponbare,Root,14 days seedling,Pi-_0.00323mM,single,76,6063905,74.57%
+DRX012208,v1,Root_Cd_0h_r1,Root_Cd_0h,Root | 10 days seedling | 76 bp | single,Nipponbare,Root,10 days seedling,Cd_0uM,single,76,3081210,60.32%
+DRX012209,v1,Root_Cd_0h_r2,Root_Cd_0h,Root | 10 days seedling | 76 bp | single,Nipponbare,Root,10 days seedling,Cd_0uM,single,76,3336496,76.49%
+DRX012210,v1,Root_Cd_1h_r1,Root_Cd_1h,Root | 10 days seedling | 76 bp | single,Nipponbare,Root,10 days seedling,Cd_50uM,single,76,4071375,49.51%
+DRX012211,v1,Root_Cd_1h_r2,Root_Cd_1h,Root | 10 days seedling | 76 bp | single,Nipponbare,Root,10 days seedling,Cd_50uM,single,76,4053895,58.54%
+DRX012220,v1,Root_Cd_0h_r3,Root_Cd_0h,Root | 10 days seedling | 76 bp | single,Nipponbare,Root,10 days seedling,Cd_0uM,single,76,2997625,74.75%
+DRX012221,v1,Root_Cd_1h_r3,Root_Cd_1h,Root | 10 days seedling | 76 bp | single,Nipponbare,Root,10 days seedling,Cd_50uM,single,76,3562698,56.34%
+DRX012222,v1,Root_Cd_24h_r1,Root_Cd_24h,Root | 10 days seedling | 76 bp | single,Nipponbare,Root,10 days seedling,Cd_50uM,single,76,4753440,48.04%
+SRX1122008,v1,Root_DCL3a_+Pi,Root_DCL3a_+Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,DCL3a_ Pi+,single,121,25887698,60.46%
+SRX1122009,v1,Root_DCL3a_+Pi,Root_DCL3a_+Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,DCL3a_ Pi+,single,121,24292093,61.57%
+SRX1122010,v1,Root_DCL3a_+Pi,Root_DCL3a_+Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,DCL3a_ Pi+,single,121,21861957,61.09%
+SRX1122011,v1,Root_DCL3a_-Pi,Root_DCL3a_-Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,DCL3a_ Pi-,single,121,28895080,57.30%
+SRX1122012,v1,Root_DCL3a_-Pi,Root_DCL3a_-Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,DCL3a_ Pi-,single,121,29560483,55.15%
+SRX1122013,v1,Root_DCL3a_-Pi,Root_DCL3a_-Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,DCL3a_ Pi-,single,121,20970928,56.30%
+SRX1122020,v1,Root_WT_+Pi,Root_WT_+Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,WT_Pi+,single,121,25127484,61.13%
+SRX1122021,v1,Root_WT_+Pi,Root_WT_+Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,WT_Pi+,single,121,45259275,68.93%
+SRX1122022,v1,Root_WT_+Pi,Root_WT_+Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,WT_Pi+,single,121,46317385,68.15%
+SRX1122023,v1,Root_WT_-Pi,Root_WT_-Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,WT_Pi-,single,121,24218360,53.53%
+SRX1122024,v1,Root_WT_-Pi,Root_WT_-Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,WT_Pi-,single,121,42990546,62.44%
+SRX1122025,v1,Root_WT_-Pi,Root_WT_-Pi,Root | 35 days seedling | 121 bp | single,Nipponbare,Root,35 days seedling,WT_Pi-,single,121,44712701,64.54%
+SRX335912,v1,Root_1h+Pi_r1,Root_1h+Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi+_320uM,pair,202,25852488,49.94%
+SRX335913,v1,Root_1h+Pi_r2,Root_1h+Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi+_320uM,pair,202,28292806,44.73%
+SRX335914,v1,Root_1h+Pi_r3,Root_1h+Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi+_320uM,pair,202,27149027,46.33%
+SRX335915,v1,Root_1h-Pi_r1,Root_1h-Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi-_0uM,pair,202,32815710,55.78%
+SRX335916,v1,Root_1h-Pi_r2,Root_1h-Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi-_0uM,pair,202,35663165,53.39%
+SRX335917,v1,Root_1h-Pi_r3,Root_1h-Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi-_0uM,pair,202,28698902,42.21%
+SRX335918,v1,Root_21d+1h+Pi_r1,Root_21d+1h+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,34952653,44.63%
+SRX335919,v1,Root_21d+1h+Pi_r2,Root_21d+1h+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,26433489,49.40%
+SRX335920,v1,Root_21d+1h+Pi_r3,Root_21d+1h+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,27606513,56.53%
+SRX335921,v1,Root_21d+1h-Pi_r1,Root_21d+1h-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,24398000,49.59%
+SRX335922,v1,Root_21d+1h-Pi_r2,Root_21d+1h-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,30668703,47.12%
+SRX335923,v1,Root_21d+1h-Pi_r3,Root_21d+1h-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,34271207,47.28%
+SRX335924,v1,Root_21d+1hRe_r1,Root_21d+1hRe,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,28549794,52.00%
+SRX335925,v1,Root_21d+1hRe_r2,Root_21d+1hRe,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,33924890,43.37%
+SRX335926,v1,Root_21d+1hRe_r3,Root_21d+1hRe,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,35820738,50.61%
+SRX335927,v1,Root_21d+24h+Pi_r1,Root_21d+24h+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,28053251,40.15%
+SRX335928,v1,Root_21d+24h+Pi_r2,Root_21d+24h+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,26845902,44.36%
+SRX335929,v1,Root_21d+24h+Pi_r3,Root_21d+24h+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,23066987,46.59%
+SRX335930,v1,Root_21d+24h-Pi_r1,Root_21d+24h-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,29860093,49.74%
+SRX335931,v1,Root_21d+24h-Pi_r2,Root_21d+24h-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,31760533,49.74%
+SRX335932,v1,Root_21d+24h-Pi_r3,Root_21d+24h-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,29512452,50.11%
+SRX335933,v1,Root_21d+24hRe_r1,Root_21d+24hRe,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,29925772,54.95%
+SRX335934,v1,Root_21d+24hRe_r2,Root_21d+24hRe,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,31249203,50.17%
+SRX335935,v1,Root_21d+24hRe_r3,Root_21d+24hRe,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,37079277,50.62%
+SRX335936,v1,Root_21d+6h+Pi_r1,Root_21d+6h+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,28946514,48.97%
+SRX335937,v1,Root_21d+6h+Pi_r2,Root_21d+6h+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,25206281,48.29%
+SRX335938,v1,Root_21d+6h+Pi_r3,Root_21d+6h+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,23101633,50.63%
+SRX335939,v1,Root_21d+6h-Pi_r1,Root_21d+6h-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,28169058,50.35%
+SRX335940,v1,Root_21d+6h-Pi_r2,Root_21d+6h-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,25091919,51.72%
+SRX335941,v1,Root_21d+6h-Pi_r3,Root_21d+6h-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,30861000,54.35%
+SRX335942,v1,Root_21d+6hRe_r1,Root_21d+6hRe,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,29412070,49.43%
+SRX335943,v1,Root_21d+6hRe_r2,Root_21d+6hRe,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,31534623,50.93%
+SRX335944,v1,Root_21d+6hRe_r3,Root_21d+6hRe,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,36358520,48.16%
+SRX335945,v1,Root_21dd+Pi_r1,Root_21dd+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,21644474,52.66%
+SRX335946,v1,Root_21dd+Pi_r2,Root_21dd+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,32372748,50.28%
+SRX335947,v1,Root_21dd+Pi_r3,Root_21dd+Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi+_320uM,pair,202,30140649,52.38%
+SRX335948,v1,Root_21dd-Pi_r1,Root_21dd-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,28187579,48.19%
+SRX335949,v1,Root_21dd-Pi_r2,Root_21dd-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,28485833,52.74%
+SRX335950,v1,Root_21dd-Pi_r3,Root_21dd-Pi,Root | 35 days seedling | 202 bp | pair,Nipponbare,Root,35 days seedling,Pi-_0uM,pair,202,32143523,50.71%
+SRX335951,v1,Root_24h+Pi_r1,Root_24h+Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi+_320uM,pair,202,20976000,54.42%
+SRX335952,v1,Root_24h+Pi_r2,Root_24h+Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi+_320uM,pair,202,29944053,52.95%
+SRX335953,v1,Root_24h+Pi_r3,Root_24h+Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi+_320uM,pair,202,25084277,57.57%
+SRX335954,v1,Root_24h-Pi_r1,Root_24h-Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi-_0uM,pair,202,30101000,46.38%
+SRX335955,v1,Root_24h-Pi_r2,Root_24h-Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi-_0uM,pair,202,25204865,61.23%
+SRX335956,v1,Root_24h-Pi_r3,Root_24h-Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi-_0uM,pair,202,31761115,48.85%
+SRX335958,v1,Root_3d+Pi_r2,Root_3d+Pi,Root | 17 days seedling | 202 bp | pair,Nipponbare,Root,17 days seedling,Pi+_320uM,pair,202,25538000,52.78%
+SRX335959,v1,Root_3d+Pi_r3,Root_3d+Pi,Root | 17 days seedling | 202 bp | pair,Nipponbare,Root,17 days seedling,Pi+_320uM,pair,202,21586248,50.64%
+SRX335960,v1,Root_3d-Pi_r1,Root_3d-Pi,Root | 17 days seedling | 202 bp | pair,Nipponbare,Root,17 days seedling,Pi-_0uM,pair,202,27581358,53.66%
+SRX335961,v1,Root_3d-Pi_r2,Root_3d-Pi,Root | 17 days seedling | 202 bp | pair,Nipponbare,Root,17 days seedling,Pi-_0uM,pair,202,27882930,56.55%
+SRX335962,v1,Root_3d-Pi_r3,Root_3d-Pi,Root | 17 days seedling | 202 bp | pair,Nipponbare,Root,17 days seedling,Pi-_0uM,pair,202,26035721,55.64%
+SRX335963,v1,Root_6h+Pi_r1,Root_6h+Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi+_320uM,pair,202,35282035,58.09%
+SRX335964,v1,Root_6h+Pi_r2,Root_6h+Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi+_320uM,pair,202,33092930,46.24%
+SRX335965,v1,Root_6h+Pi_r3,Root_6h+Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi+_320uM,pair,202,30877793,47.96%
+SRX335966,v1,Root_6h-Pi_r1,Root_6h-Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi-_0uM,pair,202,27589398,46.77%
+SRX335967,v1,Root_6h-Pi_r2,Root_6h-Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi-_0uM,pair,202,31225411,51.76%
+SRX335968,v1,Root_6h-Pi_r3,Root_6h-Pi,Root | 14 days seedling | 202 bp | pair,Nipponbare,Root,14 days seedling,Pi-_0uM,pair,202,24548710,56.41%
+SRX335969,v1,Root_7d+Pi_r1,Root_7d+Pi,Root | 21 days seedling | 202 bp | pair,Nipponbare,Root,21 days seedling,Pi+_320uM,pair,202,25812560,41.23%
+SRX335970,v1,Root_7d+Pi_r2,Root_7d+Pi,Root | 21 days seedling | 202 bp | pair,Nipponbare,Root,21 days seedling,Pi+_320uM,pair,202,29830545,50.93%
+SRX335971,v1,Root_7d+Pi_r3,Root_7d+Pi,Root | 21 days seedling | 202 bp | pair,Nipponbare,Root,21 days seedling,Pi+_320uM,pair,202,26337766,54.10%
+SRX335972,v1,Root_7d-Pi_r1,Root_7d-Pi,Root | 21 days seedling | 202 bp | pair,Nipponbare,Root,21 days seedling,Pi-_0uM,pair,202,32002000,53.03%
+SRX335973,v1,Root_7d-Pi_r2,Root_7d-Pi,Root | 21 days seedling | 202 bp | pair,Nipponbare,Root,21 days seedling,Pi-_0uM,pair,202,28467438,55.50%
+SRX335974,v1,Root_7d-Pi_r3,Root_7d-Pi,Root | 21 days seedling | 202 bp | pair,Nipponbare,Root,21 days seedling,Pi-_0uM,pair,202,26348192,52.05%
+SRX374431,v1,Root_21d3d+Pi_r1,Root_21d3d+Pi,Root | 24 days seedling | 96 bp | single,Nipponbare,Root,24 days seedling,Pi+_0.323 mM,single,96,25676031,65.73%
+SRX374432,v1,Root_21d3d+Pi_r2,Root_21d3d+Pi,Root | 24 days seedling | 96 bp | single,Nipponbare,Root,24 days seedling,Pi+_0.323 mM,single,96,19150092,63.73%
+SRX374433,v1,Root_21d3d+Pi_r3,Root_21d3d+Pi,Root | 24 days seedling | 96 bp | single,Nipponbare,Root,24 days seedling,Pi+_0.323 mM,single,96,27086640,51.87%
+SRX374435,v1,Root_21d-Pi&3d+Pi_r1,Root_21d-Pi&3d+Pi,Root | 24 days seedling | 96 bp | single,Nipponbare,Root,24 days seedling,Pi-_0uM&Pi+_0.323 mM,single,96,29071511,57.80%
+SRX374436,v1,Root_21d-Pi&3d+Pi_r2,Root_21d-Pi&3d+Pi,Root | 24 days seedling | 96 bp | single,Nipponbare,Root,24 days seedling,Pi-_0uM&Pi+_0.323 mM,single,96,22817509,46.72%
+SRX374437,v1,Root_21d3d-Pi_r1,Root_21d3d-Pi,Root | 24 days seedling | 96 bp | single,Nipponbare,Root,24 days seedling,Pi-_0uM,single,96,24106257,60.81%
+SRX374439,v1,Root_21d3d-Pi_r2,Root_21d3d-Pi,Root | 24 days seedling | 96 bp | single,Nipponbare,Root,24 days seedling,Pi-_0uM,single,96,22389340,61.75%
+SRX477952,v1,Root,Root,Root | 200 bp | pair,Nipponbare,Root,,Normal,pair,200,162203643,83.91%
+SRX670644,v1,Root_52d-Pi,Root_52d-Pi,Root | 52 days seedling | 101 bp | single,Nipponbare,Root,52 days seedling,Pi-_0uM,single,101,16759358,59.37%
+DRX000671,v1,Seed_Normal,Seed_Normal,Seed | mature seed | 76 bp | single,Nipponbare,Seed,mature seed,Normal,single,76,21552293,30.49%
+SRX732153,v1,Seed_OsCMT3a_WT_r1,Seed_OsCMT3a_WT,Seed | mature seed | 200 bp | pair,Nipponbare,Seed,mature seed,OsCMT3a_WT(Wild Type),pair,200,38078605,76.53%
+SRX732285,v1,Seed_OsCMT3a_WT_r2,Seed_OsCMT3a_WT,Seed | mature seed | 200 bp | pair,Nipponbare,Seed,mature seed,OsCMT3a_WT(Wild Type),pair,200,39990454,78.99%
+SRX732286,v1,Seed_OsCMT3a_WT_r3,Seed_OsCMT3a_WT,Seed | mature seed | 200 bp | pair,Nipponbare,Seed,mature seed,OsCMT3a_WT(Wild Type),pair,200,44260922,78.30%
+SRX732287,v1,Seed_oscmt3a_mutant _r1,Seed_oscmt3a_mutant,Seed | mature seed | 200 bp | pair,Nipponbare,Seed,mature seed,oscmt3a_mutant,pair,200,47233362,78.29%
+SRX732290,v1,Seed_oscmt3a_mutant _r2,Seed_oscmt3a_mutant,Seed | mature seed | 200 bp | pair,Nipponbare,Seed,mature seed,oscmt3a_mutant,pair,200,50339698,78.33%
+SRX732292,v1,Seed_oscmt3a_mutant _r3,Seed_oscmt3a_mutant,Seed | mature seed | 200 bp | pair,Nipponbare,Seed,mature seed,oscmt3a_mutant,pair,200,41709665,76.70%
+SRX738076,v1,Seed_Normal,Seed_Normal,Seed | 5 days after pollination | 198 bp | pair,Nipponbare,Seed,5 days after pollination,Normal,pair,198,56208031,63.56%
+DRX000673,v1,Shoot_Normal,Shoot_Normal,Shoot | 7 days seedling | 76 bp | single,Nipponbare,Shoot,7 days seedling,Normal,single,76,21709682,15.95%
+DRX012214,v1,Shoot_Cd_0h_r1,Shoot_Cd_0h,Shoot | 10 days seedling | 76 bp | single,Nipponbare,Shoot,10 days seedling,Cd_0M,single,76,4237607,86.78%
+DRX012215,v1,Shoot_Cd_0h_r2,Shoot_Cd_0h,Shoot | 10 days seedling | 76 bp | single,Nipponbare,Shoot,10 days seedling,Cd_0uM,single,76,3469192,87.08%
+DRX012216,v1,Shoot_Cd_1h_r1,Shoot_Cd_1h,Shoot | 10 days seedling | 76 bp | single,Nipponbare,Shoot,10 days seedling,Cd_50uM,single,76,4068312,86.88%
+DRX012217,v1,Shoot_Cd_1h_r2,Shoot_Cd_1h,Shoot | 10 days seedling | 76 bp | single,Nipponbare,Shoot,10 days seedling,Cd_50uM,single,76,4448700,88.08%
+DRX012218,v1,Shoot_Cd_24h_r1,Shoot_Cd_24h,Shoot | 10 days seedling | 76 bp | single,Nipponbare,Shoot,10 days seedling,Cd_50uM,single,76,3492029,80.76%
+DRX012219,v1,Shoot_Cd_24h_r2,Shoot_Cd_24h,Shoot | 10 days seedling | 76 bp | single,Nipponbare,Shoot,10 days seedling,Cd_50uM,single,76,3534107,79.88%
+DRX012223,v1,Shoot_Cd_0h_r3,Shoot_Cd_0h,Shoot | 10 days seedling | 76 bp | single,Nipponbare,Shoot,10 days seedling,Cd_0uM,single,76,4128807,87.09%
+DRX012224,v1,Shoot_Cd_1h_r3,Shoot_Cd_1h,Shoot | 10 days seedling | 76 bp | single,Nipponbare,Shoot,10 days seedling,Cd_50uM,single,76,3906774,86.95%
+DRX012225,v1,Shoot_Cd_24h_r3,Shoot_Cd_24h,Shoot | 10 days seedling | 76 bp | single,Nipponbare,Shoot,10 days seedling,Cd_50uM,single,76,3267838,81.23%
+SRX335975,v1,Shoot_1h+Pi_r1,Shoot_1h+Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi+_320uM,pair,202,28454243,73.03%
+SRX335976,v1,Shoot_1h+Pi_r2,Shoot_1h+Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi+_320uM,pair,202,27728690,72.32%
+SRX335977,v1,Shoot_1h+Pi_r3,Shoot_1h+Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi+_320uM,pair,202,28019000,72.41%
+SRX335978,v1,Shoot_1h-Pi_r1,Shoot_1h-Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi-_0uM,pair,202,31806155,73.67%
+SRX335979,v1,Shoot_1h-Pi_r2,Shoot_1h-Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi-_0uM,pair,202,32295126,73.62%
+SRX335980,v1,Shoot_1h-Pi_r3,Shoot_1h-Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi-_0uM,pair,202,28865781,73.82%
+SRX335981,v1,Shoot_21d+1h+Pi_r1,Shoot_21d+1h+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,27439000,71.07%
+SRX335982,v1,Shoot_21d+1h+Pi_r2,Shoot_21d+1h+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,29510580,71.86%
+SRX335983,v1,Shoot_21d+1h+Pi_r3,Shoot_21d+1h+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,26463111,71.24%
+SRX335984,v1,Shoot_21d+1h-Pi_r1,Shoot_21d+1h-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,35478155,68.68%
+SRX335985,v1,Shoot_21d+1h-Pi_r2,Shoot_21d+1h-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,30826165,69.39%
+SRX335986,v1,Shoot_21d+1h-Pi_r3,Shoot_21d+1h-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,30447217,69.89%
+SRX335987,v1,Shoot_21d+1hRe_r1,Shoot_21d+1hRe,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,27329900,67.50%
+SRX335988,v1,Shoot_21d+1hRe_r2,Shoot_21d+1hRe,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,27439000,68.30%
+SRX335989,v1,Shoot_21d+1hRe_r3,Shoot_21d+1hRe,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,36825308,67.43%
+SRX335990,v1,Shoot_21d+24h+Pi_r1,Shoot_21d+24h+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,27173016,71.74%
+SRX335991,v1,Shoot_21d+24h+Pi_r2,Shoot_21d+24h+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,37540336,71.42%
+SRX335992,v1,Shoot_21d+24h+Pi_r3,Shoot_21d+24h+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,28797874,68.96%
+SRX335993,v1,Shoot_21d+24h-Pi_r1,Shoot_21d+24h-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,28580000,68.87%
+SRX335994,v1,Shoot_21d+24h-Pi_r2,Shoot_21d+24h-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,31581689,67.36%
+SRX335995,v1,Shoot_21d+24h-Pi_r3,Shoot_21d+24h-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,30164883,70.87%
+SRX335996,v1,Shoot_21d+24hRe_r1,Shoot_21d+24hRe,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,32206437,66.92%
+SRX335997,v1,Shoot_21d+24hRe_r2,Shoot_21d+24hRe,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,32777580,69.89%
+SRX335998,v1,Shoot_21d+24hRe_r3,Shoot_21d+24hRe,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,35113554,69.28%
+SRX335999,v1,Shoot_21d+6h+Pi_r1,Shoot_21d+6h+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,29341000,70.72%
+SRX336000,v1,Shoot_21d+6h+Pi_r2,Shoot_21d+6h+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,28945461,71.09%
+SRX336001,v1,Shoot_21d+6h+Pi_r3,Shoot_21d+6h+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,32866077,70.85%
+SRX336002,v1,Shoot_21d+6h-Pi_r1,Shoot_21d+6h-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,37101476,68.10%
+SRX336003,v1,Shoot_21d+6h-Pi_r2,Shoot_21d+6h-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,29847387,70.45%
+SRX336004,v1,Shoot_21d+6h-Pi_r3,Shoot_21d+6h-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,36658019,68.78%
+SRX336005,v1,Shoot_21d+6hRe_r1,Shoot_21d+6hRe,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,29580248,69.49%
+SRX336006,v1,Shoot_21d+6hRe_r2,Shoot_21d+6hRe,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,35008851,66.39%
+SRX336007,v1,Shoot_21d+6hRe_r3,Shoot_21d+6hRe,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,35036957,67.96%
+SRX336008,v1,Shoot_21dd+Pi_r1,Shoot_21dd+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,31165851,72.49%
+SRX336009,v1,Shoot_21dd+Pi_r2,Shoot_21dd+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,27819000,71.41%
+SRX336010,v1,Shoot_21dd+Pi_r3,Shoot_21dd+Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi+_320uM,pair,202,31406484,71.75%
+SRX336011,v1,Shoot_21dd-Pi_r1,Shoot_21dd-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,29019715,68.91%
+SRX336012,v1,Shoot_21dd-Pi_r2,Shoot_21dd-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,30456643,69.38%
+SRX336013,v1,Shoot_21dd-Pi_r3,Shoot_21dd-Pi,Shoot | 35 days seedling | 202 bp | pair,Nipponbare,Shoot,35 days seedling,Pi-_0uM,pair,202,32764945,69.01%
+SRX336014,v1,Shoot_24h+Pi_r1,Shoot_24h+Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi+_320uM,pair,202,29269400,73.21%
+SRX336015,v1,Shoot_24h+Pi_r2,Shoot_24h+Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi+_320uM,pair,202,27962219,72.56%
+SRX336016,v1,Shoot_24h+Pi_r3,Shoot_24h+Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi+_320uM,pair,202,28204821,73.39%
+SRX336017,v1,Shoot_24h-Pi_r1,Shoot_24h-Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi-_0uM,pair,202,22496000,73.44%
+SRX336018,v1,Shoot_24h-Pi_r2,Shoot_24h-Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi-_0uM,pair,202,33620790,76.02%
+SRX336019,v1,Shoot_24h-Pi_r3,Shoot_24h-Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi-_0uM,pair,202,34184242,73.21%
+SRX336020,v1,Shoot_3d+Pi_r1,Shoot_3d+Pi,Shoot | 17 days seedling | 202 bp | pair,Nipponbare,Shoot,17 days seedling,Pi+_320uM,pair,202,30701648,74.02%
+SRX336021,v1,Shoot_3d+Pi_r2,Shoot_3d+Pi,Shoot | 17 days seedling | 202 bp | pair,Nipponbare,Shoot,17 days seedling,Pi+_320uM,pair,202,28384073,74.06%
+SRX336022,v1,Shoot_3d+Pi_r3,Shoot_3d+Pi,Shoot | 17 days seedling | 202 bp | pair,Nipponbare,Shoot,17 days seedling,Pi+_320uM,pair,202,31717195,72.00%
+SRX336023,v1,Shoot_3d-Pi_r1,Shoot_3d-Pi,Shoot | 17 days seedling | 202 bp | pair,Nipponbare,Shoot,17 days seedling,Pi-_0uM,pair,202,32837868,74.45%
+SRX336024,v1,Shoot_3d-Pi_r2,Shoot_3d-Pi,Shoot | 17 days seedling | 202 bp | pair,Nipponbare,Shoot,17 days seedling,Pi-_0uM,pair,202,31436689,73.75%
+SRX336025,v1,Shoot_3d-Pi_r3,Shoot_3d-Pi,Shoot | 17 days seedling | 202 bp | pair,Nipponbare,Shoot,17 days seedling,Pi-_0uM,pair,202,31036257,72.01%
+SRX336026,v1,Shoot_6h+Pi_r1,Shoot_6h+Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi+_320uM,pair,202,31426476,71.44%
+SRX336027,v1,Shoot_6h+Pi_r2,Shoot_6h+Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi+_320uM,pair,202,28923231,72.45%
+SRX336028,v1,Shoot_6h+Pi_r3,Shoot_6h+Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi+_320uM,pair,202,31856720,71.55%
+SRX336029,v1,Shoot_6h-Pi_r1,Shoot_6h-Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi-_0uM,pair,202,27224838,72.01%
+SRX336030,v1,Shoot_6h-Pi_r2,Shoot_6h-Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi-_0uM,pair,202,25084090,72.47%
+SRX336031,v1,Shoot_6h-Pi_r3,Shoot_6h-Pi,Shoot | 14 days seedling | 202 bp | pair,Nipponbare,Shoot,14 days seedling,Pi-_0uM,pair,202,24137179,72.86%
+SRX336032,v1,Shoot_7d+Pi_r1,Shoot_7d+Pi,Shoot | 21 days seedling | 202 bp | pair,Nipponbare,Shoot,21 days seedling,Pi+_320uM,pair,202,33423240,72.43%
+SRX336033,v1,Shoot_7d+Pi_r2,Shoot_7d+Pi,Shoot | 21 days seedling | 202 bp | pair,Nipponbare,Shoot,21 days seedling,Pi+_320uM,pair,202,29596889,70.99%
+SRX336034,v1,Shoot_7d+Pi_r3,Shoot_7d+Pi,Shoot | 21 days seedling | 202 bp | pair,Nipponbare,Shoot,21 days seedling,Pi+_320uM,pair,202,28186709,74.04%
+SRX336035,v1,Shoot_7d-Pi_r1,Shoot_7d-Pi,Shoot | 21 days seedling | 202 bp | pair,Nipponbare,Shoot,21 days seedling,Pi-_0uM,pair,202,29515019,73.60%
+SRX336036,v1,Shoot_7d-Pi_r2,Shoot_7d-Pi,Shoot | 21 days seedling | 202 bp | pair,Nipponbare,Shoot,21 days seedling,Pi-_0uM,pair,202,28900310,71.77%
+SRX336037,v1,Shoot_7d-Pi_r3,Shoot_7d-Pi,Shoot | 21 days seedling | 202 bp | pair,Nipponbare,Shoot,21 days seedling,Pi-_0uM,pair,202,31246912,72.87%
+SRX738077,v1,Shoot_Normal,Shoot_Normal,Shoot | 14 days after germination | 198 bp | pair,Nipponbare,Shoot,14 days after germination,Normal,pair,198,34601675,62.97%
+DRR006550,DRA000959,Shoot_control_0h_WT_rep1,Shoot_control_0h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",control,single,76,7990780,69.91%
+DRR006561,DRA000959,Shoot_cold_6h_WT_rep1,Shoot_cold_6h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",cold_6h,single,76,5758572,69.26%
+DRR006573,DRA000959,Root_drought_12h_WT_rep1,Root_drought_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",drought_12h,single,76,10696811,58.44%
+DRR006595,DRA000959,Root_osmotic_12h_WT_rep1,Root_osmotic_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",osmotic_12h,single,76,9508017,70.47%
+DRR006596,DRA000959,Shoot_control_0h_WT_rep2,Shoot_control_0h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",control,single,76,12168168,78.52%
+DRR006635,DRA000959,Root_ABA_12h_WT_rep1,Root_ABA_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",ABA_12h,single,76,11056206,68.98%
+DRR006702,DRA000959,Root_osmotic_1h_WT_rep1,Root_osmotic_1h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",osmotic_1h,single,76,8846627,79.60%
+DRR006710,DRA000959,Shoot_drought_12h_WT_rep1,Shoot_drought_12h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",drought_12h,single,76,11171073,89.76%
+DRR006713,DRA000959,Root_control_0h_WT_rep1,Root_control_0h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",control,single,76,13334374,87.99%
+DRR006717,DRA000959,Root_ABA_12h_WT_rep2,Root_ABA_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",ABA_12h,single,76,25122102,84.86%
+DRR006552,DRA000959,Shoot_flood_3h_WT_rep1,Shoot_flood_3h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",flood_3h,single,76,5261908,73.40%
+DRR006570,DRA000959,Root_control_0h_WT_rep1,Root_control_0h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",control,single,76,7629194,50.74%
+DRR006631,DRA000959,Root_control_0h_WT_rep2,Root_control_0h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",control,single,76,6930792,79.29%
+DRR006645,DRA000959,Root_JA_3h_WT_rep1,Root_JA_3h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",JA_3h,single,76,10480074,65.53%
+DRR006669,DRA000959,Root_flood_1h_WT_rep1,Root_flood_1h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",flood_1h,single,76,7672569,71.87%
+DRR006673,DRA000959,Shoot_flood_3h_WT_rep2,Shoot_flood_3h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",flood_3h,single,76,5641302,83.10%
+DRR006678,DRA000959,Root_cold_6h_WT_rep1,Root_cold_6h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",cold_6h,single,76,8025897,73.50%
+DRR006687,DRA000959,Root_control_0h_WT_rep2,Root_control_0h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",control,single,76,8605223,88.77%
+DRR006688,DRA000959,Root_drought_3h_WT_rep1,Root_drought_3h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",drought_3h,single,76,8843478,87.62%
+DRR006694,DRA000959,Shoot_drought_3h_WT_rep1,Shoot_drought_3h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",drought_3h,single,76,5840643,89.08%
+DRR006705,DRA000959,Root_osmotic_12h_WT_rep2,Root_osmotic_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",osmotic_12h,single,76,11036312,71.33%
+DRR006748,DRA000959,Root_drought_3h_WT_rep2,Root_drought_3h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",drought_3h,single,76,13058006,74.19%
+DRR006574,DRA000959,Shoot_control_0h_WT_rep1,Shoot_control_0h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",control,single,76,11939906,80.46%
+DRR006577,DRA000959,Shoot_drought_12h_WT_rep2,Shoot_drought_12h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",drought_12h,single,76,7396658,82.95%
+DRR006583,DRA000959,Root_JA_12h_WT_rep1,Root_JA_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",JA_12h,single,76,8669966,57.02%
+DRR006633,DRA000959,Root_ABA_3h_WT_rep1,Root_ABA_3h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",ABA_3h,single,76,8996022,74.65%
+DRR006639,DRA000959,Shoot_ABA_3h_WT_rep1,Shoot_ABA_3h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",ABA_3h,single,76,7188958,81.24%
+DRR006672,DRA000959,Root_flood_12h_WT_rep1,Root_flood_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",flood_12h,single,76,7324245,64.95%
+DRR006681,DRA000959,Shoot_control_0h_WT_rep3,Shoot_control_0h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",control,single,76,11600615,88.90%
+DRR006719,DRA000959,Shoot_control_0h_WT_rep1,Shoot_control_0h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",control,single,76,8612321,88.91%
+DRR006746,DRA000959,Root_control_0h_WT_rep1,Root_control_0h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",control,single,76,16436096,76.32%
+DRR006751,DRA000959,Shoot_drought_3h_WT_rep2,Shoot_drought_3h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",drought_3h,single,76,10918245,88.72%
+DRR006545,DRA000959,Root_flood_1h_WT_rep2,Root_flood_1h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",flood_1h,single,76,6859844,67.28%
+DRR006592,DRA000959,Root_osmotic_1h_WT_rep2,Root_osmotic_1h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",osmotic_1h,single,76,10540329,71.72%
+DRR006637,DRA000959,Shoot_control_0h_WT_rep2,Shoot_control_0h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",control,single,76,9910727,79.58%
+DRR006643,DRA000959,Root_control_0h_WT_rep1,Root_control_0h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",control,single,76,10092949,63.43%
+DRR006647,DRA000959,Root_JA_12h_WT_rep2,Root_JA_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",JA_12h,single,76,8574063,50.21%
+DRR006684,DRA000959,Shoot_cold_6h_WT_rep2,Shoot_cold_6h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",cold_6h,single,76,5000604,88.48%
+DRR006690,DRA000959,Root_drought_12h_WT_rep2,Root_drought_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",drought_12h,single,76,6671055,83.87%
+DRR006692,DRA000959,Shoot_control_0h_WT_rep2,Shoot_control_0h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",control,single,76,9187003,89.35%
+DRR006711,DRA000959,Shoot_drought_12h_WT_rep3,Shoot_drought_12h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",drought_12h,single,76,18355196,88.54%
+DRR006715,DRA000959,Root_ABA_3h_WT_rep2,Root_ABA_3h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",ABA_3h,single,76,31522619,80.94%
+DRR006721,DRA000959,Shoot_ABA_3h_WT_rep2,Shoot_ABA_3h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",ABA_3h,single,76,15368026,89.31%
+DRR006548,DRA000959,Root_flood_12h_WT_rep2,Root_flood_12h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",flood_12h,single,76,7413295,65.18%
+DRR006557,DRA000959,Root_cold_6h_WT_rep2,Root_cold_6h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",cold_6h,single,76,5572247,60.93%
+DRR006579,DRA000959,Root_control_0h_WT_rep2,Root_control_0h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",control,single,76,8427567,64.90%
+DRR006581,DRA000959,Root_JA_3h_WT_rep2,Root_JA_3h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",JA_3h,single,76,9369433,62.68%
+DRR006591,DRA000959,Root_control_0h_WT_rep2,Root_control_0h_WT,"Root | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Root,"seedling 14 d hydroponic, DRA000959",control,single,76,9403969,59.11%
+DRR006750,DRA000959,Shoot_drought_3h_WT_rep3,Shoot_drought_3h_WT,"Shoot | seedling 14 d hydroponic, DRA000959 | 76 bp | single",Nipponbare,Shoot,"seedling 14 d hydroponic, DRA000959",drought_3h,single,76,11906748,88.62%
+SRR10423445,GSE140166,Seed_control_7DAPcaryopsis_WT_rep1,Seed_control_7DAPcaryopsis_WT,"Seed | caryopsis 7 DAP caryopsis, GSE140166 | 150 bp | pair",Zhonghua 11,Seed,"caryopsis 7 DAP caryopsis, GSE140166",control,pair,150,28340946,90.07%
+SRR10423446,GSE140166,Seed_control_7DAPcaryopsis_WT_rep2,Seed_control_7DAPcaryopsis_WT,"Seed | caryopsis 7 DAP caryopsis, GSE140166 | 150 bp | pair",Zhonghua 11,Seed,"caryopsis 7 DAP caryopsis, GSE140166",control,pair,150,25187714,90.19%
+SRR10423447,GSE140166,Seed_control_7DAPcaryopsis_WT_rep3,Seed_control_7DAPcaryopsis_WT,"Seed | caryopsis 7 DAP caryopsis, GSE140166 | 150 bp | pair",Zhonghua 11,Seed,"caryopsis 7 DAP caryopsis, GSE140166",control,pair,150,28385814,90.02%
+SRR11176816,GSE145869,Panicle_control_reproductivestage_WT_rep1,Panicle_control_reproductivestage_WT,"Panicle | panicle, GSE145869 | 101 bp | pair",Swarna,Panicle,"panicle, GSE145869",control,pair,101,30778325,89.38%
+SRR11176818,GSE145869,Panicle_drought_reproductivestage_WT_rep1,Panicle_drought_reproductivestage_WT,"Panicle | panicle, GSE145869 | 101 bp | pair",Swarna,Panicle,"panicle, GSE145869",drought_reproductivestage,pair,101,29864938,87.67%
+SRR11176819,GSE145869,Panicle_drought_reproductivestage_WT_rep2,Panicle_drought_reproductivestage_WT,"Panicle | panicle, GSE145869 | 101 bp | pair",Swarna,Panicle,"panicle, GSE145869",drought_reproductivestage,pair,101,30746216,87.79%
+SRR11176813,GSE145869,Panicle_control_reproductivestage_WT_rep2,Panicle_control_reproductivestage_WT,"Panicle | panicle, GSE145869 | 101 bp | pair",Swarna,Panicle,"panicle, GSE145869",control,pair,101,32855415,90.55%
+SRR11176814,GSE145869,Panicle_control_reproductivestage_WT_rep3,Panicle_control_reproductivestage_WT,"Panicle | panicle, GSE145869 | 101 bp | pair",Swarna,Panicle,"panicle, GSE145869",control,pair,101,34561663,90.39%
+SRR11176817,GSE145869,Panicle_drought_reproductivestage_WT_rep3,Panicle_drought_reproductivestage_WT,"Panicle | panicle, GSE145869 | 101 bp | pair",Swarna,Panicle,"panicle, GSE145869",drought_reproductivestage,pair,101,31588145,88.94%
+SRR11176815,GSE145869,Panicle_control_reproductivestage_WT_rep4,Panicle_control_reproductivestage_WT,"Panicle | panicle, GSE145869 | 101 bp | pair",Swarna,Panicle,"panicle, GSE145869",control,pair,101,32405059,89.47%
+SRR11176820,GSE145869,Panicle_drought_reproductivestage_WT_rep4,Panicle_drought_reproductivestage_WT,"Panicle | panicle, GSE145869 | 101 bp | pair",Swarna,Panicle,"panicle, GSE145869",drought_reproductivestage,pair,101,28261319,86.85%
+SRR11213684,GSE146174,Shoot_cold_24h_WT_rep1,Shoot_cold_24h_WT,"Shoot | seedling, GSE146174 | 150 bp | pair",93-11,Shoot,"seedling, GSE146174",cold_24h,pair,150,32788742,86.36%
+SRR11213677,GSE146174,Shoot_control_24h_WT_rep1,Shoot_control_24h_WT,"Shoot | seedling, GSE146174 | 150 bp | pair",93-11,Shoot,"seedling, GSE146174",control,pair,150,27170708,87.90%
+SRR11213676,GSE146174,Shoot_control_24h_WT_rep2,Shoot_control_24h_WT,"Shoot | seedling, GSE146174 | 150 bp | pair",93-11,Shoot,"seedling, GSE146174",control,pair,150,30062965,88.21%
+SRR11213682,GSE146174,Shoot_cold_24h_WT_rep2,Shoot_cold_24h_WT,"Shoot | seedling, GSE146174 | 150 bp | pair",93-11,Shoot,"seedling, GSE146174",cold_24h,pair,150,31267522,87.06%
+SRR11213678,GSE146174,Shoot_control_24h_WT_rep3,Shoot_control_24h_WT,"Shoot | seedling, GSE146174 | 150 bp | pair",93-11,Shoot,"seedling, GSE146174",control,pair,150,28348773,87.93%
+SRR11213683,GSE146174,Shoot_cold_24h_WT_rep3,Shoot_cold_24h_WT,"Shoot | seedling, GSE146174 | 150 bp | pair",93-11,Shoot,"seedling, GSE146174",cold_24h,pair,150,29404581,87.01%
+SRR11830097,GSE151043,Panicle_control_youngpanicle_WT_rep1,Panicle_control_youngpanicle_WT,"Panicle | young panicle young panicle, GSE151043 | 85 bp | single",Koshihikari,Panicle,"young panicle young panicle, GSE151043",control,single,85,20086107,86.98%
+SRR11830096,GSE151043,Panicle_control_youngpanicle_WT_rep2,Panicle_control_youngpanicle_WT,"Panicle | young panicle young panicle, GSE151043 | 85 bp | single",Koshihikari,Panicle,"young panicle young panicle, GSE151043",control,single,85,17413837,85.96%
+SRR11830095,GSE151043,Panicle_control_youngpanicle_WT_rep3,Panicle_control_youngpanicle_WT,"Panicle | young panicle young panicle, GSE151043 | 85 bp | single",Koshihikari,Panicle,"young panicle young panicle, GSE151043",control,single,85,19865261,86.59%
+SRR12165262,GSE153954,Seed_control_16DAFnucellarepidermis_WT_rep1,Seed_control_16DAFnucellarepidermis_WT,"Seed | developing grain 16 DAF nucellar epidermis, GSE153954 | 101 bp | single",Nipponbare,Seed,"developing grain 16 DAF nucellar epidermis, GSE153954",control,single,101,104703749,80.55%
+SRR12165252,GSE153954,Seed_control_16DAFnucellarepidermis_WT_rep2,Seed_control_16DAFnucellarepidermis_WT,"Seed | developing grain 16 DAF nucellar epidermis, GSE153954 | 101 bp | single",Nipponbare,Seed,"developing grain 16 DAF nucellar epidermis, GSE153954",control,single,101,20140019,66.25%
+SRR12165257,GSE153954,Seed_control_16DAFnucellarepidermis_WT_rep3,Seed_control_16DAFnucellarepidermis_WT,"Seed | developing grain 16 DAF nucellar epidermis, GSE153954 | 101 bp | single",Nipponbare,Seed,"developing grain 16 DAF nucellar epidermis, GSE153954",control,single,101,21891847,79.26%
+SRR12165268,GSE153954,Seed_control_8DAFnucellarepidermis_WT_rep1,Seed_control_8DAFnucellarepidermis_WT,"Seed | developing grain 8 DAF nucellar epidermis, GSE153954 | 101 bp | single",Nipponbare,Seed,"developing grain 8 DAF nucellar epidermis, GSE153954",control,single,101,21090365,76.23%
+SRR12873468,GSE159816,Leaf_drought_drought_WT_rep1,Leaf_drought_drought_WT,"Leaf | vegetative stage, GSE159816 | 125 bp | pair",IAPAR9,Leaf,"vegetative stage, GSE159816",drought_drought,pair,125,30254955,89.39%
+SRR12873469,GSE159816,Leaf_drought_drought_WT_rep2,Leaf_drought_drought_WT,"Leaf | vegetative stage, GSE159816 | 125 bp | pair",IAPAR9,Leaf,"vegetative stage, GSE159816",drought_drought,pair,125,27510620,90.10%
+SRR12873462,GSE159816,Leaf_control_0_WT_rep1,Leaf_control_0_WT,"Leaf | vegetative stage, GSE159816 | 125 bp | pair",IAPAR9,Leaf,"vegetative stage, GSE159816",control,pair,125,27695187,90.02%
+SRR12873463,GSE159816,Leaf_control_0_WT_rep2,Leaf_control_0_WT,"Leaf | vegetative stage, GSE159816 | 125 bp | pair",IAPAR9,Leaf,"vegetative stage, GSE159816",control,pair,125,23010846,89.39%
+SRR12873461,GSE159816,Leaf_control_0_WT_rep3,Leaf_control_0_WT,"Leaf | vegetative stage, GSE159816 | 125 bp | pair",IAPAR9,Leaf,"vegetative stage, GSE159816",control,pair,125,26178224,88.64%
+SRR12873467,GSE159816,Leaf_drought_drought_WT_rep3,Leaf_drought_drought_WT,"Leaf | vegetative stage, GSE159816 | 125 bp | pair",IAPAR9,Leaf,"vegetative stage, GSE159816",drought_drought,pair,125,27824612,89.27%
+SRR19600045,GSE183241,Seedling_heat_heat_WT_rep1,Seedling_heat_heat_WT,"Seedling | 4-leaf seedling, GSE183241 | 74-150 bp | pair",Zhonghua 11,Seedling,"4-leaf seedling, GSE183241",heat_heat,pair,74-150,34437709,80.83%
+SRR19600046,GSE183241,Seedling_heat_heat_WT_rep2,Seedling_heat_heat_WT,"Seedling | 4-leaf seedling, GSE183241 | 74-150 bp | pair",Zhonghua 11,Seedling,"4-leaf seedling, GSE183241",heat_heat,pair,74-150,31550673,78.20%
+SRR19600048,GSE183241,Seedling_control_0_WT_rep1,Seedling_control_0_WT,"Seedling | 4-leaf seedling, GSE183241 | 74-150 bp | pair",Zhonghua 11,Seedling,"4-leaf seedling, GSE183241",control,pair,74-150,34520691,89.52%
+SRR19600038,GSE183241,Panicle_heat_heat_WT_rep1,Panicle_heat_heat_WT,"Panicle | panicle, GSE183241 | 150 bp | pair",Zhonghua 11,Panicle,"panicle, GSE183241",heat_heat,pair,150,46359848,84.00%
+SRR19600039,GSE183241,Panicle_heat_heat_WT_rep2,Panicle_heat_heat_WT,"Panicle | panicle, GSE183241 | 150 bp | pair",Zhonghua 11,Panicle,"panicle, GSE183241",heat_heat,pair,150,49202587,84.11%
+SRR19600050,GSE183241,Seedling_control_0_WT_rep2,Seedling_control_0_WT,"Seedling | 4-leaf seedling, GSE183241 | 74-150 bp | pair",Zhonghua 11,Seedling,"4-leaf seedling, GSE183241",control,pair,74-150,36109573,89.14%
+SRR19600041,GSE183241,Panicle_control_0_WT_rep1,Panicle_control_0_WT,"Panicle | panicle, GSE183241 | 150 bp | pair",Zhonghua 11,Panicle,"panicle, GSE183241",control,pair,150,36709492,81.09%
+SRR19600043,GSE183241,Seedling_drought_drought_WT_rep1,Seedling_drought_drought_WT,"Seedling | 4-leaf seedling, GSE183241 | 74-150 bp | pair",Zhonghua 11,Seedling,"4-leaf seedling, GSE183241",drought_drought,pair,74-150,50427115,71.12%
+SRR19600049,GSE183241,Seedling_control_0_WT_rep3,Seedling_control_0_WT,"Seedling | 4-leaf seedling, GSE183241 | 74-150 bp | pair",Zhonghua 11,Seedling,"4-leaf seedling, GSE183241",control,pair,74-150,27753980,89.25%
+SRR19600040,GSE183241,Panicle_control_0_WT_rep2,Panicle_control_0_WT,"Panicle | panicle, GSE183241 | 150 bp | pair",Zhonghua 11,Panicle,"panicle, GSE183241",control,pair,150,35074320,83.74%
+SRR19600044,GSE183241,Seedling_drought_drought_WT_rep2,Seedling_drought_drought_WT,"Seedling | 4-leaf seedling, GSE183241 | 74-150 bp | pair",Zhonghua 11,Seedling,"4-leaf seedling, GSE183241",drought_drought,pair,74-150,35887822,70.60%
+SRR19600047,GSE183241,Seedling_heat_heat_WT_rep3,Seedling_heat_heat_WT,"Seedling | 4-leaf seedling, GSE183241 | 74-150 bp | pair",Zhonghua 11,Seedling,"4-leaf seedling, GSE183241",heat_heat,pair,74-150,29046480,78.56%
+SRR19600042,GSE183241,Seedling_drought_drought_WT_rep3,Seedling_drought_drought_WT,"Seedling | 4-leaf seedling, GSE183241 | 74-150 bp | pair",Zhonghua 11,Seedling,"4-leaf seedling, GSE183241",drought_drought,pair,74-150,42667291,70.47%
+SRR19786643,GSE206706,Root_control_0h_aoc_rep1,Root_control_0h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",control,pair,150,55034779,88.76%
+SRR19786645,GSE206706,Root_salt_6h_WT_rep1,Root_salt_6h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_6h,pair,150,43545360,87.10%
+SRR19786651,GSE206706,Root_control_0h_aoc_rep2,Root_control_0h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",control,pair,150,39486508,90.07%
+SRR19786654,GSE206706,Root_salt_1h_WT_rep1,Root_salt_1h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_1h,pair,150,43257608,89.45%
+SRR19786655,GSE206706,Root_control_0h_WT_rep1,Root_control_0h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",control,pair,150,46432375,89.31%
+SRR19786658,GSE206706,Root_salt_1h_aoc_rep1,Root_salt_1h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_1h,pair,150,44860936,88.08%
+SRR19786641,GSE206706,Root_salt_6h_aoc_rep1,Root_salt_6h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_6h,pair,150,46718908,87.49%
+SRR19786642,GSE206706,Root_salt_1h_aoc_rep2,Root_salt_1h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_1h,pair,150,43104945,87.96%
+SRR19786644,GSE206706,Root_salt_72h_WT_rep1,Root_salt_72h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_72h,pair,150,42257553,88.21%
+SRR19786646,GSE206706,Root_salt_1h_WT_rep2,Root_salt_1h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_1h,pair,150,99810311,88.54%
+SRR19786659,GSE206706,Root_control_0h_aoc_rep3,Root_control_0h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",control,pair,150,45403462,88.90%
+SRR19786661,GSE206706,Root_salt_6h_WT_rep2,Root_salt_6h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_6h,pair,150,44294652,87.82%
+SRR19786663,GSE206706,Root_control_0h_WT_rep2,Root_control_0h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",control,pair,150,46776232,88.83%
+SRR19786648,GSE206706,Root_salt_72h_aoc_rep1,Root_salt_72h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_72h,pair,150,44695278,87.48%
+SRR19786650,GSE206706,Root_salt_1h_aoc_rep3,Root_salt_1h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_1h,pair,150,42805073,88.75%
+SRR19786653,GSE206706,Root_salt_6h_WT_rep3,Root_salt_6h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_6h,pair,150,46190536,88.91%
+SRR19786656,GSE206706,Root_salt_72h_aoc_rep2,Root_salt_72h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_72h,pair,150,41025566,88.63%
+SRR19786662,GSE206706,Root_salt_1h_WT_rep3,Root_salt_1h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_1h,pair,150,48053831,88.37%
+SRR19786640,GSE206706,Root_salt_72h_aoc_rep3,Root_salt_72h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_72h,pair,150,44429014,88.17%
+SRR19786647,GSE206706,Root_control_0h_WT_rep3,Root_control_0h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",control,pair,150,46936371,88.11%
+SRR19786649,GSE206706,Root_salt_6h_aoc_rep2,Root_salt_6h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_6h,pair,150,43917927,87.71%
+SRR19786652,GSE206706,Root_salt_72h_WT_rep2,Root_salt_72h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_72h,pair,150,51989311,87.88%
+SRR19786657,GSE206706,Root_salt_6h_aoc_rep3,Root_salt_6h_aoc,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_6h,pair,150,44893541,87.05%
+SRR19786660,GSE206706,Root_salt_72h_WT_rep3,Root_salt_72h_WT,"Root | seedling hydroponic, GSE206706 | 150 bp | pair",Kitaake,Root,"seedling hydroponic, GSE206706",salt_72h,pair,150,40454175,88.12%
+SRR21377677,GSE212443,Panicle_control_2mmyoungpanicle_WT_rep1,Panicle_control_2mmyoungpanicle_WT,"Panicle | young panicle, GSE212443 | 90-150 bp | pair",9522,Panicle,"young panicle, GSE212443",control,pair,90-150,22740632,88.99%
+SRR21377678,GSE212443,Panicle_control_2mmyoungpanicle_WT_rep2,Panicle_control_2mmyoungpanicle_WT,"Panicle | young panicle, GSE212443 | 90-150 bp | pair",9522,Panicle,"young panicle, GSE212443",control,pair,90-150,22208721,89.35%
+SRR21377693,GSE212443,Panicle_heat_2mmyoungpanicle_WT_rep1,Panicle_heat_2mmyoungpanicle_WT,"Panicle | young panicle, GSE212443 | 90-150 bp | pair",9522,Panicle,"young panicle, GSE212443",heat_2mmyoungpanicle,pair,90-150,11771730,88.69%
+SRR21377694,GSE212443,Panicle_heat_2mmyoungpanicle_WT_rep2,Panicle_heat_2mmyoungpanicle_WT,"Panicle | young panicle, GSE212443 | 90-150 bp | pair",9522,Panicle,"young panicle, GSE212443",heat_2mmyoungpanicle,pair,90-150,12203601,88.42%
+SRR21377679,GSE212443,Panicle_control_2mmyoungpanicle_WT_rep3,Panicle_control_2mmyoungpanicle_WT,"Panicle | young panicle, GSE212443 | 90-150 bp | pair",9522,Panicle,"young panicle, GSE212443",control,pair,90-150,22117496,89.00%
+SRR21377696,GSE212443,Panicle_heat_2mmyoungpanicle_WT_rep3,Panicle_heat_2mmyoungpanicle_WT,"Panicle | young panicle, GSE212443 | 90-150 bp | pair",9522,Panicle,"young panicle, GSE212443",heat_2mmyoungpanicle,pair,90-150,11164888,90.17%
+SRR22854094,GSE221542,Shoot_heat_60min_WT_rep1,Shoot_heat_60min_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",heat_60min,pair,101,35770376,89.17%
+SRR22854097,GSE221542,Shoot_heat_30min_WT_rep1,Shoot_heat_30min_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",heat_30min,pair,101,41293904,89.29%
+SRR22854101,GSE221542,Shoot_control_0_WT_rep1,Shoot_control_0_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",control,pair,101,41890723,89.22%
+SRR22854106,GSE221542,Shoot_drought_severe_WT_rep1,Shoot_drought_severe_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",drought_severe,pair,101,34549420,87.65%
+SRR22854108,GSE221542,Shoot_drought_severe_WT_rep2,Shoot_drought_severe_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",drought_severe,pair,101,32173620,89.41%
+SRR22854096,GSE221542,Shoot_heat_60min_WT_rep2,Shoot_heat_60min_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",heat_60min,pair,101,44408063,88.34%
+SRR22854098,GSE221542,Shoot_heat_30min_WT_rep2,Shoot_heat_30min_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",heat_30min,pair,101,47608704,88.86%
+SRR22854100,GSE221542,Shoot_control_0_WT_rep2,Shoot_control_0_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",control,pair,101,37425430,87.94%
+SRR22854102,GSE221542,Shoot_control_0_WT_rep3,Shoot_control_0_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",control,pair,101,37425297,89.14%
+SRR22854095,GSE221542,Shoot_heat_60min_WT_rep3,Shoot_heat_60min_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",heat_60min,pair,101,47386274,88.71%
+SRR22854099,GSE221542,Shoot_heat_30min_WT_rep3,Shoot_heat_30min_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",heat_30min,pair,101,42839419,89.56%
+SRR22854107,GSE221542,Shoot_drought_severe_WT_rep3,Shoot_drought_severe_WT,"Shoot | seedling, GSE221542 | 101 bp | pair",Nipponbare,Shoot,"seedling, GSE221542",drought_severe,pair,101,37025916,88.92%
+SRR23921022,GSE227706,Panicle_control_earlyinflorescencemeristem_WT_rep1,Panicle_control_earlyinflorescencemeristem_WT,"Panicle | early inflorescence meristem early inflorescence meristem, GSE227706 | 101 bp | single",Nipponbare,Panicle,"early inflorescence meristem early inflorescence meristem, GSE227706",control,single,101,17136521,85.55%
+SRR23921025,GSE227706,Panicle_control_earlyinflorescencemeristem_WT_rep2,Panicle_control_earlyinflorescencemeristem_WT,"Panicle | early inflorescence meristem early inflorescence meristem, GSE227706 | 101 bp | single",Nipponbare,Panicle,"early inflorescence meristem early inflorescence meristem, GSE227706",control,single,101,27021908,86.31%
+SRR23921023,GSE227706,Panicle_control_earlyinflorescencemeristem_WT_rep3,Panicle_control_earlyinflorescencemeristem_WT,"Panicle | early inflorescence meristem early inflorescence meristem, GSE227706 | 101 bp | single",Nipponbare,Panicle,"early inflorescence meristem early inflorescence meristem, GSE227706",control,single,101,17002527,82.96%
+SRR23921024,GSE227706,Panicle_control_earlyinflorescencemeristem_WT_rep4,Panicle_control_earlyinflorescencemeristem_WT,"Panicle | early inflorescence meristem early inflorescence meristem, GSE227706 | 101 bp | single",Nipponbare,Panicle,"early inflorescence meristem early inflorescence meristem, GSE227706",control,single,101,17170664,83.87%
+SRR24639537,GSE232779,Anther_control_normaltemperature_WT_rep1,Anther_control_normaltemperature_WT,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",control,single,47,21759281,65.37%
+SRR24639534,GSE232779,Anther_control_normaltemperature_ago1d_rep1,Anther_control_normaltemperature_ago1d,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",control,single,47,22637500,63.41%
+SRR24639535,GSE232779,Anther_control_normaltemperature_ago1d_rep2,Anther_control_normaltemperature_ago1d,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",control,single,47,20694646,64.31%
+SRR24639539,GSE232779,Anther_control_normaltemperature_WT_rep2,Anther_control_normaltemperature_WT,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",control,single,47,19804681,64.11%
+SRR24639536,GSE232779,Anther_control_normaltemperature_ago1d_rep3,Anther_control_normaltemperature_ago1d,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",control,single,47,20537141,64.08%
+SRR24639538,GSE232779,Anther_control_normaltemperature_WT_rep3,Anther_control_normaltemperature_WT,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",control,single,47,22225308,63.75%
+SRR26500611,GSE246145,Root_cold_24hrootsonly_WT_rep1,Root_cold_24hrootsonly_WT,"Root | seedling, GSE246145 | 151 bp | pair",Kitaake,Root,"seedling, GSE246145",cold_24hrootsonly,pair,151,27272343,83.29%
+SRR26500623,GSE246145,Root_cold_24h_WT_rep1,Root_cold_24h_WT,"Root | seedling, GSE246145 | 151 bp | pair",Kitaake,Root,"seedling, GSE246145",cold_24h,pair,151,19962694,78.83%
+SRR26500624,GSE246145,Root_cold_24h_WT_rep2,Root_cold_24h_WT,"Root | seedling, GSE246145 | 151 bp | pair",Kitaake,Root,"seedling, GSE246145",cold_24h,pair,151,21401448,78.98%
+SRR26500622,GSE246145,Root_cold_24h_WT_rep3,Root_cold_24h_WT,"Root | seedling, GSE246145 | 151 bp | pair",Kitaake,Root,"seedling, GSE246145",cold_24h,pair,151,21022526,82.01%
+SRR26500605,GSE246145,Root_control_0h_WT_rep1,Root_control_0h_WT,"Root | seedling, GSE246145 | 151 bp | pair",Kitaake,Root,"seedling, GSE246145",control,pair,151,18840203,85.23%
+SRR26500612,GSE246145,Root_cold_24hrootsonly_WT_rep2,Root_cold_24hrootsonly_WT,"Root | seedling, GSE246145 | 151 bp | pair",Kitaake,Root,"seedling, GSE246145",cold_24hrootsonly,pair,151,22408119,84.17%
+SRR26500604,GSE246145,Root_control_0h_WT_rep2,Root_control_0h_WT,"Root | seedling, GSE246145 | 151 bp | pair",Kitaake,Root,"seedling, GSE246145",control,pair,151,27572753,86.96%
+SRR26500606,GSE246145,Root_control_0h_WT_rep3,Root_control_0h_WT,"Root | seedling, GSE246145 | 151 bp | pair",Kitaake,Root,"seedling, GSE246145",control,pair,151,17885016,87.55%
+SRR26500610,GSE246145,Root_cold_24hrootsonly_WT_rep3,Root_cold_24hrootsonly_WT,"Root | seedling, GSE246145 | 151 bp | pair",Kitaake,Root,"seedling, GSE246145",cold_24hrootsonly,pair,151,17757239,84.47%
+SRR26936277,GSE248536,Anther_control_stage10_WT_rep1,Anther_control_stage10_WT,"Anther | anther stage 10, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE248536",control,pair,150,22797695,84.61%
+SRR26936280,GSE248536,Anther_control_stage12_WT_rep1,Anther_control_stage12_WT,"Anther | anther stage 12, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 12, GSE248536",control,pair,150,22286873,84.47%
+SRR26936274,GSE248536,Anther_control_stage10_ostie1-1_rep1,Anther_control_stage10_ostie1-1,"Anther | anther stage 10, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE248536",control,pair,150,22185307,88.91%
+SRR26936282,GSE248536,Anther_control_stage12_WT_rep2,Anther_control_stage12_WT,"Anther | anther stage 12, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 12, GSE248536",control,pair,150,22215258,83.68%
+SRR26936279,GSE248536,Anther_control_stage12_ostie1-1_rep1,Anther_control_stage12_ostie1-1,"Anther | anther stage 12, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 12, GSE248536",control,pair,150,23592651,87.01%
+SRR26936275,GSE248536,Anther_control_stage10_WT_rep2,Anther_control_stage10_WT,"Anther | anther stage 10, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE248536",control,pair,150,23501493,91.54%
+SRR26936276,GSE248536,Anther_control_stage10_WT_rep3,Anther_control_stage10_WT,"Anther | anther stage 10, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE248536",control,pair,150,22122702,85.96%
+SRR26936278,GSE248536,Anther_control_stage12_ostie1-1_rep2,Anther_control_stage12_ostie1-1,"Anther | anther stage 12, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 12, GSE248536",control,pair,150,23341535,81.82%
+SRR26936281,GSE248536,Anther_control_stage12_WT_rep3,Anther_control_stage12_WT,"Anther | anther stage 12, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 12, GSE248536",control,pair,150,23600688,84.51%
+SRR26936283,GSE248536,Anther_control_stage10_ostie1-1_rep2,Anther_control_stage10_ostie1-1,"Anther | anther stage 10, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE248536",control,pair,150,23821512,73.30%
+SRR26936284,GSE248536,Anther_control_stage10_ostie1-1_rep3,Anther_control_stage10_ostie1-1,"Anther | anther stage 10, GSE248536 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE248536",control,pair,150,22127266,89.30%
+SRR27197637,GSE250072,Anther_control_stage11_WT_rep1,Anther_control_stage11_WT,"Anther | anther stage 11, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 11, GSE250072",control,pair,150,22251461,85.79%
+SRR27197642,GSE250072,Anther_control_stage10_WT_rep1,Anther_control_stage10_WT,"Anther | anther stage 10, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE250072",control,pair,150,22787757,86.91%
+SRR27197639,GSE250072,Anther_control_stage10_nup1_rep1,Anther_control_stage10_nup1,"Anther | anther stage 10, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE250072",control,pair,150,26005809,85.50%
+SRR27197640,GSE250072,Anther_control_stage11_WT_rep2,Anther_control_stage11_WT,"Anther | anther stage 11, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 11, GSE250072",control,pair,150,24258924,85.94%
+SRR27197641,GSE250072,Anther_control_stage10_nup1_rep2,Anther_control_stage10_nup1,"Anther | anther stage 10, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE250072",control,pair,150,19969227,85.46%
+SRR27197644,GSE250072,Anther_control_stage10_WT_rep2,Anther_control_stage10_WT,"Anther | anther stage 10, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE250072",control,pair,150,21462926,86.92%
+SRR27197633,GSE250072,Anther_control_stage11_nup1_rep1,Anther_control_stage11_nup1,"Anther | anther stage 11, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 11, GSE250072",control,pair,150,21289975,82.63%
+SRR27197634,GSE250072,Anther_control_stage11_nup1_rep2,Anther_control_stage11_nup1,"Anther | anther stage 11, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 11, GSE250072",control,pair,150,21054841,82.75%
+SRR27197635,GSE250072,Anther_control_stage11_nup1_rep3,Anther_control_stage11_nup1,"Anther | anther stage 11, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 11, GSE250072",control,pair,150,23356887,82.51%
+SRR27197636,GSE250072,Anther_control_stage11_WT_rep3,Anther_control_stage11_WT,"Anther | anther stage 11, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 11, GSE250072",control,pair,150,25706095,87.18%
+SRR27197638,GSE250072,Anther_control_stage10_nup1_rep3,Anther_control_stage10_nup1,"Anther | anther stage 10, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE250072",control,pair,150,23646570,81.96%
+SRR27197643,GSE250072,Anther_control_stage10_WT_rep3,Anther_control_stage10_WT,"Anther | anther stage 10, GSE250072 | 150 bp | pair",not stated (GEO),Anther,"anther stage 10, GSE250072",control,pair,150,20628155,85.99%
+SRR28046739,GSE256331,Panicle_control_panicle_WT_rep1,Panicle_control_panicle_WT,"Panicle | panicle panicle, GSE256331 | 150 bp | pair",Nipponbare,Panicle,"panicle panicle, GSE256331",control,pair,150,41825525,74.71%
+SRR28046740,GSE256331,Panicle_control_panicle_WT_rep2,Panicle_control_panicle_WT,"Panicle | panicle panicle, GSE256331 | 150 bp | pair",Nipponbare,Panicle,"panicle panicle, GSE256331",control,pair,150,30043476,73.76%
+SRR28046741,GSE256331,Panicle_control_panicle_WT_rep3,Panicle_control_panicle_WT,"Panicle | panicle panicle, GSE256331 | 150 bp | pair",Nipponbare,Panicle,"panicle panicle, GSE256331",control,pair,150,28579866,73.08%
+SRR32225157,GSE288713,Leaf_drought_day5_WT_rep1,Leaf_drought_day5_WT,"Leaf | seedling, GSE288713 | 151 bp | pair",Koshihikari,Leaf,"seedling, GSE288713",drought_day5,pair,151,11159785,73.75%
+SRR32225111,GSE288713,Leaf_control_day5_WT_rep1,Leaf_control_day5_WT,"Leaf | seedling, GSE288713 | 151 bp | pair",Koshihikari,Leaf,"seedling, GSE288713",control,pair,151,18202651,80.85%
+SRR32225180,GSE288713,Leaf_drought_day5_WT_rep2,Leaf_drought_day5_WT,"Leaf | seedling, GSE288713 | 151 bp | pair",Koshihikari,Leaf,"seedling, GSE288713",drought_day5,pair,151,14632842,77.28%
+SRR32225190,GSE288713,Leaf_drought_day5_WT_rep3,Leaf_drought_day5_WT,"Leaf | seedling, GSE288713 | 151 bp | pair",Koshihikari,Leaf,"seedling, GSE288713",drought_day5,pair,151,34419740,72.38%
+SRR32225213,GSE288713,Leaf_control_day5_WT_rep2,Leaf_control_day5_WT,"Leaf | seedling, GSE288713 | 151 bp | pair",Koshihikari,Leaf,"seedling, GSE288713",control,pair,151,21837778,79.84%
+SRR32225273,GSE288713,Leaf_control_day5_WT_rep3,Leaf_control_day5_WT,"Leaf | seedling, GSE288713 | 151 bp | pair",Koshihikari,Leaf,"seedling, GSE288713",control,pair,151,20761871,73.21%
+SRR33313502,GSE295637,Leaf_heat_30min_WT_rep1,Leaf_heat_30min_WT,"Leaf | mature 3rd leaf segment 3, GSE295637 | 101 bp | pair",Nipponbare,Leaf,"mature 3rd leaf segment 3, GSE295637",heat_30min,pair,101,40008476,89.81%
+SRR33313518,GSE295637,Leaf_heat_30min_WT_rep2,Leaf_heat_30min_WT,"Leaf | mature 3rd leaf segment 3, GSE295637 | 101 bp | pair",Nipponbare,Leaf,"mature 3rd leaf segment 3, GSE295637",heat_30min,pair,101,35047870,90.03%
+SRR33313543,GSE295637,Leaf_control_30min_WT_rep3,Leaf_control_30min_WT,"Leaf | mature 3rd leaf segment 3, GSE295637 | 101 bp | pair",Nipponbare,Leaf,"mature 3rd leaf segment 3, GSE295637",control,pair,101,59906817,88.57%
+SRR33313513,GSE295637,Leaf_heat_30min_WT_rep4,Leaf_heat_30min_WT,"Leaf | mature 3rd leaf segment 3, GSE295637 | 101 bp | pair",Nipponbare,Leaf,"mature 3rd leaf segment 3, GSE295637",heat_30min,pair,101,58651203,90.00%
+SRR33313558,GSE295637,Leaf_control_30min_WT_rep5,Leaf_control_30min_WT,"Leaf | mature 3rd leaf segment 3, GSE295637 | 101 bp | pair",Nipponbare,Leaf,"mature 3rd leaf segment 3, GSE295637",control,pair,101,38265783,89.19%
+SRR33313511,GSE295637,Leaf_heat_30min_WT_rep6,Leaf_heat_30min_WT,"Leaf | mature 3rd leaf segment 3, GSE295637 | 101 bp | pair",Nipponbare,Leaf,"mature 3rd leaf segment 3, GSE295637",heat_30min,pair,101,58093626,89.69%
+SRR33313552,GSE295637,Leaf_control_30min_WT_rep7,Leaf_control_30min_WT,"Leaf | mature 3rd leaf segment 3, GSE295637 | 101 bp | pair",Nipponbare,Leaf,"mature 3rd leaf segment 3, GSE295637",control,pair,101,36980727,88.84%
+SRR33313548,GSE295637,Leaf_control_30min_WT_rep8,Leaf_control_30min_WT,"Leaf | mature 3rd leaf segment 3, GSE295637 | 101 bp | pair",Nipponbare,Leaf,"mature 3rd leaf segment 3, GSE295637",control,pair,101,41560954,87.38%
+SRR5134064,GSE92989,Root_control_0d_WT_rep1,Root_control_0d_WT,"Root | 4-week seedling in soil, GSE92989 | 100 bp | pair",japonica,Root,"4-week seedling in soil, GSE92989",control,pair,100,23136267,87.93%
+SRR5134066,GSE92989,Root_drought_2d_WT_rep1,Root_drought_2d_WT,"Root | 4-week seedling in soil, GSE92989 | 100 bp | pair",japonica,Root,"4-week seedling in soil, GSE92989",drought_2d,pair,100,20089661,87.39%
+SRR5134067,GSE92989,Root_drought_3d_WT_rep1,Root_drought_3d_WT,"Root | 4-week seedling in soil, GSE92989 | 100 bp | pair",japonica,Root,"4-week seedling in soil, GSE92989",drought_3d,pair,100,20518718,84.56%
+SRR5134063,GSE92989,Root_control_0d_WT_rep2,Root_control_0d_WT,"Root | 4-week seedling in soil, GSE92989 | 100 bp | pair",japonica,Root,"4-week seedling in soil, GSE92989",control,pair,100,20505069,86.35%
+SRR5134065,GSE92989,Root_drought_2d_WT_rep2,Root_drought_2d_WT,"Root | 4-week seedling in soil, GSE92989 | 100 bp | pair",japonica,Root,"4-week seedling in soil, GSE92989",drought_2d,pair,100,24454395,87.91%
+SRR5134068,GSE92989,Root_drought_3d_WT_rep2,Root_drought_3d_WT,"Root | 4-week seedling in soil, GSE92989 | 100 bp | pair",japonica,Root,"4-week seedling in soil, GSE92989",drought_3d,pair,100,20524443,85.52%
+SRR25884996,PRJNA1011474,Leaf_cold_8dseedling_WT_rep1,Leaf_cold_8dseedling_WT,"Leaf | seedling 8 d, PRJNA1011474 | 150 bp | pair",Nipponbare,Leaf,"seedling 8 d, PRJNA1011474",cold_8dseedling,pair,150,23764318,86.82%
+SRR25884988,PRJNA1011474,Leaf_control_8dseedling_WT_rep1,Leaf_control_8dseedling_WT,"Leaf | seedling 8 d, PRJNA1011474 | 150 bp | pair",Nipponbare,Leaf,"seedling 8 d, PRJNA1011474",control,pair,150,24220756,90.53%
+SRR25884995,PRJNA1011474,Leaf_cold_8dseedling_WT_rep2,Leaf_cold_8dseedling_WT,"Leaf | seedling 8 d, PRJNA1011474 | 150 bp | pair",Nipponbare,Leaf,"seedling 8 d, PRJNA1011474",cold_8dseedling,pair,150,24262492,86.79%
+SRR25884998,PRJNA1011474,Leaf_control_8dseedling_WT_rep2,Leaf_control_8dseedling_WT,"Leaf | seedling 8 d, PRJNA1011474 | 150 bp | pair",Nipponbare,Leaf,"seedling 8 d, PRJNA1011474",control,pair,150,23106072,90.81%
+SRR25884997,PRJNA1011474,Leaf_control_8dseedling_WT_rep3,Leaf_control_8dseedling_WT,"Leaf | seedling 8 d, PRJNA1011474 | 150 bp | pair",Nipponbare,Leaf,"seedling 8 d, PRJNA1011474",control,pair,150,23959510,90.54%
+SRR25884981,PRJNA1011474,Leaf_cold_8dseedling_WT_rep3,Leaf_cold_8dseedling_WT,"Leaf | seedling 8 d, PRJNA1011474 | 150 bp | pair",Nipponbare,Leaf,"seedling 8 d, PRJNA1011474",cold_8dseedling,pair,150,22561486,87.49%
+SRR32128828,PRJNA1215770,Anther_control_flowering_WT_rep1,Anther_control_flowering_WT,"Anther | anther, PRJNA1215770 | 150 bp | pair",R996,Anther,"anther, PRJNA1215770",control,pair,150,23187202,87.17%
+SRR32128835,PRJNA1215770,Anther_heat_flowering_WT_rep2,Anther_heat_flowering_WT,"Anther | anther, PRJNA1215770 | 150 bp | pair",R996,Anther,"anther, PRJNA1215770",heat_flowering,pair,150,22807727,85.85%
+SRR32128826,PRJNA1215770,Anther_control_flowering_WT_rep3,Anther_control_flowering_WT,"Anther | anther, PRJNA1215770 | 150 bp | pair",R996,Anther,"anther, PRJNA1215770",control,pair,150,23700108,87.27%
+SRR32128836,PRJNA1215770,Anther_heat_flowering_WT_rep4,Anther_heat_flowering_WT,"Anther | anther, PRJNA1215770 | 150 bp | pair",R996,Anther,"anther, PRJNA1215770",heat_flowering,pair,150,22894881,85.72%
+SRR32128832,PRJNA1215770,Anther_heat_flowering_WT_rep5,Anther_heat_flowering_WT,"Anther | anther, PRJNA1215770 | 150 bp | pair",R996,Anther,"anther, PRJNA1215770",heat_flowering,pair,150,22359594,85.60%
+SRR32128827,PRJNA1215770,Anther_control_flowering_WT_rep6,Anther_control_flowering_WT,"Anther | anther, PRJNA1215770 | 150 bp | pair",R996,Anther,"anther, PRJNA1215770",control,pair,150,22526768,87.34%
+SRR33246129,PRJNA1254103,Root_control_acute_WT_rep1,Root_control_acute_WT,"Root | seedling, PRJNA1254103 | 150 bp | pair",Nagina 22,Root,"seedling, PRJNA1254103",control,pair,150,22304414,87.81%
+SRR33246126,PRJNA1254103,Root_heat_acute_WT_rep1,Root_heat_acute_WT,"Root | seedling, PRJNA1254103 | 150 bp | pair",Nagina 22,Root,"seedling, PRJNA1254103",heat_acute,pair,150,25257976,82.47%
+SRR33246134,PRJNA1254103,Root_heat_acute_WT_rep2,Root_heat_acute_WT,"Root | seedling, PRJNA1254103 | 150 bp | pair",Nagina 22,Root,"seedling, PRJNA1254103",heat_acute,pair,150,21104166,81.56%
+SRR33246128,PRJNA1254103,Root_control_acute_WT_rep2,Root_control_acute_WT,"Root | seedling, PRJNA1254103 | 150 bp | pair",Nagina 22,Root,"seedling, PRJNA1254103",control,pair,150,24700667,87.01%
+SRR33246135,PRJNA1254103,Root_heat_acute_WT_rep3,Root_heat_acute_WT,"Root | seedling, PRJNA1254103 | 150 bp | pair",Nagina 22,Root,"seedling, PRJNA1254103",heat_acute,pair,150,19674132,81.62%
+SRR33246127,PRJNA1254103,Root_control_acute_WT_rep3,Root_control_acute_WT,"Root | seedling, PRJNA1254103 | 150 bp | pair",Nagina 22,Root,"seedling, PRJNA1254103",control,pair,150,19976209,87.30%
+SRR8051561,PRJNA482217,Seed_control_seedtissueatlas_WT_rep1,Seed_control_seedtissueatlas_WT,"Seed | seed seed (tissue atlas), PRJNA482217 | 100 bp | pair",Nipponbare,Seed,"seed seed (tissue atlas), PRJNA482217",control,pair,100,108846409,75.25%
+SRR7974062,PRJNA482217,Seed_control_seedtissueatlas_WT_rep2,Seed_control_seedtissueatlas_WT,"Seed | seed seed (tissue atlas), PRJNA482217 | 100 bp | pair",Nipponbare,Seed,"seed seed (tissue atlas), PRJNA482217",control,pair,100,73441791,74.14%
+SRR7974059,PRJNA482217,Seed_control_seedtissueatlas_WT_rep3,Seed_control_seedtissueatlas_WT,"Seed | seed seed (tissue atlas), PRJNA482217 | 100 bp | pair",Nipponbare,Seed,"seed seed (tissue atlas), PRJNA482217",control,pair,100,60095379,74.68%
+SRR8848643,PRJNA530826,Shoot_salt_24h_WT_rep1,Shoot_salt_24h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",salt_24h,pair,148-149,26465215,90.26%
+SRR8848648,PRJNA530826,Shoot_salt_6h_WT_rep1,Shoot_salt_6h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",salt_6h,pair,148-149,33547626,89.01%
+SRR8848694,PRJNA530826,Shoot_heat_6h_WT_rep2,Shoot_heat_6h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",heat_6h,pair,148-149,14991564,87.34%
+SRR8848706,PRJNA530826,Shoot_drought_24h_WT_rep2,Shoot_drought_24h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",drought_24h,pair,148-149,32922441,89.96%
+SRR8848647,PRJNA530826,Shoot_salt_6h_WT_rep3,Shoot_salt_6h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",salt_6h,pair,148-149,32715688,88.81%
+SRR8848693,PRJNA530826,Shoot_heat_6h_WT_rep4,Shoot_heat_6h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",heat_6h,pair,148-149,17329339,88.04%
+SRR8848704,PRJNA530826,Shoot_drought_6h_WT_rep5,Shoot_drought_6h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",drought_6h,pair,148-149,25133917,88.24%
+SRR8848653,PRJNA530826,Shoot_heat_6h_WT_rep6,Shoot_heat_6h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",heat_6h,pair,148-149,22133544,89.75%
+SRR8848700,PRJNA530826,Shoot_heat_24h_WT_rep3,Shoot_heat_24h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",heat_24h,pair,148-149,20411563,81.13%
+SRR8848705,PRJNA530826,Shoot_drought_24h_WT_rep4,Shoot_drought_24h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",drought_24h,pair,148-149,28453004,89.32%
+SRR8848649,PRJNA530826,Shoot_salt_6h_WT_rep7,Shoot_salt_6h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",salt_6h,pair,148-149,30683415,89.19%
+SRR8848651,PRJNA530826,Shoot_salt_24h_WT_rep5,Shoot_salt_24h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",salt_24h,pair,148-149,34213150,89.38%
+SRR8848652,PRJNA530826,Shoot_salt_24h_WT_rep6,Shoot_salt_24h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",salt_24h,pair,148-149,33521814,88.80%
+SRR8848654,PRJNA530826,Shoot_control_0h_WT_rep1,Shoot_control_0h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",control,pair,148-149,22422813,90.79%
+SRR8848657,PRJNA530826,Shoot_control_0h_WT_rep2,Shoot_control_0h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",control,pair,148-149,24971943,90.54%
+SRR8848662,PRJNA530826,Shoot_drought_6h_WT_rep8,Shoot_drought_6h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",drought_6h,pair,148-149,97174313,89.15%
+SRR8848690,PRJNA530826,Shoot_heat_24h_WT_rep7,Shoot_heat_24h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",heat_24h,pair,148-149,21804149,73.27%
+SRR8848703,PRJNA530826,Shoot_drought_6h_WT_rep9,Shoot_drought_6h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",drought_6h,pair,148-149,31174698,88.36%
+SRR8848655,PRJNA530826,Shoot_control_0h_WT_rep3,Shoot_control_0h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",control,pair,148-149,20183891,90.20%
+SRR8848699,PRJNA530826,Shoot_heat_24h_WT_rep8,Shoot_heat_24h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",heat_24h,pair,148-149,25428136,81.63%
+SRR8848707,PRJNA530826,Shoot_drought_24h_WT_rep9,Shoot_drought_24h_WT,"Shoot | seedling, PRJNA530826 | 148-149 bp | pair",Nipponbare,Shoot,"seedling, PRJNA530826",drought_24h,pair,148-149,25438543,89.88%
+SRR14048865,PRJNA716593,Root_drought_waterstress_zone1_WT_rep1,Root_drought_waterstress_zone1_WT,"Root | seedling root tip zone 1, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 1, PRJNA716593",drought_waterstress,pair,150,21909684,88.73%
+SRR14048867,PRJNA716593,Root_control_waterstress_zone1_WT_rep1,Root_control_waterstress_zone1_WT,"Root | seedling root tip zone 1, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 1, PRJNA716593",control,pair,150,16033318,90.05%
+SRR14048868,PRJNA716593,Root_control_waterstress_zone1_WT_rep2,Root_control_waterstress_zone1_WT,"Root | seedling root tip zone 1, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 1, PRJNA716593",control,pair,150,19154392,90.06%
+SRR14048882,PRJNA716593,Root_control_waterstress_zone2_WT_rep1,Root_control_waterstress_zone2_WT,"Root | seedling root tip zone 2, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 2, PRJNA716593",control,pair,150,17967206,89.49%
+SRR14048879,PRJNA716593,Root_drought_waterstress_zone2_WT_rep1,Root_drought_waterstress_zone2_WT,"Root | seedling root tip zone 2, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 2, PRJNA716593",drought_waterstress,pair,150,18454173,88.01%
+SRR14048866,PRJNA716593,Root_drought_waterstress_zone1_WT_rep2,Root_drought_waterstress_zone1_WT,"Root | seedling root tip zone 1, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 1, PRJNA716593",drought_waterstress,pair,150,19036664,88.60%
+SRR14048870,PRJNA716593,Root_drought_waterstress_zone3_WT_rep1,Root_drought_waterstress_zone3_WT,"Root | seedling root tip zone 3, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 3, PRJNA716593",drought_waterstress,pair,150,20992488,88.55%
+SRR14048871,PRJNA716593,Root_drought_waterstress_zone3_WT_rep2,Root_drought_waterstress_zone3_WT,"Root | seedling root tip zone 3, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 3, PRJNA716593",drought_waterstress,pair,150,17739260,88.60%
+SRR14048873,PRJNA716593,Root_control_waterstress_zone3_WT_rep1,Root_control_waterstress_zone3_WT,"Root | seedling root tip zone 3, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 3, PRJNA716593",control,pair,150,19453503,88.88%
+SRR14048881,PRJNA716593,Root_control_waterstress_zone2_WT_rep2,Root_control_waterstress_zone2_WT,"Root | seedling root tip zone 2, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 2, PRJNA716593",control,pair,150,18567097,89.49%
+SRR14048872,PRJNA716593,Root_control_waterstress_zone3_WT_rep2,Root_control_waterstress_zone3_WT,"Root | seedling root tip zone 3, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 3, PRJNA716593",control,pair,150,21805906,89.04%
+SRR14048880,PRJNA716593,Root_drought_waterstress_zone2_WT_rep2,Root_drought_waterstress_zone2_WT,"Root | seedling root tip zone 2, PRJNA716593 | 150 bp | pair",Azucena,Root,"seedling root tip zone 2, PRJNA716593",drought_waterstress,pair,150,18117485,88.07%
+SRR16526871,PRJNA773224,Panicle_control_youngpanicle_WT_rep1,Panicle_control_youngpanicle_WT,"Panicle | young panicle young panicle, PRJNA773224 | 150 bp | pair",Nipponbare,Panicle,"young panicle young panicle, PRJNA773224",control,pair,150,20160128,86.73%
+SRR16526872,PRJNA773224,Panicle_control_youngpanicle_WT_rep2,Panicle_control_youngpanicle_WT,"Panicle | young panicle young panicle, PRJNA773224 | 150 bp | pair",Nipponbare,Panicle,"young panicle young panicle, PRJNA773224",control,pair,150,28267311,86.03%
+SRR16526863,PRJNA773224,Panicle_control_youngpanicle_WT_rep3,Panicle_control_youngpanicle_WT,"Panicle | young panicle young panicle, PRJNA773224 | 150 bp | pair",Nipponbare,Panicle,"young panicle young panicle, PRJNA773224",control,pair,150,18629281,86.26%
+SRR18827798,PRJNA827493,Leaf_cold_24h_WT_rep1,Leaf_cold_24h_WT,"Leaf | seedling, PRJNA827493 | 150 bp | pair",Nipponbare,Leaf,"seedling, PRJNA827493",cold_24h,pair,150,23258017,82.08%
+SRR18827797,PRJNA827493,Leaf_control_24h_WT_rep1,Leaf_control_24h_WT,"Leaf | seedling, PRJNA827493 | 150 bp | pair",Nipponbare,Leaf,"seedling, PRJNA827493",control,pair,150,25684933,88.13%
+SRR18827800,PRJNA827493,Leaf_cold_24h_WT_rep2,Leaf_cold_24h_WT,"Leaf | seedling, PRJNA827493 | 150 bp | pair",Nipponbare,Leaf,"seedling, PRJNA827493",cold_24h,pair,150,27477051,82.90%
+SRR18827799,PRJNA827493,Leaf_cold_24h_WT_rep3,Leaf_cold_24h_WT,"Leaf | seedling, PRJNA827493 | 150 bp | pair",Nipponbare,Leaf,"seedling, PRJNA827493",cold_24h,pair,150,22245961,84.71%
+SRR18827805,PRJNA827493,Leaf_control_24h_WT_rep2,Leaf_control_24h_WT,"Leaf | seedling, PRJNA827493 | 150 bp | pair",Nipponbare,Leaf,"seedling, PRJNA827493",control,pair,150,23682153,87.59%
+SRR18827806,PRJNA827493,Leaf_control_24h_WT_rep3,Leaf_control_24h_WT,"Leaf | seedling, PRJNA827493 | 150 bp | pair",Nipponbare,Leaf,"seedling, PRJNA827493",control,pair,150,23749859,87.83%
+SRR19614428,PRJNA847798,Seed_control_22DAP_WT_rep1,Seed_control_22DAP_WT,"Seed | developing seed 22 DAP, PRJNA847798 | 144-145 bp | pair",Nipponbare,Seed,"developing seed 22 DAP, PRJNA847798",control,pair,144-145,23311480,87.35%
+SRR19614426,PRJNA847798,Seed_control_22DAP_WT_rep2,Seed_control_22DAP_WT,"Seed | developing seed 22 DAP, PRJNA847798 | 144-145 bp | pair",Nipponbare,Seed,"developing seed 22 DAP, PRJNA847798",control,pair,144-145,22860571,87.33%
+SRR19614427,PRJNA847798,Seed_control_22DAP_WT_rep3,Seed_control_22DAP_WT,"Seed | developing seed 22 DAP, PRJNA847798 | 144-145 bp | pair",Nipponbare,Seed,"developing seed 22 DAP, PRJNA847798",control,pair,144-145,23318081,87.48%
+SRR3209769,SRP071248,Leaf_control_longday_WT_rep1,Leaf_control_longday_WT,"Leaf | vegetative stage, SRP071248 | 49 bp | single",Nipponbare,Leaf,"vegetative stage, SRP071248",control,single,49,33012246,88.73%
+SRR3209770,SRP071248,Leaf_control_longday_WT_rep2,Leaf_control_longday_WT,"Leaf | vegetative stage, SRP071248 | 49 bp | single",Nipponbare,Leaf,"vegetative stage, SRP071248",control,single,49,28693929,88.13%
+SRR3209778,SRP071248,Leaf_drought_longday_WT_rep1,Leaf_drought_longday_WT,"Leaf | vegetative stage, SRP071248 | 49 bp | single",Nipponbare,Leaf,"vegetative stage, SRP071248",drought_longday,single,49,35848188,86.62%
+SRR3209772,SRP071248,Leaf_drought_longday_WT_rep2,Leaf_drought_longday_WT,"Leaf | vegetative stage, SRP071248 | 49 bp | single",Nipponbare,Leaf,"vegetative stage, SRP071248",drought_longday,single,49,31951497,88.49%
+SRR3209771,SRP071248,Leaf_drought_longday_WT_rep3,Leaf_drought_longday_WT,"Leaf | vegetative stage, SRP071248 | 49 bp | single",Nipponbare,Leaf,"vegetative stage, SRP071248",drought_longday,single,49,33738285,87.89%
+SRR3209777,SRP071248,Leaf_control_longday_WT_rep3,Leaf_control_longday_WT,"Leaf | vegetative stage, SRP071248 | 49 bp | single",Nipponbare,Leaf,"vegetative stage, SRP071248",control,single,49,32797025,88.78%
+SRR12073955,GSE153030,Seed_control_earlygrainfilling_WT_rep1,Seed_control_earlygrainfilling_WT,"Seed | developing seed, GSE153030 | 149 bp | single",Nagina 22,Seed,"developing seed, GSE153030",control,single,149,34299770,77.65%
+SRR12073958,GSE153030,Seed_heat+drought_earlygrainfilling_WT_rep1,Seed_heat+drought_earlygrainfilling_WT,"Seed | developing seed, GSE153030 | 149 bp | single",Nagina 22,Seed,"developing seed, GSE153030",heat+drought_earlygrainfilling,single,149,29625016,76.05%
+SRR12073954,GSE153030,Seed_control_earlygrainfilling_WT_rep2,Seed_control_earlygrainfilling_WT,"Seed | developing seed, GSE153030 | 149 bp | single",Nagina 22,Seed,"developing seed, GSE153030",control,single,149,35691340,73.87%
+SRR12073956,GSE153030,Seed_control_earlygrainfilling_WT_rep3,Seed_control_earlygrainfilling_WT,"Seed | developing seed, GSE153030 | 149 bp | single",Nagina 22,Seed,"developing seed, GSE153030",control,single,149,30252220,79.87%
+SRR12073957,GSE153030,Seed_heat+drought_earlygrainfilling_WT_rep2,Seed_heat+drought_earlygrainfilling_WT,"Seed | developing seed, GSE153030 | 149 bp | single",Nagina 22,Seed,"developing seed, GSE153030",heat+drought_earlygrainfilling,single,149,29792705,75.02%
+SRR12073959,GSE153030,Seed_heat+drought_earlygrainfilling_WT_rep3,Seed_heat+drought_earlygrainfilling_WT,"Seed | developing seed, GSE153030 | 149 bp | single",Nagina 22,Seed,"developing seed, GSE153030",heat+drought_earlygrainfilling,single,149,29791671,73.77%
+SRR24639529,GSE232779,Anther_cold_lowtemperature_ago1d_rep1,Anther_cold_lowtemperature_ago1d,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",cold_lowtemperature,single,47,21803928,62.99%
+SRR24639532,GSE232779,Anther_cold_lowtemperature_WT_rep1,Anther_cold_lowtemperature_WT,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",cold_lowtemperature,single,47,20762731,64.90%
+SRR24639528,GSE232779,Anther_cold_lowtemperature_ago1d_rep2,Anther_cold_lowtemperature_ago1d,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",cold_lowtemperature,single,47,20036700,63.02%
+SRR24639531,GSE232779,Anther_cold_lowtemperature_WT_rep2,Anther_cold_lowtemperature_WT,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",cold_lowtemperature,single,47,20534808,63.59%
+SRR24639533,GSE232779,Anther_cold_lowtemperature_WT_rep3,Anther_cold_lowtemperature_WT,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",cold_lowtemperature,single,47,20168005,65.56%
+SRR24639530,GSE232779,Anther_cold_lowtemperature_ago1d_rep3,Anther_cold_lowtemperature_ago1d,"Anther | anther, GSE232779 | 47 bp | single",Nipponbare,Anther,"anther, GSE232779",cold_lowtemperature,single,47,20300401,62.13%
+SRR29550614,GSE270782,Anther_cold_bootingstage_WT_rep1,Anther_cold_bootingstage_WT,"Anther | anther, booting stage, GSE270782 | 150 bp | pair",Nipponbare,Anther,"anther, booting stage, GSE270782",cold_bootingstage,pair,150,21799977,81.53%
+SRR29550615,GSE270782,Anther_cold_bootingstage_WT_rep2,Anther_cold_bootingstage_WT,"Anther | anther, booting stage, GSE270782 | 150 bp | pair",Nipponbare,Anther,"anther, booting stage, GSE270782",cold_bootingstage,pair,150,20504079,81.72%
+SRR29550616,GSE270782,Anther_control_bootingstage_WT_rep1,Anther_control_bootingstage_WT,"Anther | anther, booting stage, GSE270782 | 150 bp | pair",Nipponbare,Anther,"anther, booting stage, GSE270782",control,pair,150,16541430,76.33%
+SRR29550617,GSE270782,Anther_control_bootingstage_WT_rep2,Anther_control_bootingstage_WT,"Anther | anther, booting stage, GSE270782 | 150 bp | pair",Nipponbare,Anther,"anther, booting stage, GSE270782",control,pair,150,23493503,81.22%
+SRR29550618,GSE270782,Anther_control_bootingstage_WT_rep3,Anther_control_bootingstage_WT,"Anther | anther, booting stage, GSE270782 | 150 bp | pair",Nipponbare,Anther,"anther, booting stage, GSE270782",control,pair,150,20682586,82.58%
+SRR29550613,GSE270782,Anther_cold_bootingstage_WT_rep3,Anther_cold_bootingstage_WT,"Anther | anther, booting stage, GSE270782 | 150 bp | pair",Nipponbare,Anther,"anther, booting stage, GSE270782",cold_bootingstage,pair,150,27729702,78.72%
+SRR26772169,PRJNA1037192,Leaf_salt_24h_WT_rep1,Leaf_salt_24h_WT,"Leaf | seedling leaf, PRJNA1037192 | 150 bp | pair",Nipponbare,Leaf,"seedling leaf, PRJNA1037192",salt_24h,pair,150,25044574,85.23%
+SRR26772170,PRJNA1037192,Leaf_salt_12h_WT_rep1,Leaf_salt_12h_WT,"Leaf | seedling leaf, PRJNA1037192 | 150 bp | pair",Nipponbare,Leaf,"seedling leaf, PRJNA1037192",salt_12h,pair,150,27401957,86.45%
+SRR26772173,PRJNA1037192,Leaf_control_0h_WT_rep1,Leaf_control_0h_WT,"Leaf | seedling leaf, PRJNA1037192 | 150 bp | pair",Nipponbare,Leaf,"seedling leaf, PRJNA1037192",control,pair,150,23772371,85.91%
+SRR26772159,PRJNA1037192,Leaf_control_0h_WT_rep2,Leaf_control_0h_WT,"Leaf | seedling leaf, PRJNA1037192 | 150 bp | pair",Nipponbare,Leaf,"seedling leaf, PRJNA1037192",control,pair,150,23936301,86.33%
+SRR26772168,PRJNA1037192,Leaf_salt_24h_WT_rep2,Leaf_salt_24h_WT,"Leaf | seedling leaf, PRJNA1037192 | 150 bp | pair",Nipponbare,Leaf,"seedling leaf, PRJNA1037192",salt_24h,pair,150,24756916,85.03%
+SRR26772171,PRJNA1037192,Leaf_salt_12h_WT_rep2,Leaf_salt_12h_WT,"Leaf | seedling leaf, PRJNA1037192 | 150 bp | pair",Nipponbare,Leaf,"seedling leaf, PRJNA1037192",salt_12h,pair,150,28680988,85.66%
+SRR26772174,PRJNA1037192,Leaf_control_0h_WT_rep3,Leaf_control_0h_WT,"Leaf | seedling leaf, PRJNA1037192 | 150 bp | pair",Nipponbare,Leaf,"seedling leaf, PRJNA1037192",control,pair,150,29182052,86.58%
+SRR26772167,PRJNA1037192,Leaf_salt_24h_WT_rep3,Leaf_salt_24h_WT,"Leaf | seedling leaf, PRJNA1037192 | 150 bp | pair",Nipponbare,Leaf,"seedling leaf, PRJNA1037192",salt_24h,pair,150,25137017,85.38%
+SRR26772172,PRJNA1037192,Leaf_salt_12h_WT_rep3,Leaf_salt_12h_WT,"Leaf | seedling leaf, PRJNA1037192 | 150 bp | pair",Nipponbare,Leaf,"seedling leaf, PRJNA1037192",salt_12h,pair,150,25020713,85.31%
+SRR7059295,PRJNA451248,Seed_hypoxia_6h_WT_rep1,Seed_hypoxia_6h_WT,"Seed | germinating seed, PRJNA451248 | 150 bp | pair",Nipponbare,Seed,"germinating seed, PRJNA451248",hypoxia_6h,pair,150,61957178,88.79%
+SRR7059296,PRJNA451248,Seed_hypoxia_6h_WT_rep2,Seed_hypoxia_6h_WT,"Seed | germinating seed, PRJNA451248 | 150 bp | pair",Nipponbare,Seed,"germinating seed, PRJNA451248",hypoxia_6h,pair,150,61724842,88.56%
+SRR7059297,PRJNA451248,Seed_control_6h_WT_rep1,Seed_control_6h_WT,"Seed | germinating seed, PRJNA451248 | 150 bp | pair",Nipponbare,Seed,"germinating seed, PRJNA451248",control,pair,150,61065046,87.76%
+SRR7059298,PRJNA451248,Seed_control_6h_WT_rep2,Seed_control_6h_WT,"Seed | germinating seed, PRJNA451248 | 150 bp | pair",Nipponbare,Seed,"germinating seed, PRJNA451248",control,pair,150,62686687,88.27%
+SRR7059299,PRJNA451248,Seed_control_6h_WT_rep3,Seed_control_6h_WT,"Seed | germinating seed, PRJNA451248 | 150 bp | pair",Nipponbare,Seed,"germinating seed, PRJNA451248",control,pair,150,60951840,88.09%
+SRR7059300,PRJNA451248,Seed_hypoxia_6h_WT_rep3,Seed_hypoxia_6h_WT,"Seed | germinating seed, PRJNA451248 | 150 bp | pair",Nipponbare,Seed,"germinating seed, PRJNA451248",hypoxia_6h,pair,150,60697034,88.88%
+SRR15328221,GSE181336,Leaf_submergence_3d_WT_rep1,Leaf_submergence_3d_WT,"Leaf | seedling, non-elongating leaves, GSE181336 | 101 bp | pair",M202,Leaf,"seedling, non-elongating leaves, GSE181336",submergence_3d,pair,101,29216915,67.33%
+SRR15328210,GSE181336,Leaf_submergence_1d_WT_rep1,Leaf_submergence_1d_WT,"Leaf | seedling, non-elongating leaves, GSE181336 | 101 bp | pair",M202,Leaf,"seedling, non-elongating leaves, GSE181336",submergence_1d,pair,101,30482276,52.54%
+SRR15328222,GSE181336,Leaf_submergence_3d_WT_rep2,Leaf_submergence_3d_WT,"Leaf | seedling, non-elongating leaves, GSE181336 | 101 bp | pair",M202,Leaf,"seedling, non-elongating leaves, GSE181336",submergence_3d,pair,101,26574490,67.37%
+SRR15328223,GSE181336,Leaf_submergence_3d_WT_rep3,Leaf_submergence_3d_WT,"Leaf | seedling, non-elongating leaves, GSE181336 | 101 bp | pair",M202,Leaf,"seedling, non-elongating leaves, GSE181336",submergence_3d,pair,101,28030019,67.03%
+SRR15328245,GSE181336,Leaf_control_0d_WT_rep1,Leaf_control_0d_WT,"Leaf | seedling, non-elongating leaves, GSE181336 | 101 bp | pair",M202,Leaf,"seedling, non-elongating leaves, GSE181336",control,pair,101,32335695,63.56%
+SRR15328211,GSE181336,Leaf_submergence_1d_WT_rep3,Leaf_submergence_1d_WT,"Leaf | seedling, non-elongating leaves, GSE181336 | 101 bp | pair",M202,Leaf,"seedling, non-elongating leaves, GSE181336",submergence_1d,pair,101,27632040,54.84%
+SRR15328246,GSE181336,Leaf_control_0d_WT_rep2,Leaf_control_0d_WT,"Leaf | seedling, non-elongating leaves, GSE181336 | 101 bp | pair",M202,Leaf,"seedling, non-elongating leaves, GSE181336",control,pair,101,28526161,63.46%
+SRR15328247,GSE181336,Leaf_control_0d_WT_rep3,Leaf_control_0d_WT,"Leaf | seedling, non-elongating leaves, GSE181336 | 101 bp | pair",M202,Leaf,"seedling, non-elongating leaves, GSE181336",control,pair,101,30047652,59.61%
+SRR21416602,GSE212676,Seed_salt_germination_WT_rep1,Seed_salt_germination_WT,"Seed | germinating seed, GSE212676 | 150 bp | pair",not stated (GEO),Seed,"germinating seed, GSE212676",salt_germination,pair,150,24841734,89.52%
+SRR21416605,GSE212676,Seed_control_germination_WT_rep1,Seed_control_germination_WT,"Seed | germinating seed, GSE212676 | 150 bp | pair",not stated (GEO),Seed,"germinating seed, GSE212676",control,pair,150,24420556,91.11%
+SRR21416601,GSE212676,Seed_salt_germination_WT_rep2,Seed_salt_germination_WT,"Seed | germinating seed, GSE212676 | 150 bp | pair",not stated (GEO),Seed,"germinating seed, GSE212676",salt_germination,pair,150,23880454,90.26%
+SRR21416604,GSE212676,Seed_control_germination_WT_rep2,Seed_control_germination_WT,"Seed | germinating seed, GSE212676 | 150 bp | pair",not stated (GEO),Seed,"germinating seed, GSE212676",control,pair,150,24201549,91.46%
+SRR21416603,GSE212676,Seed_salt_germination_WT_rep3,Seed_salt_germination_WT,"Seed | germinating seed, GSE212676 | 150 bp | pair",not stated (GEO),Seed,"germinating seed, GSE212676",salt_germination,pair,150,24524463,89.16%
+SRR21416606,GSE212676,Seed_control_germination_WT_rep3,Seed_control_germination_WT,"Seed | germinating seed, GSE212676 | 150 bp | pair",not stated (GEO),Seed,"germinating seed, GSE212676",control,pair,150,25014981,91.30%

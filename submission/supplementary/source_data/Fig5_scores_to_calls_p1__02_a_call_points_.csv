@@ -1,0 +1,8 @@
+"Panel","Recall","Precision","Threshold"
+"abiotic stress (any) (1411 known)",0.00354358610914245,0.5,"≥ 0.5"
+"disease resistance (780 known)",0.00897435897435897,0.5,"≥ 0.5"
+"growth and development (any) (1969 known)",0.02133062468258,0.7,"≥ 0.7"
+"growth and development (any) (1969 known)",0.283392585068563,0.5,"≥ 0.5"
+"reproduction (any) (1130 known)",0.00619469026548673,0.5,"≥ 0.5"
+"seed, grain and yield (any) (1187 known)",0.0067396798652064,0.727272727272727,"≥ 0.7"
+"seed, grain and yield (any) (1187 known)",0.02106149957877,0.5,"≥ 0.5"

@@ -1,0 +1,221 @@
+"Category","Part","Genes"
+"Abiotic Stress (Any)","Known: keywords and language model agree",665
+"Drought","Known: keywords and language model agree",316
+"Salt","Known: keywords and language model agree",381
+"Cold","Known: keywords and language model agree",137
+"Heat","Known: keywords and language model agree",24
+"Submergence","Known: keywords and language model agree",28
+"Oxidative Stress","Known: keywords and language model agree",183
+"Toxic Metals","Known: keywords and language model agree",77
+"UV and High Light","Known: keywords and language model agree",2
+"Biotic Stress (Any)","Known: keywords and language model agree",265
+"Disease Resistance","Known: keywords and language model agree",401
+"Fungal Disease","Known: keywords and language model agree",159
+"Bacterial Disease","Known: keywords and language model agree",68
+"Virus Disease","Known: keywords and language model agree",10
+"Insect Resistance","Known: keywords and language model agree",35
+"Symbiosis and Beneficial Microbes","Known: keywords and language model agree",10
+"Growth and Development (Any)","Known: keywords and language model agree",715
+"Plant Height","Known: keywords and language model agree",193
+"Tillering","Known: keywords and language model agree",105
+"Plant Architecture","Known: keywords and language model agree",58
+"Leaf Shape","Known: keywords and language model agree",55
+"Senescence","Known: keywords and language model agree",89
+"Root","Known: keywords and language model agree",229
+"Root Hair","Known: keywords and language model agree",26
+"Meristem","Known: keywords and language model agree",125
+"Cell Division and Cell Cycle","Known: keywords and language model agree",117
+"Cell Elongation and Expansion","Known: keywords and language model agree",62
+"Vascular Development","Known: keywords and language model agree",50
+"Stomata","Known: keywords and language model agree",61
+"Epidermis, Cuticle and Wax","Known: keywords and language model agree",25
+"Programmed Cell Death","Known: keywords and language model agree",68
+"Reproduction (Any)","Known: keywords and language model agree",585
+"Heading Date","Known: keywords and language model agree",85
+"Flower and Spikelet Development","Known: keywords and language model agree",45
+"Fertility","Known: keywords and language model agree",149
+"Female Organs and Fertilization","Known: keywords and language model agree",7
+"Seed Setting","Known: keywords and language model agree",3
+"Seed, Grain and Yield (Any)","Known: keywords and language model agree",390
+"Yield","Known: keywords and language model agree",237
+"Panicle and Grain Number","Known: keywords and language model agree",87
+"Grain Size","Known: keywords and language model agree",129
+"Grain Quality","Known: keywords and language model agree",73
+"Embryo and Seed Development","Known: keywords and language model agree",10
+"Germination and Dormancy","Known: keywords and language model agree",43
+"Abiotic Stress (Any)","Known: keywords only",511
+"Drought","Known: keywords only",56
+"Salt","Known: keywords only",47
+"Cold","Known: keywords only",24
+"Heat","Known: keywords only",4
+"Submergence","Known: keywords only",5
+"Oxidative Stress","Known: keywords only",13
+"Toxic Metals","Known: keywords only",13
+"UV and High Light","Known: keywords only",0
+"Biotic Stress (Any)","Known: keywords only",459
+"Disease Resistance","Known: keywords only",183
+"Fungal Disease","Known: keywords only",36
+"Bacterial Disease","Known: keywords only",22
+"Virus Disease","Known: keywords only",3
+"Insect Resistance","Known: keywords only",12
+"Symbiosis and Beneficial Microbes","Known: keywords only",0
+"Growth and Development (Any)","Known: keywords only",1093
+"Plant Height","Known: keywords only",94
+"Tillering","Known: keywords only",59
+"Plant Architecture","Known: keywords only",50
+"Leaf Shape","Known: keywords only",66
+"Senescence","Known: keywords only",15
+"Root","Known: keywords only",34
+"Root Hair","Known: keywords only",3
+"Meristem","Known: keywords only",29
+"Cell Division and Cell Cycle","Known: keywords only",28
+"Cell Elongation and Expansion","Known: keywords only",7
+"Vascular Development","Known: keywords only",95
+"Stomata","Known: keywords only",11
+"Epidermis, Cuticle and Wax","Known: keywords only",21
+"Programmed Cell Death","Known: keywords only",83
+"Reproduction (Any)","Known: keywords only",176
+"Heading Date","Known: keywords only",52
+"Flower and Spikelet Development","Known: keywords only",122
+"Fertility","Known: keywords only",277
+"Female Organs and Fertilization","Known: keywords only",12
+"Seed Setting","Known: keywords only",4
+"Seed, Grain and Yield (Any)","Known: keywords only",659
+"Yield","Known: keywords only",106
+"Panicle and Grain Number","Known: keywords only",259
+"Grain Size","Known: keywords only",100
+"Grain Quality","Known: keywords only",226
+"Embryo and Seed Development","Known: keywords only",70
+"Germination and Dormancy","Known: keywords only",81
+"Abiotic Stress (Any)","Known: language model only",235
+"Drought","Known: language model only",110
+"Salt","Known: language model only",97
+"Cold","Known: language model only",69
+"Heat","Known: language model only",84
+"Submergence","Known: language model only",15
+"Oxidative Stress","Known: language model only",256
+"Toxic Metals","Known: language model only",140
+"UV and High Light","Known: language model only",25
+"Biotic Stress (Any)","Known: language model only",120
+"Disease Resistance","Known: language model only",196
+"Fungal Disease","Known: language model only",175
+"Bacterial Disease","Known: language model only",51
+"Virus Disease","Known: language model only",26
+"Insect Resistance","Known: language model only",40
+"Symbiosis and Beneficial Microbes","Known: language model only",34
+"Growth and Development (Any)","Known: language model only",161
+"Plant Height","Known: language model only",182
+"Tillering","Known: language model only",46
+"Plant Architecture","Known: language model only",56
+"Leaf Shape","Known: language model only",119
+"Senescence","Known: language model only",34
+"Root","Known: language model only",477
+"Root Hair","Known: language model only",147
+"Meristem","Known: language model only",78
+"Cell Division and Cell Cycle","Known: language model only",96
+"Cell Elongation and Expansion","Known: language model only",174
+"Vascular Development","Known: language model only",8
+"Stomata","Known: language model only",37
+"Epidermis, Cuticle and Wax","Known: language model only",15
+"Programmed Cell Death","Known: language model only",13
+"Reproduction (Any)","Known: language model only",369
+"Heading Date","Known: language model only",82
+"Flower and Spikelet Development","Known: language model only",39
+"Fertility","Known: language model only",35
+"Female Organs and Fertilization","Known: language model only",16
+"Seed Setting","Known: language model only",121
+"Seed, Grain and Yield (Any)","Known: language model only",138
+"Yield","Known: language model only",82
+"Panicle and Grain Number","Known: language model only",9
+"Grain Size","Known: language model only",28
+"Grain Quality","Known: language model only",23
+"Embryo and Seed Development","Known: language model only",37
+"Germination and Dormancy","Known: language model only",73
+"Abiotic Stress (Any)","Predicted: probability ≥ 0.7",521
+"Drought","Predicted: probability ≥ 0.7",5
+"Salt","Predicted: probability ≥ 0.7",5
+"Cold","Predicted: probability ≥ 0.7",0
+"Heat","Predicted: probability ≥ 0.7",31
+"Submergence","Predicted: probability ≥ 0.7",0
+"Oxidative Stress","Predicted: probability ≥ 0.7",0
+"Toxic Metals","Predicted: probability ≥ 0.7",0
+"UV and High Light","Predicted: probability ≥ 0.7",0
+"Biotic Stress (Any)","Predicted: probability ≥ 0.7",422
+"Disease Resistance","Predicted: probability ≥ 0.7",419
+"Fungal Disease","Predicted: probability ≥ 0.7",45
+"Bacterial Disease","Predicted: probability ≥ 0.7",0
+"Virus Disease","Predicted: probability ≥ 0.7",0
+"Insect Resistance","Predicted: probability ≥ 0.7",0
+"Symbiosis and Beneficial Microbes","Predicted: probability ≥ 0.7",0
+"Growth and Development (Any)","Predicted: probability ≥ 0.7",796
+"Plant Height","Predicted: probability ≥ 0.7",0
+"Tillering","Predicted: probability ≥ 0.7",0
+"Plant Architecture","Predicted: probability ≥ 0.7",0
+"Leaf Shape","Predicted: probability ≥ 0.7",0
+"Senescence","Predicted: probability ≥ 0.7",0
+"Root","Predicted: probability ≥ 0.7",0
+"Root Hair","Predicted: probability ≥ 0.7",0
+"Meristem","Predicted: probability ≥ 0.7",1
+"Cell Division and Cell Cycle","Predicted: probability ≥ 0.7",13
+"Cell Elongation and Expansion","Predicted: probability ≥ 0.7",0
+"Vascular Development","Predicted: probability ≥ 0.7",0
+"Stomata","Predicted: probability ≥ 0.7",0
+"Epidermis, Cuticle and Wax","Predicted: probability ≥ 0.7",0
+"Programmed Cell Death","Predicted: probability ≥ 0.7",0
+"Reproduction (Any)","Predicted: probability ≥ 0.7",40
+"Heading Date","Predicted: probability ≥ 0.7",0
+"Flower and Spikelet Development","Predicted: probability ≥ 0.7",0
+"Fertility","Predicted: probability ≥ 0.7",76
+"Female Organs and Fertilization","Predicted: probability ≥ 0.7",0
+"Seed Setting","Predicted: probability ≥ 0.7",0
+"Seed, Grain and Yield (Any)","Predicted: probability ≥ 0.7",105
+"Yield","Predicted: probability ≥ 0.7",0
+"Panicle and Grain Number","Predicted: probability ≥ 0.7",7
+"Grain Size","Predicted: probability ≥ 0.7",1
+"Grain Quality","Predicted: probability ≥ 0.7",1
+"Embryo and Seed Development","Predicted: probability ≥ 0.7",0
+"Germination and Dormancy","Predicted: probability ≥ 0.7",0
+"Abiotic Stress (Any)","Predicted: probability 0.5–0.7",1827
+"Drought","Predicted: probability 0.5–0.7",36
+"Salt","Predicted: probability 0.5–0.7",58
+"Cold","Predicted: probability 0.5–0.7",7
+"Heat","Predicted: probability 0.5–0.7",0
+"Submergence","Predicted: probability 0.5–0.7",0
+"Oxidative Stress","Predicted: probability 0.5–0.7",3
+"Toxic Metals","Predicted: probability 0.5–0.7",55
+"UV and High Light","Predicted: probability 0.5–0.7",0
+"Biotic Stress (Any)","Predicted: probability 0.5–0.7",1211
+"Disease Resistance","Predicted: probability 0.5–0.7",214
+"Fungal Disease","Predicted: probability 0.5–0.7",51
+"Bacterial Disease","Predicted: probability 0.5–0.7",0
+"Virus Disease","Predicted: probability 0.5–0.7",0
+"Insect Resistance","Predicted: probability 0.5–0.7",0
+"Symbiosis and Beneficial Microbes","Predicted: probability 0.5–0.7",0
+"Growth and Development (Any)","Predicted: probability 0.5–0.7",24935
+"Plant Height","Predicted: probability 0.5–0.7",0
+"Tillering","Predicted: probability 0.5–0.7",10
+"Plant Architecture","Predicted: probability 0.5–0.7",0
+"Leaf Shape","Predicted: probability 0.5–0.7",0
+"Senescence","Predicted: probability 0.5–0.7",0
+"Root","Predicted: probability 0.5–0.7",31
+"Root Hair","Predicted: probability 0.5–0.7",24
+"Meristem","Predicted: probability 0.5–0.7",0
+"Cell Division and Cell Cycle","Predicted: probability 0.5–0.7",4
+"Cell Elongation and Expansion","Predicted: probability 0.5–0.7",1
+"Vascular Development","Predicted: probability 0.5–0.7",0
+"Stomata","Predicted: probability 0.5–0.7",0
+"Epidermis, Cuticle and Wax","Predicted: probability 0.5–0.7",0
+"Programmed Cell Death","Predicted: probability 0.5–0.7",0
+"Reproduction (Any)","Predicted: probability 0.5–0.7",3239
+"Heading Date","Predicted: probability 0.5–0.7",24
+"Flower and Spikelet Development","Predicted: probability 0.5–0.7",1
+"Fertility","Predicted: probability 0.5–0.7",1127
+"Female Organs and Fertilization","Predicted: probability 0.5–0.7",0
+"Seed Setting","Predicted: probability 0.5–0.7",0
+"Seed, Grain and Yield (Any)","Predicted: probability 0.5–0.7",1356
+"Yield","Predicted: probability 0.5–0.7",0
+"Panicle and Grain Number","Predicted: probability 0.5–0.7",3
+"Grain Size","Predicted: probability 0.5–0.7",1
+"Grain Quality","Predicted: probability 0.5–0.7",58
+"Embryo and Seed Development","Predicted: probability 0.5–0.7",2
+"Germination and Dormancy","Predicted: probability 0.5–0.7",0

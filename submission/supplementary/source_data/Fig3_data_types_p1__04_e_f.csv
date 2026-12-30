@@ -1,0 +1,13 @@
+"Type","Learning_share_pct","Prediction_share_pct"
+"BLAST relatives",13.9,4.1
+"chromosome region",0.15,1.2
+"co-expression",31.05,10.9
+"gene/protein structure",1.2,0.9
+"GO slim + KEGG",0.8,0.2
+"known TF binding sites",0,0.2
+"OGR DNA embedding",0.8,2.1
+"promoter motifs",0.85,3.8
+"protein domains",22.2,6.6
+"protein embedding",6.6,3
+"STRING links",0.55,0.2
+"tissue co-expression",4,56.3

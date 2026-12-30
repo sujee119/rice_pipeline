@@ -1,0 +1,33 @@
+﻿Item,Kind,Local file,Used by (pipeline steps),Source,Version as recorded,Link,File date on the analysis machine,Status
+MSU locus info,external download,all.locus_brief_info.txt,"integrate, report",MSU RGAP downloads (rice.uga.edu/download_osa1r7.shtml): osa1_r7.locus_brief_info.txt.gz,MSU7 (osa1_r7),https://rice.uga.edu/download_osa1r7.shtml,2012-02-07,ok
+RAP-DB <-> MSU IDs,external download,rap_msu.txt,"integrate, train",RAP-DB downloads (rapdb.dna.naro.go.jp): RAP-MSU ID table,,https://rapdb.dna.naro.go.jp/download/irgsp1.html,2026-07-08,ok
+MSU gene annotation,external download,data/msu_rice.gff3,"bed, proteins",MSU RGAP downloads (rice.uga.edu/download_osa1r7.shtml): osa1_r7.all_models.gff3.gz,MSU7 (osa1_r7),https://rice.uga.edu/download_osa1r7.shtml,2024-09-04,ok
+genome FASTA,external download,data/osa1_r7.asm.fa.gz,"embed, train, motifs, proteins",MSU RGAP downloads (rice.uga.edu/download_osa1r7.shtml): osa1_r7.asm.fa.gz,MSU7 (osa1_r7),https://rice.uga.edu/download_osa1r7.shtml,2026-06-10,ok
+expression table,supplied by the authors,data/reads.csv,"train, coexp","your RNA-seq table, genes x experiments",,,2026-11-30,ok
+experiment names,supplied by the authors,data/metadata.csv,"train, coexp",your sheet with 'Experiment ID' and 'Experiment name',,,2026-11-30,ok
+OGR model,external download,models/OneGenomeRice_model/config.json,embed,hf download ZhejiangLab/OneGenome-Rice --local-dir models/OneGenomeRice_model,OneGenome-Rice,https://huggingface.co/ZhejiangLab/OneGenome-Rice,2026-07-06,ok
+KEGG gene -> pathway,external download,rice_kegg_pathways.txt,integrate,download step (KEGG),,https://rest.kegg.jp/link/pathway/osa,2026-07-08,ok
+KEGG pathway names,external download,kegg_pathway_list.txt,integrate,download step (KEGG),,https://rest.kegg.jp/link/pathway/osa,2026-06-15,ok
+RAP -> NCBI GeneID,external download,rap_ncbi_biomart.tsv,integrate,download step (Ensembl Plants BioMart),,https://plants.ensembl.org/Oryza_sativa/Info/Index,2026-11-12,ok
+UniProt rice entries,external download,uniprot_rice.tsv,"integrate, ppi, function",download step (UniProt),,https://www.uniprot.org/taxonomy/39947,2026-11-11,ok
+funRiceGenes genes,supplied by the authors,geneInfo_fun.txt,integrate,"your copy, or download step (funRiceGenes)",,https://github.com/funRiceGenes/funRiceGenes.github.io,2026-07-06,ok
+funRiceGenes families,supplied by the authors,genefam_fun.txt,integrate,"your copy, or download step",,,2026-07-06,ok
+funRiceGenes keywords,supplied by the authors,geneKeyword.table.txt,"integrate, labels","your copy, or download step",,,2026-07-06,ok
+funRiceGenes papers,external download,reference.table.txt,"integrate, labels","download step (paper years, for the time-split test)",,,2026-11-12,ok
+gene BED,produced by the pipeline,data/rice_genes.bed,"embed, train, report",bed step,,,2026-11-20,ok
+gene lengths,produced by the pipeline,data/rice_gene_lengths.tsv,train (TPM),bed step,,,2026-11-20,ok
+OGR embeddings,produced by the pipeline,ogr_embeddings,"train, function",embed step (GPU),,,2026-11-13,ok
+JASPAR plant motifs,external download,JASPAR2026_CORE_plants_non-redundant_pfms_jaspar.,zip motifs,download step (JASPAR 2026),"JASPAR 2026 CORE plants, non-redundant",https://jaspar.elixir.no/downloads/,,ok
+STRING links,external download,data/39947.protein.links.detailed.v12.5.txt.gz,ppi,"download step (STRING 12.5, rice, 'detailed')",STRING v12.5,https://stringdb-downloads.org/download,2026-11-12,ok
+STRING names,external download,data/39947.protein.aliases.v12.5.txt.gz,ppi,"download step (STRING 12.5, rice)",STRING v12.5,https://stringdb-downloads.org/download,2026-11-12,ok
+rice TF motifs,external download,Osj_TF_binding_motifs.meme.gz,motifs,optional: PlantTFDB Osj_TF_binding_motifs.meme.gz,,https://plantregmap.gao-lab.org/download.php,2016-08-31,ok
+rice TF motif table,external download,Osj_TF_binding_motifs_information.txt,motifs,optional: PlantTFDB Osj_TF_binding_motifs_information.txt,,https://plantregmap.gao-lab.org/download.php,2016-10-20,ok
+function categories,produced by the pipeline,data/function_categories.tsv,labels,labels step writes the defaults; edit them,,,2026-11-20,ok
+sample conditions,produced by the pipeline,data/conditions.tsv,coexp,coexp step writes how it read the sheet; edit it,,,2026-11-30,ok
+protein sequences,produced by the pipeline,data/rice_proteins.faa,"blast, protein-embed",proteins step (from GFF3 + genome),,,2026-11-20,ok
+RAP-DB annotation,external download,rap_rice.gz,"blast, cards",optional: rapdb.dna.naro.go.jp > Download > IRGSP-1.0_representative_<date>.tar.gz,IRGSP-1.0,https://rapdb.dna.naro.go.jp/download/irgsp1.html,2026-06-11,ok
+MSU GO slim,external download,osa1_r7.all_models.GOSlim.txt,"function, cards",optional: rice.uga.edu > Downloads > all.GOSlim_assignment (osa1_r7.all_models.GOSlim.txt),MSU7 (osa1_r7),https://rice.uga.edu/download_osa1r7.shtml,2024-09-05,ok
+RAP-DB proteins,external download,IRGSP-1.0_protein_2026-02-05.fasta.gz,blast,optional: rapdb.dna.naro.go.jp > Download > IRGSP-1.0_protein_<date>.fasta.gz,"IRGSP-1.0, protein set dated 2026-02-05",https://rapdb.dna.naro.go.jp/download/irgsp1.html,2026-11-11,ok
+STRING sequences,external download,data/39947.protein.sequences.v12.5.fa.gz,blast,"download step (STRING 12.5, rice)",STRING v12.5,https://stringdb-downloads.org/download,2026-11-12,ok
+expression atlas,external download,data/atlas.tsv,coexp,optional: public genes x samples table,,,,optional
+protein model,external download,facebook/esm2_t33_650M_UR50D (Hugging Face),protein-embed,downloads itself the first time (about 2.5 GB),ESM-2 650M (t33),,,to make

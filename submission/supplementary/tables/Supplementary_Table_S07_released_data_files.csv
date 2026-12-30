@@ -1,0 +1,18 @@
+﻿File,Content,Size
+expression_tpm.csv.gz,Gene × sample TPM matrix from the compendium,"55,801 genes × 591 samples"
+sample_metadata.csv,"Run, study, tissue, stage, treatment, read length, layout and batch of each sample; samples excluded and why",591 rows
+function_categories.tsv,"Category definitions: keyword rule, description read by the language model, GO terms, group, level, parent",77 categories
+function_labels.csv,"Labels of each characterized gene, with the reader that found each one","4,397 genes"
+"label_agreement_genes.csv.gz, llm_gene_labels.csv","For each gene–category pair: keywords matched, model quote and its check, model summary","25,810 gene–category rows, 25,123 used as labels"
+function_validation.csv,"Accuracy of every category under three tests, all data and each evidence type alone","2,938 rows"
+function_contribution.csv,Learning and prediction share of each evidence type in each category,912 rows
+final_predictions_all_genes.csv,"Best guess, probability, confidence, evidence and summary for every locus","55,986 loci"
+final_calls.csv,"The confident calls alone, one row per gene–category call","47,394 rows"
+"final_calibration.csv, final_columns.csv, final_summary.csv, final_tiebreaks.csv, final_top_candidates.csv, final_predictions_all_genes.xlsx, README.md","Calibration curves per category, column definitions, the run summary, tie-break records, the top candidates, the predictions as a workbook, and the file guide of the deposit",7 files
+full_lists.zip,"The complete lists behind every summary: all scores, all calls, module members, co-expression edges, tissue-specific pairs, promoter TF sites, protein hits, STRING links, motif enrichment, precision curves and KEGG tests",18 files
+"coexpression_modules.csv, gene_modules.csv.gz","Tissue modules with hubs, enriched functions and candidate regulators; module membership of each gene",134 modules
+differential_coexpression.csv,Gene pairs co-expressed in one tissue but not another,"20,000 pairs"
+motif_summary.csv,"Motifs scanned, cut-offs and promoter coverage","1,186 motifs"
+rice_gene_master_table.csv.gz,"Identifiers (MSU, RAP, NCBI, UniProt), annotation and literature summary of every locus","55,986 loci"
+known_gene_verdicts.csv,Literature labels re-examined by omics evidence,"26,756 gene–category pairs"
+"ogr_embeddings.npy, esm2_embeddings.npy (optional)",Precomputed DNA and protein embeddings,"55,986 × 2,048 (DNA) and 55,983 × 1,280 (protein)"

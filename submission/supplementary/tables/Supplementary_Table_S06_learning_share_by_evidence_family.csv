@@ -1,0 +1,10 @@
+﻿Group,Categories,Sequence,Expression,Network,Promoter,Annotation,Position,AUROC
+Nutrients,4,74.7,19.4,0.2,0.6,5.1,0.1,0.71
+Hormones and signalling,12,67.4,20.5,2.6,4.6,4.7,0.3,0.62
+Biotic stress and microbes,7,63.8,28.1,0.7,4.0,1.6,1.9,0.59
+Metabolism and transport,8,58.3,26.7,1.8,2.5,10.6,0.2,0.67
+Abiotic stress,9,54.3,35.4,2.6,4.6,0.6,2.5,0.57
+Reproduction,6,46.7,41.9,3.4,4.4,2.5,1.1,0.65
+Growth and development,14,45.0,41.3,2.3,8.4,2.4,0.5,0.57
+"Seed, grain and yield",6,39.7,52.6,0.7,4.9,0.4,2.0,0.56
+Cell biology and gene regulation,7,38.7,24.0,17.9,9.2,7.2,3.0,0.64

@@ -1,0 +1,89 @@
+"Category","Measure","Value"
+"Abiotic Stress (Any)","Jaccard overlap",0.471
+"Drought","Jaccard overlap",0.656
+"Salt","Jaccard overlap",0.726
+"Cold","Jaccard overlap",0.596
+"Heat","Jaccard overlap",0.214
+"Submergence","Jaccard overlap",0.583
+"Oxidative Stress","Jaccard overlap",0.405
+"Toxic Metals","Jaccard overlap",0.335
+"UV and High Light","Jaccard overlap",0.074
+"Biotic Stress (Any)","Jaccard overlap",0.314
+"Disease Resistance","Jaccard overlap",0.514
+"Fungal Disease","Jaccard overlap",0.43
+"Bacterial Disease","Jaccard overlap",0.482
+"Virus Disease","Jaccard overlap",0.256
+"Insect Resistance","Jaccard overlap",0.402
+"Symbiosis and Beneficial Microbes","Jaccard overlap",0.227
+"Growth and Development (Any)","Jaccard overlap",0.363
+"Plant Height","Jaccard overlap",0.412
+"Tillering","Jaccard overlap",0.5
+"Plant Architecture","Jaccard overlap",0.354
+"Leaf Shape","Jaccard overlap",0.229
+"Senescence","Jaccard overlap",0.645
+"Root","Jaccard overlap",0.309
+"Root Hair","Jaccard overlap",0.148
+"Meristem","Jaccard overlap",0.539
+"Cell Division and Cell Cycle","Jaccard overlap",0.485
+"Cell Elongation and Expansion","Jaccard overlap",0.255
+"Vascular Development","Jaccard overlap",0.327
+"Stomata","Jaccard overlap",0.56
+"Epidermis, Cuticle and Wax","Jaccard overlap",0.41
+"Programmed Cell Death","Jaccard overlap",0.415
+"Reproduction (Any)","Jaccard overlap",0.518
+"Heading Date","Jaccard overlap",0.388
+"Flower and Spikelet Development","Jaccard overlap",0.218
+"Fertility","Jaccard overlap",0.323
+"Female Organs and Fertilization","Jaccard overlap",0.2
+"Seed Setting","Jaccard overlap",0.023
+"Seed, Grain and Yield (Any)","Jaccard overlap",0.329
+"Yield","Jaccard overlap",0.558
+"Panicle and Grain Number","Jaccard overlap",0.245
+"Grain Size","Jaccard overlap",0.502
+"Grain Quality","Jaccard overlap",0.227
+"Embryo and Seed Development","Jaccard overlap",0.085
+"Germination and Dormancy","Jaccard overlap",0.218
+"Abiotic Stress (Any)","Cohen's kappa",0.532165459199712
+"Drought","Cohen's kappa",0.771324073534508
+"Salt","Cohen's kappa",0.822865989614253
+"Cold","Cohen's kappa",0.735731083834669
+"Heat","Cohen's kappa",0.346330058248754
+"Submergence","Cohen's kappa",0.734588059178954
+"Oxidative Stress","Cohen's kappa",0.548553496231117
+"Toxic Metals","Cohen's kappa",0.486778113530548
+"UV and High Light","Cohen's kappa",0.137200266865504
+"Biotic Stress (Any)","Cohen's kappa",0.410515160138492
+"Disease Resistance","Cohen's kappa",0.629309223031341
+"Fungal Disease","Cohen's kappa",0.577472056283197
+"Bacterial Disease","Cohen's kappa",0.642382121167219
+"Virus Disease","Cohen's kappa",0.405580909671489
+"Insect Resistance","Cohen's kappa",0.568094237831137
+"Symbiosis and Beneficial Microbes","Cohen's kappa",0.368028136862842
+"Growth and Development (Any)","Cohen's kappa",0.361375790311992
+"Plant Height","Cohen's kappa",0.549789209234134
+"Tillering","Cohen's kappa",0.654305004691032
+"Plant Architecture","Cohen's kappa",0.51016594675831
+"Leaf Shape","Cohen's kappa",0.351840268620017
+"Senescence","Cohen's kappa",0.778462471787648
+"Root","Cohen's kappa",0.422300767457281
+"Root Hair","Cohen's kappa",0.248940967477453
+"Meristem","Cohen's kappa",0.687846709638038
+"Cell Division and Cell Cycle","Cohen's kappa",0.639484354212897
+"Cell Elongation and Expansion","Cohen's kappa",0.391787038303666
+"Vascular Development","Cohen's kappa",0.4828659546845
+"Stomata","Cohen's kappa",0.712213892426551
+"Epidermis, Cuticle and Wax","Cohen's kappa",0.577281539915933
+"Programmed Cell Death","Cohen's kappa",0.576040383993444
+"Reproduction (Any)","Cohen's kappa",0.60643499028637
+"Heading Date","Cohen's kappa",0.543586406699046
+"Flower and Spikelet Development","Cohen's kappa",0.341834396159878
+"Fertility","Cohen's kappa",0.456774010632762
+"Female Organs and Fertilization","Cohen's kappa",0.330163220892272
+"Seed Setting","Cohen's kappa",0.0429170200131977
+"Seed, Grain and Yield (Any)","Cohen's kappa",0.398521538019249
+"Yield","Cohen's kappa",0.692926396184221
+"Panicle and Grain Number","Cohen's kappa",0.372205843023225
+"Grain Size","Cohen's kappa",0.653723291676306
+"Grain Quality","Cohen's kappa",0.348071670536088
+"Embryo and Seed Development","Cohen's kappa",0.145979571573007
+"Germination and Dormancy","Cohen's kappa",0.340350624249889
